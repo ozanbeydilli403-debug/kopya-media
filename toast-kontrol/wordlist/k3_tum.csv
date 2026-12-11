@@ -1,0 +1,653 @@
+no;kelime;tür;türkçe;collocation;collocation türkçe;form;diğer anlamlar;hafta
+1;Affect;n;affect;affect usage;affect kullanımı;;;Set1 Mon
+2;Effective/Ineffective;adj;effective / ineffective;effective example;effective örnek;;;Set1 Mon
+3;Attach;n;attach;attach usage;attach kullanımı;;;Set1 Mon
+4;Coloured;n;coloured;coloured usage;coloured kullanımı;;;Set1 Mon
+5;Criticize;v;criticize;criticize usage;criticize kullanımı;;;Set1 Mon
+6;Define/Redefine;adj;define / redefine;define example;define örnek;;;Set1 Mon
+7;Current;adj;current;current usage;current kullanımı;;;Set1 Mon
+8;Access;n;access;access usage;access kullanımı;;;Set1 Mon
+9;Amaze;n;amaze;amaze usage;amaze kullanımı;;;Set1 Mon
+10;Communicate;v;communicate;communicate usage;communicate kullanımı;;;Set1 Mon
+11;Developmental;adj;developmental;developmental usage;developmental kullanımı;;;Set1 Mon
+12;Poverty;n;poverty;poverty usage;poverty kullanımı;;;Set1 Mon
+13;Skill;n;skill;skill usage;skill kullanımı;;;Set1 Mon
+14;Speaker;n;speaker;speaker usage;speaker kullanımı;;;Set1 Mon
+15;Symbol;n;symbol;symbol usage;symbol kullanımı;;;Set1 Mon
+16;Cage;n;cage;cage usage;cage kullanımı;;;Set1 Mon
+17;Fever;n;fever;fever usage;fever kullanımı;;;Set1 Mon
+18;Garbage;n;garbage;garbage usage;garbage kullanımı;;;Set1 Mon
+19;Guest;n;guest;guest usage;guest kullanımı;;;Set1 Mon
+20;Poorly;adv;poorly;poorly usage;poorly kullanımı;;;Set1 Mon
+21;Dead;n;dead;dead usage;dead kullanımı;;;Set1 Tue
+22;Entry;n;entry;entry usage;entry kullanımı;;;Set1 Tue
+23;Hunt;n;hunt;hunt usage;hunt kullanımı;;;Set1 Tue
+24;Measure;n;measure;measure usage;measure kullanımı;;;Set1 Tue
+25;Protection;n;protection;protection usage;protection kullanımı;;;Set1 Tue
+26;Edit;n;edit;edit usage;edit kullanımı;;;Set1 Tue
+27;Enable;adj;enable;enable usage;enable kullanımı;;;Set1 Tue
+28;Entertain;n;entertain;entertain usage;entertain kullanımı;;;Set1 Tue
+29;Extend (arms);n;extend;extend usage;extend kullanımı;;;Set1 Tue
+30;Familiar/unfamiliar;adj;familiar / unfamiliar;familiar example;familiar örnek;;;Set1 Tue
+31;Appropriate/Inappropriate;adj;appropriate / inappropriate;appropriate example;appropriate örnek;;;Set1 Tue
+32;Hardly;adv;hardly;hardly usage;hardly kullanımı;;;Set1 Tue
+33;Wide;n;wide;wide usage;wide kullanımı;;;Set1 Tue
+34;Widespread;n;widespread;widespread usage;widespread kullanımı;;;Set1 Tue
+35;Habitat;n;habitat;habitat usage;habitat kullanımı;;;Set1 Tue
+36;Income;n;income;income usage;income kullanımı;;;Set1 Tue
+37;Index;n;index;index usage;index kullanımı;;;Set1 Tue
+38;Issue;n;issue;issue usage;issue kullanımı;;;Set1 Tue
+39;Sharp;n;sharp;sharp usage;sharp kullanımı;;;Set1 Wed
+40;Survive;adj;survive;survive usage;survive kullanımı;;;Set1 Wed
+41;Trade;n;trade;trade usage;trade kullanımı;;;Set1 Wed
+42;Ability/inability;adj;ability / inability;ability example;ability örnek;;;Set1 Wed
+43;Adult;n;adult;adult usage;adult kullanımı;;;Set1 Wed
+44;Inform;n;inform;inform usage;inform kullanımı;;;Set1 Wed
+45;Motivate;v;motivate;motivate usage;motivate kullanımı;;;Set1 Wed
+46;Presentation;n;presentation;presentation usage;presentation kullanımı;;;Set1 Wed
+47;Remind;n;remind;remind usage;remind kullanımı;;;Set1 Wed
+48;Agriculture;n;agriculture;agriculture usage;agriculture kullanımı;;;Set1 Wed
+49;Bandage;n;bandage;bandage usage;bandage kullanımı;;;Set1 Wed
+50;Belief;n;belief;belief usage;belief kullanımı;;;Set1 Wed
+51;Bully;adv;bully;bully usage;bully kullanımı;;;Set1 Wed
+52;Click;n;click;click usage;click kullanımı;;;Set1 Wed
+53;Mortal;adj;mortal;mortal usage;mortal kullanımı;;;Set1 Wed
+54;Organism;n;organism;organism usage;organism kullanımı;;;Set1 Wed
+55;Peaceful;adj;peaceful;peaceful usage;peaceful kullanımı;;;Set1 Wed
+56;Ray (of light);n;ray;ray usage;ray kullanımı;;;Set1 Wed
+57;Chance;n;chance;chance usage;chance kullanımı;;;Set1 Thu
+58;Curious;adj;curious;curious usage;curious kullanımı;;;Set1 Thu
+59;Diagram;n;diagram;diagram usage;diagram kullanımı;;;Set1 Thu
+60;Giant;adj;giant;giant usage;giant kullanımı;;;Set1 Thu
+61;Human (being);n;human;human usage;human kullanımı;;;Set1 Thu
+62;Biology (Dep);n;biology;biology usage;biology kullanımı;;;Set1 Thu
+63;Conference;n;conference;conference usage;conference kullanımı;;;Set1 Thu
+64;Context;n;context;context usage;context kullanımı;;;Set1 Thu
+65;Degree;n;degree;degree usage;degree kullanımı;;;Set1 Thu
+66;Device;n;device;device usage;device kullanımı;;;Set1 Thu
+67;Drown;n;drown;drown usage;drown kullanımı;;;Set1 Thu
+68;Fetch;n;fetch;fetch usage;fetch kullanımı;;;Set1 Thu
+69;Gather (ideas);n;gather;gather usage;gather kullanımı;;;Set1 Thu
+70;Harm;n;harm;harm usage;harm kullanımı;;;Set1 Thu
+71;Ashamed;n;ashamed;ashamed usage;ashamed kullanımı;;;Set1 Thu
+72;Tool;n;tool;tool usage;tool kullanımı;;;Set1 Thu
+73;Weakness;n;weakness;weakness usage;weakness kullanımı;;;Set1 Thu
+74;Deduce;n;deduce;deduce usage;deduce kullanımı;;;Set1 Thu
+75;Length;n;length;length usage;length kullanımı;;;Set1 Fri
+76;Species;n;species;species usage;species kullanımı;;;Set1 Fri
+77;Status;n;status;status usage;status kullanımı;;;Set1 Fri
+78;Task;n;task;task usage;task kullanımı;;;Set1 Fri
+79;Virus;n;virus;virus usage;virus kullanımı;;;Set1 Fri
+80;District;n;district;district usage;district kullanımı;;;Set1 Fri
+81;Level;n;level;level usage;level kullanımı;;;Set1 Fri
+82;Nest;n;nest;nest usage;nest kullanımı;;;Set1 Fri
+83;Objective;adj;objective;objective usage;objective kullanımı;;;Set1 Fri
+84;Port;n;port;port usage;port kullanımı;;;Set1 Fri
+85;Realise;v;realise;realise usage;realise kullanımı;;;Set1 Fri
+86;Yawn;n;yawn;yawn usage;yawn kullanımı;;;Set1 Fri
+87;Absent;adj;absent;absent usage;absent kullanımı;;;Set1 Fri
+88;Alarm;n;alarm;alarm usage;alarm kullanımı;;;Set1 Fri
+89;Naughty;n;naughty;naughty usage;naughty kullanımı;;;Set1 Fri
+90;Weird;n;weird;weird usage;weird kullanımı;;;Set1 Fri
+91;Fluent;adj;fluent;fluent usage;fluent kullanımı;;;Set1 Fri
+92;Knit;n;knit;knit usage;knit kullanımı;;;Set1 Fri
+93;Appear/Disappear;adj;appear / disappear;appear example;appear örnek;;;Set2 Mon
+94;Challenge;n;challenge;challenge usage;challenge kullanımı;;;Set2 Mon
+95;Contribute (to);n;contribute;contribute usage;contribute kullanımı;;;Set2 Mon
+96;Cover;n;cover;cover usage;cover kullanımı;;;Set2 Mon
+97;Demand;n;demand;demand usage;demand kullanımı;;;Set2 Mon
+98;Plastic;adj;plastic;plastic usage;plastic kullanımı;;;Set2 Mon
+99;Rose;n;rose;rose usage;rose kullanımı;;;Set2 Mon
+100;Surface;n;surface;surface usage;surface kullanımı;;;Set2 Mon
+101;Tap (water);n;tap;tap usage;tap kullanımı;;;Set2 Mon
+102;Valley;n;valley;valley usage;valley kullanımı;;;Set2 Mon
+103;Ocean;n;ocean;ocean usage;ocean kullanımı;;;Set2 Mon
+104;Wind;n;wind;wind usage;wind kullanımı;;;Set2 Mon
+105;Ugly;n;ugly;ugly usage;ugly kullanımı;;;Set2 Mon
+106;Breath;n;breath;breath usage;breath kullanımı;;;Set2 Mon
+107;Disgusting;n;disgusting;disgusting usage;disgusting kullanımı;;;Set2 Mon
+108;Grocery;n;grocery;grocery usage;grocery kullanımı;;;Set2 Mon
+109;Handkerchief;n;handkerchief;handkerchief usage;handkerchief kullanımı;;;Set2 Mon
+110;Destroy;n;destroy;destroy usage;destroy kullanımı;;;Set2 Tue
+111;Industry;n;industry;industry usage;industry kullanımı;;;Set2 Tue
+112;Melt;n;melt;melt usage;melt kullanımı;;;Set2 Tue
+113;Unpleasant/Pleasant;adj;unpleasant / pleasant;unpleasant example;unpleasant örnek;;;Set2 Tue
+114;Pull;n;pull;pull usage;pull kullanımı;;;Set2 Tue
+115;Annual;adj;annual;annual usage;annual kullanımı;;;Set2 Tue
+116;Deep/Shallow;adj;deep / shallow;deep example;deep örnek;;;Set2 Tue
+117;Global;adj;global;global usage;global kullanımı;;;Set2 Tue
+118;Likely/unlikely;adj;likely / unlikely;likely example;likely örnek;;;Set2 Tue
+119;Force;n;force;force usage;force kullanımı;;;Set2 Tue
+120;Adopt (a child);n;adopt;adopt usage;adopt kullanımı;;;Set2 Tue
+121;Avoid;n;avoid;avoid usage;avoid kullanımı;;;Set2 Tue
+122;Bomb;n;bomb;bomb usage;bomb kullanımı;;;Set2 Tue
+123;Recycle;n;recycle;recycle usage;recycle kullanımı;;;Set2 Tue
+124;Stereotype;n;stereotype;stereotype usage;stereotype kullanımı;;;Set2 Tue
+125;Handwriting;n;handwriting;handwriting usage;handwriting kullanımı;;;Set2 Tue
+126;Inn;n;inn;inn usage;inn kullanımı;;;Set2 Tue
+127;Outbreak;n;outbreak;outbreak usage;outbreak kullanımı;;;Set2 Tue
+128;Rise;n;rise;rise usage;rise kullanımı;;;Set2 Wed
+129;Separate;v;separate;separate usage;separate kullanımı;;;Set2 Wed
+130;Academic;adj;academic;academic usage;academic kullanımı;;;Set2 Wed
+131;Audience;n;audience;audience usage;audience kullanımı;;;Set2 Wed
+132;Basic;adj;basic;basic usage;basic kullanımı;;;Set2 Wed
+133;Allow;n;allow;allow usage;allow kullanımı;;;Set2 Wed
+134;Argue;n;argue;argue usage;argue kullanımı;;;Set2 Wed
+135;Damage;n;damage;damage usage;damage kullanımı;;;Set2 Wed
+136;Expect;n;expect;expect usage;expect kullanımı;;;Set2 Wed
+137;Supply;adv;supply;supply usage;supply kullanımı;;;Set2 Wed
+138;Portrait;n;portrait;portrait usage;portrait kullanımı;;;Set2 Wed
+139;Praise;v;praise;praise usage;praise kullanımı;;;Set2 Wed
+140;Pray;n;pray;pray usage;pray kullanımı;;;Set2 Wed
+141;Autonomy;n;autonomy;autonomy usage;autonomy kullanımı;;;Set2 Wed
+142;Ceiling;n;ceiling;ceiling usage;ceiling kullanımı;;;Set2 Wed
+143;Precaution;n;precaution;precaution usage;precaution kullanımı;;;Set2 Wed
+144;Resource;n;resource;resource usage;resource kullanımı;;;Set2 Wed
+145;Source;n;source;source usage;source kullanımı;;;Set2 Wed
+146;Cave;n;cave;cave usage;cave kullanımı;;;Set2 Thu
+147;Cotton;n;cotton;cotton usage;cotton kullanımı;;;Set2 Thu
+148;Forest;n;forest;forest usage;forest kullanımı;;;Set2 Thu
+149;Fuel/Gas;adj;fuel / gas;fuel example;fuel örnek;;;Set2 Thu
+150;Highway;n;highway;highway usage;highway kullanımı;;;Set2 Thu
+151;Heat;n;heat;heat usage;heat kullanımı;;;Set2 Thu
+152;Leak;n;leak;leak usage;leak kullanımı;;;Set2 Thu
+153;Provide;n;provide;provide usage;provide kullanımı;;;Set2 Thu
+154;Ship;n;ship;ship usage;ship kullanımı;;;Set2 Thu
+155;Method;n;method;method usage;method kullanımı;;;Set2 Thu
+156;Store;n;store;store usage;store kullanımı;;;Set2 Thu
+157;Wrap;n;wrap;wrap usage;wrap kullanımı;;;Set2 Thu
+158;Agency;n;agency;agency usage;agency kullanımı;;;Set2 Thu
+159;Discount;n;discount;discount usage;discount kullanımı;;;Set2 Thu
+160;Elegant;adj;elegant;elegant usage;elegant kullanımı;;;Set2 Thu
+161;Essential;adj;essential;essential usage;essential kullanımı;;;Set2 Thu
+162;Nasty;n;nasty;nasty usage;nasty kullanımı;;;Set2 Thu
+163;Reasonable;adj;reasonable;reasonable usage;reasonable kullanımı;;;Set2 Thu
+164;Insect;n;insect;insect usage;insect kullanımı;;;Set2 Fri
+165;Nation;n;nation;nation usage;nation kullanımı;;;Set2 Fri
+166;Natural;adj;natural;natural usage;natural kullanımı;;;Set2 Fri
+167;Percent;adj;percent;percent usage;percent kullanımı;;;Set2 Fri
+168;Planet;n;planet;planet usage;planet kullanımı;;;Set2 Fri
+169;Accurate/inaccurate;adj;accurate / inaccurate;accurate example;accurate örnek;;;Set2 Fri
+170;Alternative;adj;alternative;alternative usage;alternative kullanımı;;;Set2 Fri
+171;Friendship;n;friendship;friendship usage;friendship kullanımı;;;Set2 Fri
+172;Hunger;n;hunger;hunger usage;hunger kullanımı;;;Set2 Fri
+173;Certificate;v;certificate;certificate usage;certificate kullanımı;;;Set2 Fri
+174;Chapter;n;chapter;chapter usage;chapter kullanımı;;;Set2 Fri
+175;Cue;n;cue;cue usage;cue kullanımı;;;Set2 Fri
+176;Solar;n;solar;solar usage;solar kullanımı;;;Set2 Fri
+177;Base;n;base;base usage;base kullanımı;;;Set2 Fri
+178;Reception;n;reception;reception usage;reception kullanımı;;;Set2 Fri
+179;Drug;n;drug;drug usage;drug kullanımı;;;Set2 Fri
+180;Attempt;n;attempt;attempt usage;attempt kullanımı;;;Set3 Mon
+181;Behave;n;behave;behave usage;behave kullanımı;;;Set3 Mon
+182;Benefit;n;benefit;benefit usage;benefit kullanımı;;;Set3 Mon
+183;Builder;n;builder;builder usage;builder kullanımı;;;Set3 Mon
+184;Connect;n;connect;connect usage;connect kullanımı;;;Set3 Mon
+185;Essay;n;essay;essay usage;essay kullanımı;;;Set3 Mon
+186;Height;n;height;height usage;height kullanımı;;;Set3 Mon
+187;Network;n;network;network usage;network kullanımı;;;Set3 Mon
+188;Period;n;period;period usage;period kullanımı;;;Set3 Mon
+189;Quality;n;quality;quality usage;quality kullanımı;;;Set3 Mon
+190;Suggest;n;suggest;suggest usage;suggest kullanımı;;;Set3 Mon
+191;Airlines;n;airlines;airlines usage;airlines kullanımı;;;Set3 Mon
+192;Condition;n;condition;condition usage;condition kullanımı;;;Set3 Mon
+193;Vowel/Consonant;adj;vowel / consonant;vowel example;vowel örnek;;;Set3 Mon
+194;Distance;n;distance;distance usage;distance kullanımı;;;Set3 Mon
+195;Lie;n;lie;lie usage;lie kullanımı;;;Set3 Mon
+196;Squeeze;n;squeeze;squeeze usage;squeeze kullanımı;;;Set3 Mon
+197;Trick;n;trick;trick usage;trick kullanımı;;;Set3 Mon
+198;Accent;adj;accent;accent usage;accent kullanımı;;;Set3 Mon
+199;Brilliant;adj;brilliant;brilliant usage;brilliant kullanımı;;;Set3 Mon
+200;Consider/Reconsider;adj;consider / reconsider;consider example;consider örnek;;;Set3 Tue
+201;Increase/Decrease;adj;increase / decrease;increase example;increase örnek;;;Set3 Tue
+202;Expand;n;expand;expand usage;expand kullanımı;;;Set3 Tue
+203;Notice;n;notice;notice usage;notice kullanımı;;;Set3 Tue
+204;Pollution;n;pollution;pollution usage;pollution kullanımı;;;Set3 Tue
+205;Rail;n;rail;rail usage;rail kullanımı;;;Set3 Tue
+206;Tax;n;tax;tax usage;tax kullanımı;;;Set3 Tue
+207;Theatre;n;theatre;theatre usage;theatre kullanımı;;;Set3 Tue
+208;Urban/Rural;adj;urban / rural;urban example;urban örnek;;;Set3 Tue
+209;Violent;adj;violent;violent usage;violent kullanımı;;;Set3 Tue
+210;Figure;n;figure;figure usage;figure kullanımı;;;Set3 Tue
+211;Goal (sports/aim);adj;goal (sports / aim);goal (sports example;goal (sports örnek;;;Set3 Tue
+212;Goods;n;goods;goods usage;goods kullanımı;;;Set3 Tue
+213;Layout;n;layout;layout usage;layout kullanımı;;;Set3 Tue
+214;Purpose;n;purpose;purpose usage;purpose kullanımı;;;Set3 Tue
+215;Chaos;n;chaos;chaos usage;chaos kullanımı;;;Set3 Tue
+216;Civilization/civilisation;adj;civilization / civilisation;civilization example;civilization örnek;;;Set3 Tue
+217;Courage;n;courage;courage usage;courage kullanımı;;;Set3 Tue
+218;Curriculum;n;curriculum;curriculum usage;curriculum kullanımı;;;Set3 Tue
+219;Cushion;n;cushion;cushion usage;cushion kullanımı;;;Set3 Tue
+220;Prove;n;prove;prove usage;prove kullanımı;;;Set3 Wed
+221;Require;n;require;require usage;require kullanımı;;;Set3 Wed
+222;Runner;n;runner;runner usage;runner kullanımı;;;Set3 Wed
+223;Set (the table);n;set;set usage;set kullanımı;;;Set3 Wed
+224;Value;n;value;value usage;value kullanımı;;;Set3 Wed
+225;Fair (just)/Unfair;adj;fair (just) / unfair;fair (just) example;fair (just) örnek;;;Set3 Wed
+226;Later;n;later;later usage;later kullanımı;;;Set3 Wed
+227;Overall;n;overall;overall usage;overall kullanımı;;;Set3 Wed
+228;Apart;n;apart;apart usage;apart kullanımı;;;Set3 Wed
+229;Since;n;since;since usage;since kullanımı;;;Set3 Wed
+230;Section;n;section;section usage;section kullanımı;;;Set3 Wed
+231;Significant/insignificant;adj;significant / insignificant;significant example;significant örnek;;;Set3 Wed
+232;Speed;n;speed;speed usage;speed kullanımı;;;Set3 Wed
+233;System;n;system;system usage;system kullanımı;;;Set3 Wed
+234;Transport/transportation;adj;transport / transportation;transport example;transport örnek;;;Set3 Wed
+235;Deaf;n;deaf;deaf usage;deaf kullanımı;;;Set3 Wed
+236;Deadline;n;deadline;deadline usage;deadline kullanımı;;;Set3 Wed
+237;Empire;n;empire;empire usage;empire kullanımı;;;Set3 Wed
+238;Enemy;n;enemy;enemy usage;enemy kullanımı;;;Set3 Wed
+239;Era;n;era;era usage;era kullanımı;;;Set3 Wed
+240;Aggressive;adj;aggressive;aggressive usage;aggressive kullanımı;;;Set3 Thu
+241;Anger;n;anger;anger usage;anger kullanımı;;;Set3 Thu
+242;Architecture;n;architecture;architecture usage;architecture kullanımı;;;Set3 Thu
+243;Baggage;n;baggage;baggage usage;baggage kullanımı;;;Set3 Thu
+244;Blank;n;blank;blank usage;blank kullanımı;;;Set3 Thu
+245;Cure;n;cure;cure usage;cure kullanımı;;;Set3 Thu
+246;Deal (with);adj;deal;deal usage;deal kullanımı;;;Set3 Thu
+247;Obey;n;obey;obey usage;obey kullanımı;;;Set3 Thu
+248;Fail;n;fail;fail usage;fail kullanımı;;;Set3 Thu
+249;Fix;n;fix;fix usage;fix kullanımı;;;Set3 Thu
+250;Vehicle;n;araç;motor vehicle|electric vehicle;motorlu araç;;taşıt;Set3 Thu
+251;Narrow;n;narrow;narrow usage;narrow kullanımı;;;Set3 Thu
+252;Severe (pain/illness);adj;severe (pain / illness);severe (pain example;severe (pain örnek;;;Set3 Thu
+253;Arrival;adj;arrival;arrival usage;arrival kullanımı;;;Set3 Thu
+254;Consume;n;consume;consume usage;consume kullanımı;;;Set3 Thu
+255;Fee;n;fee;fee usage;fee kullanımı;;;Set3 Thu
+256;Format;n;format;format usage;format kullanımı;;;Set3 Thu
+257;Lorry;n;lorry;lorry usage;lorry kullanımı;;;Set3 Thu
+258;Pedestrian;n;pedestrian;pedestrian usage;pedestrian kullanımı;;;Set3 Thu
+259;Principal;adj;principal;principal usage;principal kullanımı;;;Set3 Thu
+260;Liar;n;liar;liar usage;liar kullanımı;;;Set3 Thu
+261;Destination;n;destination;destination usage;destination kullanımı;;;Set3 Fri
+262;Economy;n;economy;economy usage;economy kullanımı;;;Set3 Fri
+263;Efficient/inefficient;adj;efficient / inefficient;efficient example;efficient örnek;;;Set3 Fri
+264;Emergency;n;emergency;emergency usage;emergency kullanımı;;;Set3 Fri
+265;Equipment;adj;equipment;equipment usage;equipment kullanımı;;;Set3 Fri
+266;Focus (on);n;focus;focus usage;focus kullanımı;;;Set3 Fri
+267;Identify;v;identify;identify usage;identify kullanımı;;;Set3 Fri
+268;Punish;n;punish;punish usage;punish kullanımı;;;Set3 Fri
+269;Push;n;push;push usage;push kullanımı;;;Set3 Fri
+270;Solution;n;solution;solution usage;solution kullanımı;;;Set3 Fri
+271;Defend;n;defend;defend usage;defend kullanımı;;;Set3 Fri
+272;Deliver;n;deliver;deliver usage;deliver kullanımı;;;Set3 Fri
+273;Forgive;adj;forgive;forgive usage;forgive kullanımı;;;Set3 Fri
+274;Insert (card);n;insert;insert usage;insert kullanımı;;;Set3 Fri
+275;Keep;n;keep;keep usage;keep kullanımı;;;Set3 Fri
+276;Strength;n;strength;strength usage;strength kullanımı;;;Set3 Fri
+277;Site;n;site;site usage;site kullanımı;;;Set3 Fri
+278;Truck;n;truck;truck usage;truck kullanımı;;;Set3 Fri
+279;Undergraduate;v;undergraduate;undergraduate usage;undergraduate kullanımı;;;Set3 Fri
+280;Zone;n;zone;zone usage;zone kullanımı;;;Set3 Fri
+281;Prime (number);n;prime;prime usage;prime kullanımı;;;Set3 Fri
+282;Underwater;n;underwater;underwater usage;underwater kullanımı;;;Set3 Fri
+283;Anti;n;anti;anti usage;anti kullanımı;;;Set3 Fri
+284;Explore;n;explore;explore usage;explore kullanımı;;;Set4 Mon
+285;Greet;n;greet;greet usage;greet kullanımı;;;Set4 Mon
+286;Highlight;n;highlight;highlight usage;highlight kullanımı;;;Set4 Mon
+287;Knowledge;n;knowledge;knowledge usage;knowledge kullanımı;;;Set4 Mon
+288;Lack;n;lack;lack usage;lack kullanımı;;;Set4 Mon
+289;Original;adj;original;original usage;original kullanımı;;;Set4 Mon
+290;Accept;n;accept;accept usage;accept kullanımı;;;Set4 Mon
+291;Advert (Advertisement);n;advert;advert usage;advert kullanımı;;;Set4 Mon
+292;Attract;n;attract;attract usage;attract kullanımı;;;Set4 Mon
+293;Belongings;n;belongings;belongings usage;belongings kullanımı;;;Set4 Mon
+294;Total;adj;total;total usage;total kullanımı;;;Set4 Mon
+295;Announce;n;announce;announce usage;announce kullanımı;;;Set4 Mon
+296;Bargain;n;bargain;bargain usage;bargain kullanımı;;;Set4 Mon
+297;Concentrate;v;concentrate;concentrate usage;concentrate kullanımı;;;Set4 Mon
+298;Conflict;n;conflict;conflict usage;conflict kullanımı;;;Set4 Mon
+299;Pregnant;adj;pregnant;pregnant usage;pregnant kullanımı;;;Set4 Mon
+300;Roof;n;roof;roof usage;roof kullanımı;;;Set4 Mon
+301;Root;n;root;root usage;root kullanımı;;;Set4 Mon
+302;Frequent;adj;frequent;frequent usage;frequent kullanımı;;;Set4 Mon
+303;Link;n;link;link usage;link kullanımı;;;Set4 Tue
+304;Prevent;adj;prevent;prevent usage;prevent kullanımı;;;Set4 Tue
+305;Receive;adj;receive;receive usage;receive kullanımı;;;Set4 Tue
+306;Refuse;n;refuse;refuse usage;refuse kullanımı;;;Set4 Tue
+307;Replace;n;replace;replace usage;replace kullanımı;;;Set4 Tue
+308;Circle;n;circle;circle usage;circle kullanımı;;;Set4 Tue
+309;Convince;n;convince;convince usage;convince kullanımı;;;Set4 Tue
+310;Discover;n;discover;discover usage;discover kullanımı;;;Set4 Tue
+311;Interact (with);n;interact;interact usage;interact kullanımı;;;Set4 Tue
+312;Interrupt;n;interrupt;interrupt usage;interrupt kullanımı;;;Set4 Tue
+313;Determine;n;determine;determine usage;determine kullanımı;;;Set4 Tue
+314;Disappoint;n;disappoint;disappoint usage;disappoint kullanımı;;;Set4 Tue
+315;Fold;n;fold;fold usage;fold kullanımı;;;Set4 Tue
+316;Hide;n;hide;hide usage;hide kullanımı;;;Set4 Tue
+317;Suicide;n;suicide;suicide usage;suicide kullanımı;;;Set4 Tue
+318;Tribe;n;tribe;tribe usage;tribe kullanımı;;;Set4 Tue
+319;Wheel;n;wheel;wheel usage;wheel kullanımı;;;Set4 Tue
+320;Respond;n;respond;respond usage;respond kullanımı;;;Set4 Wed
+321;Shake;n;shake;shake usage;shake kullanımı;;;Set4 Wed
+322;Spread;n;spread;spread usage;spread kullanımı;;;Set4 Wed
+323;Summary;adj;summary;summary usage;summary kullanımı;;;Set4 Wed
+324;Tendency;n;tendency;tendency usage;tendency kullanımı;;;Set4 Wed
+325;Respect;n;respect;respect usage;respect kullanımı;;;Set4 Wed
+326;Treat;v;davranmak;treat someone well|treat a patient;birine iyi davranmak;;tedavi etmek;Set4 Wed
+327;Anniversary;adj;anniversary;anniversary usage;anniversary kullanımı;;;Set4 Wed
+328;Attitude;n;attitude;attitude usage;attitude kullanımı;;;Set4 Wed
+329;Custom (tradition);n;custom;custom usage;custom kullanımı;;;Set4 Wed
+330;Organisation;n;organisation;organisation usage;organisation kullanımı;;;Set4 Wed
+331;Shave;n;shave;shave usage;shave kullanımı;;;Set4 Wed
+332;Study;n;study;study usage;study kullanımı;;;Set4 Wed
+333;Train;n;train;train usage;train kullanımı;;;Set4 Wed
+334;Adolescent;adj;adolescent;adolescent usage;adolescent kullanımı;;;Set4 Wed
+335;Cognitive;adj;cognitive;cognitive usage;cognitive kullanımı;;;Set4 Wed
+336;Compact;n;compact;compact usage;compact kullanımı;;;Set4 Wed
+337;Exhausted;n;exhausted;exhausted usage;exhausted kullanımı;;;Set4 Wed
+338;Tip;n;tip;tip usage;tip kullanımı;;;Set4 Thu
+339;Event;adj;event;event usage;event kullanımı;;;Set4 Thu
+340;Generation;n;generation;generation usage;generation kullanımı;;;Set4 Thu
+341;Historic/Historical;adj;historic / historical;historic example;historic örnek;;;Set4 Thu
+342;Locally;adv;locally;locally usage;locally kullanımı;;;Set4 Thu
+343;Dishonest/Honest;adj;dishonest / honest;dishonest example;dishonest örnek;;;Set4 Thu
+344;Neighbour;n;neighbour;neighbour usage;neighbour kullanımı;;;Set4 Thu
+345;podcast;n;podcast;podcast usage;podcast kullanımı;;;Set4 Thu
+346;Recipe;n;recipe;recipe usage;recipe kullanımı;;;Set4 Thu
+347;Screen;v;screen;screen usage;screen kullanımı;;;Set4 Thu
+348;Bucket;n;bucket;bucket usage;bucket kullanımı;;;Set4 Thu
+349;Cuisine;n;cuisine;cuisine usage;cuisine kullanımı;;;Set4 Thu
+350;God/goddess;adj;god / goddess;god example;god örnek;;;Set4 Thu
+351;Heaven;v;heaven;heaven usage;heaven kullanımı;;;Set4 Thu
+352;Hole;n;hole;hole usage;hole kullanımı;;;Set4 Thu
+353;Oral;adj;oral;oral usage;oral kullanımı;;;Set4 Thu
+354;Situated (in/on/by);adj;situated (in / on / by);situated (in example;situated (in örnek;;;Set4 Thu
+355;Backwards;n;backwards;backwards usage;backwards kullanımı;;;Set4 Thu
+356;Margin;n;margin;margin usage;margin kullanımı;;;Set4 Fri
+357;Occasion;n;occasion;occasion usage;occasion kullanımı;;;Set4 Fri
+358;Term (terminology);n;term;term usage;term kullanımı;;;Set4 Fri
+359;Public;adj;public;public usage;public kullanımı;;;Set4 Fri
+360;Obvious;adj;obvious;obvious usage;obvious kullanımı;;;Set4 Fri
+361;Sense;n;sense;sense usage;sense kullanımı;;;Set4 Fri
+362;Shape;n;shape;shape usage;shape kullanımı;;;Set4 Fri
+363;Incorrect/Correct;adj;incorrect / correct;incorrect example;incorrect örnek;;;Set4 Fri
+364;Exact;n;exact;exact usage;exact kullanımı;;;Set4 Fri
+365;Softly;adv;softly;softly usage;softly kullanımı;;;Set4 Fri
+366;Hut;n;hut;hut usage;hut kullanımı;;;Set4 Fri
+367;Mystery;n;mystery;mystery usage;mystery kullanımı;;;Set4 Fri
+368;Pants;n;pants;pants usage;pants kullanımı;;;Set4 Fri
+369;Path;n;path;path usage;path kullanımı;;;Set4 Fri
+370;Pill;n;pill;pill usage;pill kullanımı;;;Set4 Fri
+371;Somehow;n;somehow;somehow usage;somehow kullanımı;;;Set4 Fri
+372;Sex;n;sex;sex usage;sex kullanımı;;;Set4 Fri
+373;Shortly;adv;shortly;shortly usage;shortly kullanımı;;;Set4 Fri
+374;Addition;n;addition;addition usage;addition kullanımı;;;Set5 Mon
+375;Ban;n;ban;ban usage;ban kullanımı;;;Set5 Mon
+376;Bleed;n;bleed;bleed usage;bleed kullanımı;;;Set5 Mon
+377;Contain;n;contain;contain usage;contain kullanımı;;;Set5 Mon
+378;Flavour;n;flavour;flavour usage;flavour kullanımı;;;Set5 Mon
+379;Legal/illegal;adj;legal / illegal;legal example;legal örnek;;;Set5 Mon
+380;Leisure;n;leisure;leisure usage;leisure kullanımı;;;Set5 Mon
+381;Nutrient;adj;nutrient;nutrient usage;nutrient kullanımı;;;Set5 Mon
+382;Opportunity;n;opportunity;opportunity usage;opportunity kullanımı;;;Set5 Mon
+383;Pressure;n;pressure;pressure usage;pressure kullanımı;;;Set5 Mon
+384;Mostly;adv;mostly;mostly usage;mostly kullanımı;;;Set5 Mon
+385;Accuse;n;accuse;accuse usage;accuse kullanımı;;;Set5 Mon
+386;Act;n;act;act usage;act kullanımı;;;Set5 Mon
+387;blame;n;blame;blame usage;blame kullanımı;;;Set5 Mon
+388;Cancel;n;cancel;cancel usage;cancel kullanımı;;;Set5 Mon
+389;Underwear;n;underwear;underwear usage;underwear kullanımı;;;Set5 Mon
+390;Vandal;adj;vandal;vandal usage;vandal kullanımı;;;Set5 Mon
+391;Mind;n;mind;mind usage;mind kullanımı;;;Set5 Mon
+392;Involve;n;involve;involve usage;involve kullanımı;;;Set5 Tue
+393;Lead;n;lead;lead usage;lead kullanımı;;;Set5 Tue
+394;Limit;n;limit;limit usage;limit kullanımı;;;Set5 Tue
+395;Manage;n;manage;manage usage;manage kullanımı;;;Set5 Tue
+396;Predict;n;predict;predict usage;predict kullanımı;;;Set5 Tue
+397;Irresponsible/Responsible;adj;irresponsible / responsible;irresponsible example;irresponsible örnek;;;Set5 Tue
+398;Series;n;series;series usage;series kullanımı;;;Set5 Tue
+399;Unnecessary/Necessary;adj;unnecessary / necessary;unnecessary example;unnecessary örnek;;;Set5 Tue
+400;Doubt;n;doubt;doubt usage;doubt kullanımı;;;Set5 Tue
+401;Fascinate;v;fascinate;fascinate usage;fascinate kullanımı;;;Set5 Tue
+402;Depend (on);n;depend;depend usage;depend kullanımı;;;Set5 Tue
+403;Explode;n;explode;explode usage;explode kullanımı;;;Set5 Tue
+404;Poison;n;poison;poison usage;poison kullanımı;;;Set5 Tue
+405;Preferable;adj;preferable;preferable usage;preferable kullanımı;;;Set5 Tue
+406;Request;n;request;request usage;request kullanımı;;;Set5 Tue
+407;Junior;n;junior;junior usage;junior kullanımı;;;Set5 Tue
+408;Keen;n;keen;keen usage;keen kullanımı;;;Set5 Tue
+409;Raise;v;raise;raise usage;raise kullanımı;;;Set5 Wed
+410;Reach;n;reach;reach usage;reach kullanımı;;;Set5 Wed
+411;Recommend;n;recommend;recommend usage;recommend kullanımı;;;Set5 Wed
+412;Remove;n;remove;remove usage;remove kullanımı;;;Set5 Wed
+413;Report;n;report;report usage;report kullanımı;;;Set5 Wed
+414;Loss;n;loss;loss usage;loss kullanımı;;;Set5 Wed
+415;Participate;v;participate;participate usage;participate kullanımı;;;Set5 Wed
+416;Perform;n;perform;perform usage;perform kullanımı;;;Set5 Wed
+417;Persuade;n;persuade;persuade usage;persuade kullanımı;;;Set5 Wed
+418;Reduce;n;reduce;reduce usage;reduce kullanımı;;;Set5 Wed
+419;Addiction;n;addiction;addiction usage;addiction kullanımı;;;Set5 Wed
+420;Basin;n;basin;basin usage;basin kullanımı;;;Set5 Wed
+421;Cheek;n;cheek;cheek usage;cheek kullanımı;;;Set5 Wed
+422;Cloud;n;cloud;cloud usage;cloud kullanımı;;;Set5 Wed
+423;Clue;n;clue;clue usage;clue kullanımı;;;Set5 Wed
+424;Optimistic;adj;optimistic;optimistic usage;optimistic kullanımı;;;Set5 Wed
+425;Organic;adj;organic;organic usage;organic kullanımı;;;Set5 Wed
+426;Suffer;n;suffer;suffer usage;suffer kullanımı;;;Set5 Thu
+427;Support;n;support;support usage;support kullanımı;;;Set5 Thu
+428;Variety;n;variety;variety usage;variety kullanımı;;;Set5 Thu
+429;Weigh;n;weigh;weigh usage;weigh kullanımı;;;Set5 Thu
+430;Amount;n;amount;amount usage;amount kullanımı;;;Set5 Thu
+431;Register;n;register;register usage;register kullanımı;;;Set5 Thu
+432;Sign;n;sign;sign usage;sign kullanımı;;;Set5 Thu
+433;Emotion;n;emotion;emotion usage;emotion kullanımı;;;Set5 Thu
+434;Fat;n;fat;fat usage;fat kullanımı;;;Set5 Thu
+435;Crop;n;crop;crop usage;crop kullanımı;;;Set5 Thu
+436;Envelope;n;envelope;envelope usage;envelope kullanımı;;;Set5 Thu
+437;Gap;n;gap;gap usage;gap kullanımı;;;Set5 Thu
+438;Pandemic;adj;pandemic;pandemic usage;pandemic kullanımı;;;Set5 Thu
+439;Pesticide;n;pesticide;pesticide usage;pesticide kullanımı;;;Set5 Thu
+440;Pessimistic;adj;pessimistic;pessimistic usage;pessimistic kullanımı;;;Set5 Thu
+441;Plain;n;plain;plain usage;plain kullanımı;;;Set5 Thu
+442;Average;n;average;average usage;average kullanımı;;;Set5 Fri
+443;Basket;n;basket;basket usage;basket kullanımı;;;Set5 Fri
+444;Bottom;n;bottom;bottom usage;bottom kullanımı;;;Set5 Fri
+445;Confidence;n;confidence;confidence usage;confidence kullanımı;;;Set5 Fri
+446;Ingredient;adj;ingredient;ingredient usage;ingredient kullanımı;;;Set5 Fri
+447;Freedom;n;freedom;freedom usage;freedom kullanımı;;;Set5 Fri
+448;Memory;adj;memory;memory usage;memory kullanımı;;;Set5 Fri
+449;Philosophy (of something);n;philosophy;philosophy usage;philosophy kullanımı;;;Set5 Fri
+450;Topic;adj;topic;topic usage;topic kullanımı;;;Set5 Fri
+451;Quiet;n;quiet;quiet usage;quiet kullanımı;;;Set5 Fri
+452;Pin (Code);n;pin;pin usage;pin kullanımı;;;Set5 Fri
+453;Receipt;n;receipt;receipt usage;receipt kullanımı;;;Set5 Fri
+454;Saucer;n;saucer;saucer usage;saucer kullanımı;;;Set5 Fri
+455;Scenery;n;scenery;scenery usage;scenery kullanımı;;;Set5 Fri
+456;Thumb;n;thumb;thumb usage;thumb kullanımı;;;Set5 Fri
+457;Indoors;n;indoors;indoors usage;indoors kullanımı;;;Set5 Fri
+458;Imagination;n;imagination;imagination usage;imagination kullanımı;;;Set6 Mon
+459;Publish;n;publish;publish usage;publish kullanımı;;;Set6 Mon
+460;Pump;n;pump;pump usage;pump kullanımı;;;Set6 Mon
+461;Relation;n;relation;relation usage;relation kullanımı;;;Set6 Mon
+462;Statement;adj;statement;statement usage;statement kullanımı;;;Set6 Mon
+463;Calculate;v;calculate;calculate usage;calculate kullanımı;;;Set6 Mon
+464;Influence;n;influence;influence usage;influence kullanımı;;;Set6 Mon
+465;Install;n;install;install usage;install kullanımı;;;Set6 Mon
+466;Note;n;note;note usage;note kullanımı;;;Set6 Mon
+467;Produce;n;produce;produce usage;produce kullanımı;;;Set6 Mon
+468;Knock (on the door);n;knock;knock usage;knock kullanımı;;;Set6 Mon
+469;Lower;n;lower;lower usage;lower kullanımı;;;Set6 Mon
+470;Pour;n;pour;pour usage;pour kullanımı;;;Set6 Mon
+471;Quit;n;quit;quit usage;quit kullanımı;;;Set6 Mon
+472;Slip;n;slip;slip usage;slip kullanımı;;;Set6 Mon
+473;Official;adj;official;official usage;official kullanımı;;;Set6 Mon
+474;Race;n;race;race usage;race kullanımı;;;Set6 Mon
+475;Run out of;n;run out of;run out of usage;run out of kullanımı;;;Set6 Mon
+476;Stick;n;stick;stick usage;stick kullanımı;;;Set6 Tue
+477;Translate;v;translate;translate usage;translate kullanımı;;;Set6 Tue
+478;View;n;view;view usage;view kullanımı;;;Set6 Tue
+479;Battery;n;battery;battery usage;battery kullanımı;;;Set6 Tue
+480;Detail;n;detail;detail usage;detail kullanımı;;;Set6 Tue
+481;Serve;n;serve;serve usage;serve kullanımı;;;Set6 Tue
+482;Succeed;n;succeed;succeed usage;succeed kullanımı;;;Set6 Tue
+483;wish;n;wish;wish usage;wish kullanımı;;;Set6 Tue
+484;Charity (organization);n;charity;charity usage;charity kullanımı;;;Set6 Tue
+485;Colleague;n;colleague;colleague usage;colleague kullanımı;;;Set6 Tue
+486;Smell;n;smell;smell usage;smell kullanımı;;;Set6 Tue
+487;Wave;n;wave;wave usage;wave kullanımı;;;Set6 Tue
+488;Ancestor;n;ancestor;ancestor usage;ancestor kullanımı;;;Set6 Tue
+489;Ceremony;n;ceremony;ceremony usage;ceremony kullanımı;;;Set6 Tue
+490;Coin;n;coin;coin usage;coin kullanımı;;;Set6 Tue
+491;Kindness;n;kindness;kindness usage;kindness kullanımı;;;Set6 Tue
+492;Mining;n;mining;mining usage;mining kullanımı;;;Set6 Tue
+493;Stone;n;stone;stone usage;stone kullanımı;;;Set6 Tue
+494;Document;adj;document;document usage;document kullanımı;;;Set6 Wed
+495;Draft;n;draft;draft usage;draft kullanımı;;;Set6 Wed
+496;Function;n;function;function usage;function kullanımı;;;Set6 Wed
+497;Northern;n;northern;northern usage;northern kullanımı;;;Set6 Wed
+498;Eastern;n;eastern;eastern usage;eastern kullanımı;;;Set6 Wed
+499;Western;n;western;western usage;western kullanımı;;;Set6 Wed
+500;Southern;n;southern;southern usage;southern kullanımı;;;Set6 Wed
+501;Rug;n;rug;rug usage;rug kullanımı;;;Set6 Wed
+502;Error;n;error;error usage;error kullanımı;;;Set6 Wed
+503;Ink;n;ink;ink usage;ink kullanımı;;;Set6 Wed
+504;Item;n;item;item usage;item kullanımı;;;Set6 Wed
+505;Lecture;n;lecture;lecture usage;lecture kullanımı;;;Set6 Wed
+506;Bold;n;bold;bold usage;bold kullanımı;;;Set6 Wed
+507;Epidemic;adj;epidemic;epidemic usage;epidemic kullanımı;;;Set6 Wed
+508;Handicap;n;handicap;handicap usage;handicap kullanımı;;;Set6 Wed
+509;Pot;n;pot;pot usage;pot kullanımı;;;Set6 Wed
+510;Rhythm;n;rhythm;rhythm usage;rhythm kullanımı;;;Set6 Wed
+511;Sculpture;n;sculpture;sculpture usage;sculpture kullanımı;;;Set6 Wed
+512;Skin;n;skin;skin usage;skin kullanımı;;;Set6 Thu
+513;Tablet;n;tablet;tablet usage;tablet kullanımı;;;Set6 Thu
+514;Theme;n;theme;theme usage;theme kullanımı;;;Set6 Thu
+515;Artificial;adj;artificial;artificial usage;artificial kullanımı;;;Set6 Thu
+516;Elder;n;elder;elder usage;elder kullanımı;;;Set6 Thu
+517;Assess (performance);n;
+601;worth;n;worth;worth usage;worth kullanımı;;;Set7 Thu
+602;Arrange;n;arrange;arrange usage;arrange kullanımı;;;Set7 Thu
+603;Charge (money);n;charge;charge usage;charge kullanımı;;;Set7 Thu
+604;Confuse;n;confuse;confuse usage;confuse kullanımı;;;Set7 Thu
+605;Fire;n;fire;fire usage;fire kullanımı;;;Set7 Thu
+606;Firm;n;firm;firm usage;firm kullanımı;;;Set7 Thu
+607;Fool;n;fool;fool usage;fool kullanımı;;;Set7 Thu
+608;Harbour;n;harbour;harbour usage;harbour kullanımı;;;Set7 Thu
+609;Impatient/Patient;adj;impatient / patient;impatient example;impatient örnek;;;Set7 Thu
+610;peer;n;peer;peer usage;peer kullanımı;;;Set7 Thu
+611;Remote;n;remote;remote usage;remote kullanımı;;;Set7 Thu
+612;Visual;adj;visual;visual usage;visual kullanımı;;;Set7 Thu
+613;Divide;n;divide;divide usage;divide kullanımı;;;Set7 Thu
+614;Dump;n;dump;dump usage;dump kullanımı;;;Set7 Thu
+615;Dress;n;dress;dress usage;dress kullanımı;;;Set7 Thu
+616;Experiment;adj;experiment;experiment usage;experiment kullanımı;;;Set7 Thu
+617;Director;n;director;director usage;director kullanımı;;;Set7 Fri
+618;Outline;n;outline;outline usage;outline kullanımı;;;Set7 Fri
+619;Print;n;print;print usage;print kullanımı;;;Set7 Fri
+620;Refer;n;refer;refer usage;refer kullanımı;;;Set7 Fri
+621;Aircraft;n;aircraft;aircraft usage;aircraft kullanımı;;;Set7 Fri
+622;Freeze;n;freeze;freeze usage;freeze kullanımı;;;Set7 Fri
+623;Heal;adj;heal;heal usage;heal kullanımı;;;Set7 Fri
+624;Indicate;v;indicate;indicate usage;indicate kullanımı;;;Set7 Fri
+625;Infect;n;infect;infect usage;infect kullanımı;;;Set7 Fri
+626;Infer;n;infer;infer usage;infer kullanımı;;;Set7 Fri
+627;Poster;n;poster;poster usage;poster kullanımı;;;Set7 Fri
+628;Republic;adj;republic;republic usage;republic kullanımı;;;Set7 Fri
+629;Rubbish;n;rubbish;rubbish usage;rubbish kullanımı;;;Set7 Fri
+630;Scissors;n;scissors;scissors usage;scissors kullanımı;;;Set7 Fri
+631;Shadow;n;shadow;shadow usage;shadow kullanımı;;;Set7 Fri
+632;Flood;n;flood;flood usage;flood kullanımı;;;Set7 Fri
+633;Pale;n;pale;pale usage;pale kullanımı;;;Set7 Fri
+634;Bite;n;bite;bite usage;bite kullanımı;;;Set8 Mon
+635;Bow;n;bow;bow usage;bow kullanımı;;;Set8 Mon
+636;Comfort;n;comfort;comfort usage;comfort kullanımı;;;Set8 Mon
+637;Flow;n;flow;flow usage;flow kullanımı;;;Set8 Mon
+638;Lock/Unlock;adj;lock / unlock;lock example;lock örnek;;;Set8 Mon
+639;Trend;n;trend;trend usage;trend kullanımı;;;Set8 Mon
+640;Universe;n;universe;universe usage;universe kullanımı;;;Set8 Mon
+641;Ideal;adj;ideal;ideal usage;ideal kullanımı;;;Set8 Mon
+642;Incredible;adj;incredible;incredible usage;incredible kullanımı;;;Set8 Mon
+643;Downstairs/Upstairs;adj;downstairs / upstairs;downstairs example;downstairs örnek;;;Set8 Mon
+644;Maximum/Minimum;adj;maximum / minimum;maximum example;maximum örnek;;;Set8 Mon
+645;Module;n;module;module usage;module kullanımı;;;Set8 Mon
+646;Pain;n;pain;pain usage;pain kullanımı;;;Set8 Mon
+647;Parental;adj;parental;parental usage;parental kullanımı;;;Set8 Mon
+648;Prince/Princess;adj;prince / princess;prince example;prince örnek;;;Set8 Mon
+649;Scratch;n;scratch;scratch usage;scratch kullanımı;;;Set8 Mon
+650;Scream;n;scream;scream usage;scream kullanımı;;;Set8 Mon
+651;Bin;n;bin;bin usage;bin kullanımı;;;Set8 Mon
+652;Collar;n;collar;collar usage;collar kullanımı;;;Set8 Mon
+653;Duration;n;duration;duration usage;duration kullanımı;;;Set8 Mon
+654;Movement;adj;movement;movement usage;movement kullanımı;;;Set8 Tue
+655;Pronounce;n;pronounce;pronounce usage;pronounce kullanımı;;;Set8 Tue
+656;Revise;v;revise;revise usage;revise kullanımı;;;Set8 Tue
+657;Update;v;update;update usage;update kullanımı;;;Set8 Tue
+658;Canal;adj;canal;canal usage;canal kullanımı;;;Set8 Tue
+659;Achieve;n;achieve;achieve usage;achieve kullanımı;;;Set8 Tue
+660;Admire;n;admire;admire usage;admire kullanımı;;;Set8 Tue
+661;Approve/Disapprove;adj;approve / disapprove;approve example;approve örnek;;;Set8 Tue
+662;Cash;n;cash;cash usage;cash kullanımı;;;Set8 Tue
+663;Category;adj;category;category usage;category kullanımı;;;Set8 Tue
+664;Rule;n;rule;rule usage;rule kullanımı;;;Set8 Tue
+665;Salary;adj;salary;salary usage;salary kullanımı;;;Set8 Tue
+666;Style;n;style;style usage;style kullanımı;;;Set8 Tue
+667;Theory;adj;theory;theory usage;theory kullanımı;;;Set8 Tue
+668;Wage;n;wage;wage usage;wage kullanımı;;;Set8 Tue
+669;Jealous;adj;jealous;jealous usage;jealous kullanımı;;;Set8 Tue
+670;Joy;n;joy;joy usage;joy kullanımı;;;Set8 Tue
+671;Mad;n;mad;mad usage;mad kullanımı;;;Set8 Tue
+672;Priest;n;priest;priest usage;priest kullanımı;;;Set8 Tue
+673;Prize;v;prize;prize usage;prize kullanımı;;;Set8 Tue
+674;Concrete (=cement);n;concrete;concrete usage;concrete kullanımı;;;Set8 Wed
+675;Database;n;database;database usage;database kullanımı;;;Set8 Wed
+676;Equal;adj;equal;equal usage;equal kullanımı;;;Set8 Wed
+677;Exchange-rate;v;exchange-rate;exchange-rate usage;exchange-rate kullanımı;;;Set8 Wed
+678;Gallery;n;gallery;gallery usage;gallery kullanımı;;;Set8 Wed
+679;Combine;n;combine;combine usage;combine kullanımı;;;Set8 Wed
+680;Employ;n;employ;employ usage;employ kullanımı;;;Set8 Wed
+681;Grade (Mark/class);adj;grade (mark / class);grade (mark example;grade (mark örnek;;;Set8 Wed
+682;Panic;adj;panic;panic usage;panic kullanımı;;;Set8 Wed
+683;Promise;v;promise;promise usage;promise kullanımı;;;Set8 Wed
+684;Web;n;web;web usage;web kullanımı;;;Set8 Wed
+685;Actual;adj;actual;actual usage;actual kullanımı;;;Set8 Wed
+686;Ordinary;adj;ordinary;ordinary usage;ordinary kullanımı;;;Set8 Wed
+687;Proper;n;proper;proper usage;proper kullanımı;;;Set8 Wed
+688;Quite;n;quite;quite usage;quite kullanımı;;;Set8 Wed
+689;Royal;adj;royal;royal usage;royal kullanımı;;;Set8 Wed
+690;Slave;n;slave;slave usage;slave kullanımı;;;Set8 Wed
+691;Sleeve;n;sleeve;sleeve usage;sleeve kullanımı;;;Set8 Wed
+692;Suitcase;n;suitcase;suitcase usage;suitcase kullanımı;;;Set8 Wed
+693;Tank (water);n;tank;tank usage;tank kullanımı;;;Set8 Wed
+694;Graph;n;graph;graph usage;graph kullanımı;;;Set8 Thu
+695;Household;n;household;household usage;household kullanımı;;;Set8 Thu
+696;Manner;n;manner;manner usage;manner kullanımı;;;Set8 Thu
+697;Metal;adj;metal;metal usage;metal kullanımı;;;Set8 Thu
+698;Miracle;n;miracle;miracle usage;miracle kullanımı;;;Set8 Thu
+699;Signal;adj;signal;signal usage;signal kullanımı;;;Set8 Thu
+700;Suppose;n;suppose;suppose usage;suppose kullanımı;;;Set8 Thu
+701;Trust;n;trust;trust usage;trust kullanımı;;;Set8 Thu
+702;Budget;n;budget;budget usage;budget kullanımı;;;Set8 Thu
+703;Convenient;adj;convenient;convenient usage;convenient kullanımı;;;Set8 Thu
+704;Rather (than);n;rather;rather usage;rather kullanımı;;;Set8 Thu
+705;Accommodate;v;accommodate;accommodate usage;accommodate kullanımı;;;Set8 Thu
+706;Bother;n;bother;bother usage;bother kullanımı;;;Set8 Thu
+707;Compete (against/with);adj;compete (against / with);compete (against example;compete (against örnek;;;Set8 Thu
+708;costly;adv;costly;costly usage;costly kullanımı;;;Set8 Thu
+709;Thunder;n;thunder;thunder usage;thunder kullanımı;;;Set8 Thu
+710;Tournament;adj;tournament;tournament usage;tournament kullanımı;;;Set8 Thu
+711;Towel;n;towel;towel usage;towel kullanımı;;;Set8 Thu
+712;Constant;adj;constant;constant usage;constant kullanımı;;;Set8 Thu
+713;Eager;n;eager;eager usage;eager kullanımı;;;Set8 Thu
+714;Mud;n;mud;mud usage;mud kullanımı;;;Set8 Fri
+715;Panel (Discussion);n;panel;panel usage;panel kullanımı;;;Set8 Fri
+716;Pride;n;pride;pride usage;pride kullanımı;;;Set8 Fri
+717;Stock (Market);n;stock;stock usage;stock kullanımı;;;Set8 Fri
+718;Tale;n;tale;tale usage;tale kullanımı;;;Set8 Fri
+719;Dishes;n;dishes;dishes usage;dishes kullanımı;;;Set8 Fri
+720;Electricity;n;electricity;electricity usage;electricity kullanımı;;;Set8 Fri
+721;Electronic;adj;electronic;electronic usage;electronic kullanımı;;;Set8 Fri
+722;Expert;n;expert;expert usage;expert kullanımı;;;Set8 Fri
+723;Lane;n;lane;lane usage;lane kullanımı;;;Set8 Fri
+724;Luxury;n;luxury;luxury usage;luxury kullanımı;;;Set8 Fri
+725;Delete;n;delete;delete usage;delete kullanımı;;;Set8 Fri
+726;Imitate;v;imitate;imitate usage;imitate kullanımı;;;Set8 Fri
+727;Kick;n;kick;kick usage;kick kullanımı;;;Set8 Fri
+728;Protest;n;protest;protest usage;protest kullanımı;;;Set8 Fri
+729;React;n;react;react usage;react kullanımı;;;Set8 Fri
+730;Lifetime;n;lifetime;lifetime usage;lifetime kullanımı;;;Set8 Fri
+731;Ridiculous;adj;ridiculous;ridiculous usage;ridiculous kullanımı;;;Set8 Fri
+732;get on/along with;adj;get on / along with;get on example;get on örnek;;;Set8 Fri
+733;get rid of;n;get rid of;get rid of usage;get rid of kullanımı;;;Set8 Fri
+734;Alike;n;alike;alike usage;alike kullanımı;;;Set8 Fri
+Kur 3: 734 kelime, 1 – 734, eksik numara: yok

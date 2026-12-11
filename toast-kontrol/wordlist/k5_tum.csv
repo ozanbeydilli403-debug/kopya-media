@@ -1,0 +1,678 @@
+no;kelime;tür;türkçe;collocation;collocation türkçe;form;diğer anlamlar;hafta
+1;Tube;n;tüp;take|catch the tube;deney tüpü;tube;;Set1 Mon
+2;Boost;v/n;artırmak;give|provide sb with a boost;morali yükseltmek;boost|booster|boosted;desteklemek, yükseliş;Set1 Mon
+3;Treat;v;davranmak;treat sb like|as sth;birine iyi davranmak;treat|treatment;tedavi etmek;Set1 Mon|Set5 Tue
+4;Bind;v;bağlamak;be bound to;bir araya bağlamak;bind|binding|bound;ciltlemek;Set1 Mon
+5;Incentive;n;teşvik;big|considerable;mali teşvik;incentive;özendirici;Set1 Mon
+6;Frozen;adj;donmuş;freeze to death;donmuş gıda;freeze|freezer|frozen;;Set1 Mon
+7;Abortion;n;kürtaj;have an abortion|anti-abortion campaigners;kürtaj yaptırmak;abort|abortion;;Set1 Mon
+8;Prior;adj;önceki;high|major;önceki deneyim;prioritize|priority|prior;öncelikli;Set1 Mon
+9;Terror;n;dehşet;in terror (of)|have a terror of doing something;dehşet içinde;terror;terör;Set1 Mon
+10;Longevity;n;uzun ömür;longevity of sb|sth;uzun yaşamın sırrı;longevity;kalıcılık;Set1 Mon
+11;Energetic;adj;enerjik;renewable|nuclear;enerjik çocuk;energize|energy|energetic;canlı;Set1 Mon
+12;Enforce;v;uygulamak;fully|strictly enforced;yasayı uygulamak;enforce|enforcement|enforced;yürürlüğe koymak;Set1 Mon
+13;Chief;adj/n;baş;chief of police|staff;baş yönetici;chief|chiefly;şef, lider;Set1 Mon
+14;Minimal;adj;asgari;minimal risk|minimal cost;asgari risk;;en az;Set1 Mon|Set4 Mon
+15;Wreck;n/v;enkaz;ship wreck;gemi enkazı;wreck;mahvetmek;Set1 Mon
+16;Reform;n/v;reform;go through reform|carry out;ekonomik reform;reform|reform reformation|reformist;iyileştirmek;Set1 Mon
+17;Intense;adj;yoğun;integrate into|with;yoğun sıcaklık;intensify|intensity|intensive|intense|intensely|intensively;şiddetli;Set1 Mon
+18;Furious;adj;öfkeli;furious at something|somebody;bir şeye öfkeli;furious|furiously;çok kızgın;Set1 Mon
+19;Automate;v;otomatikleştirmek;fully automated|automatic car;üretimi otomatikleştirmek;automate|automation|automatic|automated|automatically;;Set1 Mon
+20;Hire;v;işe almak;hire charge|cost;personel işe almak;hire|hired;kiralamak;Set1 Tue
+21;Merchant;n;tüccar;rich|powerful merchant;yerel tüccar;merchant|merchandise;tacir;Set1 Tue
+22;Rumor;n;dedikodu;spread|hear;dedikodu yaymak;rumor;söylenti;Set1 Tue
+23;Guarantee;n/v;garanti;full|life time guarantee;kaliteyi garanti etmek;guarantee|guaranteed;garanti etmek;Set1 Tue
+24;Chamber;n;oda;council chamber|gas chamber;konsey odası;chamber;salon;Set1 Tue
+25;Burden;n/v;yük;burden sb with problems|be a burden on sb;ağır yük;burden;yüklemek;Set1 Tue
+26;Shade;n/v;gölge;in the shade (of sth);gölgede;shade|shaded;ton;Set1 Tue
+27;Restrain;v;dizginlemek;restrain from|considerable;öfkeyi dizginlemek;restrain|restraint|restrained;engellemek;Set1 Tue
+28;Rejoice;v;sevinmek;rejoice at the news;habere sevinmek;rejoice|rejoicing;coşmak;Set1 Tue
+29;Accumulate;v;birikmek;slowly|rapidly accumulate;servet biriktirmek;accumulate|accumulation|accumulated;biriktirmek;Set1 Tue
+30;Correspond;v;karşılık gelmek;correspond to, correspond with sb, x corresponds with|to y;birbirine uymak;correspond|correspondence;yazışmak;Set1 Tue
+31;Meanwhile;adv;bu arada;meanwhile in the city;bu arada şehirde;meanwhile;aynı zamanda;Set1 Tue
+32;Noble;adj;asil;noble family|blood;asil amaç;nobility|noble;soylu;Set1 Tue
+33;Joint;adj/n;ortak;knee|hip;ortak çaba;joint;eklem;Set1 Tue
+34;Reproduce;v;üremek;the reproductive system;doğal olarak üremek;reproduce|reproduction|reproductive;çoğaltmak;Set1 Tue
+35;Dictate;v;dikte etmek;dictate the terms of an agreement|dictatorial government;koşulları dikte etmek;dictate|dictator|dictatorship|dictatorial;yazdırmak;Set1 Tue
+36;Negotiate;v;müzakere etmek;negotiate with sb|negotiate for a contract;anlaşma müzakere etmek;negotiate|negotiation|negotiator|negotiated|negotiable|non-negotiable;pazarlık yapmak;Set1 Wed
+37;Route;n;rota;scenic route;ticaret rotası;route;güzergah;Set1 Wed
+38;Haste;n;acele;frantic|great haste;aceleyle;haste|hasty|hastily;telaş;Set1 Wed
+39;Fellow;n/adj;arkadaş;fellow traveller;sınıf arkadaşı;fellow;meslektaş;Set1 Wed
+40;Operate;v;çalıştırmak;operate (machinery)|operate on;makine çalıştırmak;operate|operation;ameliyat etmek;Set1 Wed
+41;Careless;adj;dikkatsiz;take care|provide sb with care;dikkatsiz hata;care|care carelessness|careless|carelessly;özensiz;Set1 Wed
+42;Confront;v;yüzleşmek;confront sb;sorunla yüzleşmek;confront|confrontation;karşı karşıya gelmek;Set1 Wed
+43;Flesh;n;et;raw flesh|flesh and blood;çiğ et;flesh;ten;Set1 Wed
+44;Hostile;adj;düşmanca;hostile to|towards;düşmanca ortam;hostility|hostile;hasmane;Set1 Wed
+45;Procedure;n;prosedür;complex|complicated;standart prosedür;procedure;işlem;Set1 Wed
+46;Resist;v;direnmek;organized|political resistance;değişime direnmek;resist|resistance|irresistible;karşı koymak;Set1 Wed
+47;Mutual;adj;karşılıklı;mutual trust|respect;karşılıklı saygı;mutual|mutually;ortak;Set1 Wed
+48;Conclude;v;sonuçlandırmak;conclude a report|conclude that;raporu sonuçlandırmak;;çıkarım yapmak;Set1 Wed
+49;Swing;v/n;sallanmak;swing back and forth;ileri geri sallanmak;swing;sallamak, salıncak;Set1 Wed
+50;Evaporate;v;buharlaşmak;evaporate sth|water evaporates over time;su buharlaşır;evaporate|evaporation;yok olmak;Set1 Wed
+51;Flaw;n;kusur;flaw in, serious flaw, major flaw, basic flaw, minor flaw, seriously flawed, fundamentally flawed;büyük kusur;flaw|flawed|flawless;eksiklik;Set1 Wed
+52;Unify;v;birleştirmek;unify a country;ülkeyi birleştirmek;unify|unification|unified;bütünleştirmek;Set1 Wed
+53;Finite/Infinite;adj;sonlu / sonsuz;finite resources;sonlu kaynaklar;;;Set1 Thu
+54;Indefinite/definite;adj;indefinite / definite;Indefinite|definite article;indefinite örnek;indefinite|definite|indefinitely|definitely;;Set1 Thu
+55;Administer;v;yönetmek;administer an exam|administrative duties;test uygulamak;administer|administration|administrative;idare etmek;Set1 Thu
+56;Declare;v;ilan etmek;declare a state of emergency declare a war|declare sth illegal;savaş ilan etmek;declare|declaration|declarative;açıklamak;Set1 Thu
+57;Automatic;adj;otomatik;automatic door|automatic response;otomatik kapı;;;Set1 Thu
+58;Replicate;v;kopyalamak;replicate the original experiment;sonuçları kopyalamak;replicate|replica;çoğaltmak;Set1 Thu
+59;Apologize;v;özür dilemek;apologize for being late;geç kaldığı için özür dilemek;;;Set1 Thu
+60;Confirm;v;onaylamak;wait for|have;rezervasyonu onaylamak;confirm|confirmation|confirmed;doğrulamak;Set1 Thu
+61;Jewel;n;mücevher;political|complete;değerli mücevher;jewel|jewelry;;Set1 Thu
+62;Proceed;v;ilerlemek;decide to|intend to proceed criminal;planla ilerlemek;proceed|proceedings;devam etmek;Set1 Thu
+63;Dispose;v;bertaraf etmek;clearly|prominently;atıkları bertaraf etmek;dispose|disposal|disposable;elden çıkarmak;Set1 Thu
+64;Session;n;oturum;training session|morning session;eğitim oturumu;session;seans;Set1 Thu
+65;Civil;adj;sivil;be civil to sb|civil war;sivil haklar;civilian|civil;medeni;Set1 Thu
+66;Smart;adj;zeki;smart student|smart phone;zeki öğrenci;smartness|smart|smartly;akıllı, şık;Set1 Thu
+67;Compose;v;oluşturmak;compose a poem|song;müzik bestelemek;compose|composer|composition;yazmak;Set1 Thu
+68;Hack;v;hacklemek;hack into, life hack;sisteme sızmak;hack|hacker;kesmek;Set1 Thu
+69;Inferior;adj;düşük;inferior to somebody|something;düşük kalite;Inferiority|inferior;alt düzey;Set1 Thu
+70;Properly;adv;uygun şekilde;proper name|behavior;uygun şekilde çalışmak;proper|improper|properly|improperly;düzgünce;Set1 Fri
+71;Stove;n;ocak;gas stove|kitchen stove;gazlı ocak;stove;soba;Set1 Fri
+72;Vehicle;n;araç;motor vehicle;motorlu araç;vehicle;taşıt;Set1 Fri
+73;Prospective;adj;muhtemel;Prospective buyers|employers;muhtemel alıcılar;prospect|prospective;gelecekteki;Set1 Fri
+74;Preliminary;adj;ön;preliminary stages|as a preliminary;ön rapor;preliminary;hazırlık;Set1 Fri
+75;Upward;adj/adv;yukarı doğru;upward trend|movement;yukarı yönlü eğilim;upward;;Set1 Fri
+76;Attorney;n;avukat;defense attorney|district attorney;savunma avukatı;attorney;;Set1 Fri
+77;Domain;n;alan;private|public domain;kamu alanı;domain;etki alanı;Set1 Fri
+78;Ahead;adv;ileride;be ahead of sth|in the days;programın önünde;ahead;önde;Set1 Fri
+79;Undertake;v;üstlenmek;undertake responsibility;proje üstlenmek;undertake;girişmek;Set1 Fri
+80;Attain;v;ulaşmak;perfectly|fully;hedefe ulaşmak;attain|attainability|attainable|unattainable;elde etmek;Set1 Fri
+81;Cite;v;alıntılamak;works cited;kaynak göstermek;cite|citation|cited;atıf yapmak;Set1 Fri
+82;Applaud;v;alkışlamak;applaud a decision|applaud loudly;kararı alkışlamak;applaud|applause;takdir etmek;Set1 Fri
+83;Blind;adj;kör;sth blinds sb;kör nokta;blind;;Set1 Fri
+84;Tension;n;gerginlik;political tension|muscle tension;siyasi gerginlik;tension|tense;gerilim;Set1 Fri
+85;Betray;v;ihanet etmek;Betray somebody|something;güvene ihanet etmek;betray|betrayal;;Set1 Fri
+86;Considerate;adj;düşünceli;considerate of sb to do smth|considerate towards sb;düşünceli komşu;consider|(re)consideration|Considerate inconsiderate considerable|considerably;anlayışlı;Set1 Fri
+87;Host;n/v;ev sahibi;host a meeting|conference;konferansa ev sahipliği yapmak;host;sunucu;Set1 Fri
+88;Arm;n;arm;to be armed with a gun an armed robber|robbery;arm kullanımı;arm|Armed unarmed;;Set2 Mon
+89;Heel;n;heel;high-heels;heel kullanımı;heel;;Set2 Mon
+90;Bend;n;bend;bend over|down;bend kullanımı;bend;;Set2 Mon
+91;Lord;n;lord;Good Lord!;lord kullanımı;lord;;Set2 Mon
+92;Curse;n;curse;curse for;curse kullanımı;curse;;Set2 Mon
+93;Blink;n;blink;a light blinks|in the blink of an eye;blink kullanımı;blink;;Set2 Mon
+94;Exploit;n;exploit;military|sexual exploit;exploit kullanımı;exploit|exploitation;;Set2 Mon
+95;Ideological;adj;ideological;dominant|official;ideological kullanımı;ideology|ideological|ideologically;;Set2 Mon
+96;Agenda;n;agenda;political|economic;agenda kullanımı;agenda;;Set2 Mon
+97;Potential;adj;potential;reach|realize;potential kullanımı;potential|potentially;;Set2 Mon
+98;Outbreak;n;outbreak;outbreak of disease;outbreak kullanımı;outbreak;;Set2 Mon
+99;Harvest;n;harvest;good|large;harvest kullanımı;harvest|harvester;;Set2 Mon
+100;Prevalent;adj;prevalent;the prevalence of smoking|prevalent diseases;prevalent kullanımı;prevalence|prevalent;;Set2 Mon
+101;Underestimate;v;underestimate;underestimate the|importance;underestimate kullanımı;underestimate;;Set2 Mon
+102;Liable;adj;liable;Liable for sth|Liable to do sth;liable kullanımı;liability|liable;;Set2 Mon
+103;assemble;n;assemble;The crowd|the team assembled;assemble kullanımı;assemble|assembly;;Set2 Mon
+104;Inborn;n;inborn;Inborn ability|inborn quality;inborn kullanımı;inborn;;Set2 Mon
+105;Equivalent;adj;equivalent;equivalent to, equivalent of;equivalent kullanımı;equivalence|equivalent;;Set2 Mon
+106;Absolute;n;absolute;have absolute confidence|absolutely amazing;absolute kullanımı;absolute|absolutely;;Set2 Tue
+107;Timely;adv;timely;in a timely manner|fashion;timely kullanımı;time|timely;;Set2 Tue
+108;Shift;n;shift;shift|attention;shift kullanımı;shift;;Set2 Tue|Set8 Tue
+109;Neglect;n;neglect;be accused of|guilty of negligence;neglect kullanımı;neglect|negligence|neglected|negligent|negligible;;Set2 Tue
+110;Exception;n;exception;no exception|make an exception;exception kullanımı;exception|exceptional|exceptionally;;Set2 Tue
+111;Drive;adj;drive;be driven by something;drive kullanımı;drive;;Set2 Tue
+112;Plot;n;plot;plot of a film|story;plot kullanımı;plot;;Set2 Tue
+113;Compile;n;compile;compile sth from|for sth;compile kullanımı;compile|compilation;;Set2 Tue
+114;Accustomed;n;accustomed;be|become;accustomed kullanımı;accustomed;;Set2 Tue
+115;Sole;n;sole;solely responsible;sole kullanımı;sole|solely;;Set2 Tue
+116;Radical;adj;radical;radical changes|ideas;radical kullanımı;radical|radically;;Set2 Tue
+117;Contaminate;v;contaminate;be|become contaminated by sth;contaminate kullanımı;contaminate|contamination|contaminated;;Set2 Tue
+118;Inevitable;adj;inevitable;inevitable result|consequence;inevitable kullanımı;inevitable|inevitably;;Set2 Tue
+119;Accountable;adj;accountable;on account of|bank account;accountable kullanımı;account|account accountability|accountable;;Set2 Tue
+120;Rubber;n;rubber;rubber gloves;rubber kullanımı;rubber;;Set2 Tue
+121;Deteriorate;v;deteriorate;his health|conditions;deteriorate kullanımı;deteriorate|deterioration|deteriorating;;Set2 Tue
+122;Demolish;n;demolish;demolish an old building|demolish an argument;demolish kullanımı;demolish|demolition|demolished;;Set2 Tue
+123;Thread;n;thread;thread a needle|loose threads;thread kullanımı;thread;;Set2 Tue
+124;Nuclear;n;nuclear;nuclear power;nuclear kullanımı;nuclear;;Set2 Wed
+125;Sharp;n;sharp;sharp edge;sharp kullanımı;sharpen|sharpener|sharp;;Set2 Wed
+126;Gifted;n;gifted;be gifted in;gifted kullanımı;gift|gifted;;Set2 Wed
+127;Rebel;n;rebel;rebel against sth|rebel forces;rebel kullanımı;rebel|rebellion|rebellious;;Set2 Wed
+128;Beneficiary;adj;beneficiary;beneficiary of;beneficiary kullanımı;beneficiary;;Set2 Wed
+129;Disrespect;n;disrespect;demonstrate|show;disrespect kullanımı;disrespect|respectful|disrespectful;;Set2 Wed
+130;Subconscious;adj;subconscious;the subconscious mind|subconscious desires;subconscious kullanımı;subconscious|subconsciously;;Set2 Wed
+131;Dig;n;dig;differentiate between|differentiate from;dig kullanımı;dig|digger;;Set2 Wed
+132;Conscience;n;conscience;conscience usage;conscience kullanımı;conscience;;Set2 Wed
+133;Coal;adj;coal;coal usage;coal kullanımı;;;Set2 Wed
+134;Incorporate;v;incorporate;incorporate sth into|in sth;incorporate kullanımı;incorporate|incorporated;;Set2 Wed
+135;Cater;n;cater;cater for|to needs;cater kullanımı;cater;;Set2 Wed
+136;Liberal;adj;liberal;liberal leader|party;liberal kullanımı;liberate|liberty|liberal;;Set2 Wed
+137;Conservative;adj;conservative;conservative usage;conservative kullanımı;conservatism|conservative;;Set2 Wed
+138;desert;n;desert;the town is an intellectual desert.|be lost in the desert;desert kullanımı;desert;;Set2 Wed
+139;Instance;n;instance;to conduct careful|close;instance kullanımı;instance;;Set2 Wed
+140;Advocate;v;advocate;advocate for|be an advocate of;advocate kullanımı;advocate|advocate advocacy;;Set2 Wed
+141;Alert;n;alert;on the alert for something|to stay alert;alert kullanımı;alert;;Set2 Wed
+142;Backbone;n;backbone;backbone usage;backbone kullanımı;backbone;;Set2 Thu
+143;Cease;n;cease;declare|negotiate ceasefire;cease kullanımı;cease|ceasefire;;Set2 Thu
+144;Copyright;n;copyright;own|hold the copyright on sth;copyright kullanımı;copyright;;Set2 Thu
+145;Beneath;n;beneath;beneath usage;beneath kullanımı;beneath;;Set2 Thu
+146;Humid;n;humid;a humid climate|high;humid kullanımı;humidify|humidity|humid;;Set2 Thu
+147;Sword;n;sword;sword usage;sword kullanımı;sword;;Set2 Thu
+148;Modify;v;modify;genetically- modified food|modification to;modify kullanımı;modify|modification|modified;;Set2 Thu
+149;Additive;adj;additive;food additive;additive kullanımı;add|addition|additive|additional;;Set2 Thu
+150;Periodical;adj;periodical;periodical usage;periodical kullanımı;periodical;;Set2 Thu
+151;Manipulate;v;manipulate;Easily|deliberately manipulate sb;manipulate kullanımı;manipulate|Manipulation|manipulator|manipulative;;Set2 Thu
+152;Numerous;adj;numerous;numerous occasions;numerous kullanımı;number|numerous;;Set2 Thu
+153;Dam;n;dam;build a dam;dam kullanımı;dam;;Set2 Thu
+154;Coordinate;v;coordinate;coordinate with|lack of;coordinate kullanımı;coordinate|coordination|coordinated;;Set2 Thu
+155;Diagnose;n;diagnose;to diagnose correctly|wrongly;diagnose kullanımı;diagnose|diagnosis|diagnostic;;Set2 Thu
+156;Peculiar;n;peculiar;become|remain peculiar;peculiar kullanımı;peculiarity|peculiar|peculiarly;;Set2 Thu
+157;Lawsuit;n;lawsuit;file a lawsuit against sb|win;lawsuit kullanımı;lawsuit;;Set2 Thu
+158;Vulnerable;adj;vulnerable;vulnerable to somebody & something|extremely vulnerable;vulnerable kullanımı;vulnerability|vulnerable|vulnerably;;Set2 Thu
+159;Devastate;v;devastate;be devastated by sth (e.g. war, natural disaster)|(severely) devastate sth;devastate kullanımı;devastate|devastation|devastating|devastatingly;;Set2 Thu
+160;Confidential;adj;confidential;keep records confidential|strictly confidential;confidential kullanımı;confidentiality|confidential|confidentially;;Set2 Thu
+161;Emit;n;emit;carbon dioxide emissions|emission levels;emit kullanımı;emit|emission;;Set2 Fri
+162;Preservation;n;preservation;environmental|building preservation;preservation kullanımı;preserve|preservation|preservative;;Set2 Fri
+163;Rush;n;rush;do sth in a rush|rush to do sth;rush kullanımı;rush;;Set2 Fri
+164;Compensate;v;compensate;compensate for sth|get;compensate kullanımı;compensate|compensation|compensated;;Set2 Fri
+165;Commentary;adj;commentary;radio|sports;commentary kullanımı;commentary;;Set2 Fri
+166;Lid;n;lid;put a lid on sth;lid kullanımı;lid;;Set2 Fri
+167;Deter;n;deter;deterrent law|deter sb from doing sb;deter kullanımı;deter|deterrent;;Set2 Fri
+168;Nuisance;n;nuisance;awful|terrible nuisance;nuisance kullanımı;nuisance;;Set2 Fri
+169;Humiliate;v;humiliate;humiliating defeat|humiliate sb;humiliate kullanımı;humiliate|humiliation|humiliating;;Set2 Fri
+170;Commodity;n;commodity;basic|common;commodity kullanımı;commodity;;Set2 Fri
+171;Recruit;n;recruit;recruit staff;recruit kullanımı;recruit|recruitment|recruiter;;Set2 Fri
+172;Logic;adj;logic;logic usage;logic kullanımı;logic|logical|illogical|logically|illogically;;Set2 Fri
+173;Border;n;border;on the|across the border;border kullanımı;border;;Set2 Fri
+174;Labour;n;labour;labour usage;labour kullanımı;;;Set2 Fri
+175;Threat;n;threat;threat usage;threat kullanımı;;;Set2 Fri
+176;Vanish;n;vanish;vanish into thin air|vanishing rainforests;vanish kullanımı;vanish|vanishing;;Set2 Fri
+177;Worthwhile;n;worthwhile;A worthwhile career|worthwhile use of your time;worthwhile kullanımı;worthwhile;;Set2 Fri
+178;Disrupt;n;disrupt;disrupt the flow of sth, disruptive behavior, disruption of sth, economic|major;disrupt kullanımı;disrupt|disruption|disruptive;;Set2 Fri
+179;Compulsory;adj;compulsory;compulsory education|retirement;compulsory kullanımı;compulsory;;Set2 Fri
+180;Tight/Loose;adj;tight / loose;tight example;tight örnek;tighten|loosen|tight|loose|tightly|loosely;;Set3 Mon
+181;Pipe;n;pipe;water pipe;pipe kullanımı;pipe;;Set3 Mon
+182;Inner;n;inner;find your inner motivation;inner kullanımı;inner;;Set3 Mon
+183;Hinder;n;hinder;be likely to|tend to hinder;hinder kullanımı;hinder|hindrance;;Set3 Mon
+184;Feasible;adj;feasible;economically|technically;feasible kullanımı;feasibility|feasible|infeasible;;Set3 Mon
+185;Vain;n;vain;in vain|vain attempt;vain kullanımı;vain;;Set3 Mon
+186;Famine;n;famine;widespread famine|die of famine;famine kullanımı;famine;;Set3 Mon
+187;Inhabit;n;inhabit;be inhabited by (birds)|native inhabitants;inhabit kullanımı;inhabit|inhabitant;;Set3 Mon
+188;Trouble;n;trouble;have trouble with|ask for trouble;trouble kullanımı;trouble|troubling;;Set3 Mon
+189;Hang;n;hang;hang upside down|hang;hang kullanımı;hang;;Set3 Mon
+190;Mentality;n;mentality;mentality of teenagers|mental disorder;mentality kullanımı;mentality|mental|mentally;;Set3 Mon
+191;Multiple;n;multiple;multiple choice;multiple kullanımı;multiple;;Set3 Mon|Set7 Wed
+192;Proportion;n;proportion;proportion of sth;proportion kullanımı;proportion;;Set3 Mon
+193;Tremble;n;tremble;tremble with anger|fear;tremble kullanımı;tremble|trembling;;Set3 Mon
+194;Assure;n;assure;assure sb|assuring parent;assure kullanımı;assure|assurance|assuring|assured;;Set3 Mon
+195;Incurable/curable;adj;incurable / curable;incurable disease|illness;incurable örnek;cure|incurable|curable;;Set3 Mon
+196;Distinct;n;distinct;become|remain distinct;distinct kullanımı;distinction|Distinct distinctive;;Set3 Mon
+197;So-called;n;so-called;so-called usage;so-called kullanımı;so-called;;Set3 Mon
+198;Competence;n;competence;competence in|of;competence kullanımı;competence incompetence|competent incompetent|competently|incompetently;;Set3 Mon
+199;Illegal/Legal;adj;illegal / legal;illegal example;illegal örnek;;;Set3 Tue
+200;Strict;n;strict;strict usage;strict kullanımı;strict|strictly;;Set3 Tue
+201;Uneasy;n;uneasy;uneasy about;uneasy kullanımı;unease|uneasy|uneasily;;Set3 Tue
+202;Lodging;n;lodging;lodging house;lodging kullanımı;lodging;;Set3 Tue
+203;Possess;n;possess;family|personal;possess kullanımı;possess|possession|possessive;;Set3 Tue
+204;Consensus;n;consensus;arrive at|reach a;consensus kullanımı;consensus;;Set3 Tue
+205;Lean;n;lean;lean on sb|lean towards;lean kullanımı;lean;;Set3 Tue
+206;Improbable/probable;adj;improbable / probable;highly probable|probable outcome;improbable örnek;probability|improbable|probable|probably;;Set3 Tue
+207;Constitute;n;constitute;draw up|prepare;constitute kullanımı;constitute|constitution;;Set3 Tue
+208;Sequence;n;sequence;in a ... sequence|out of sequence;sequence kullanımı;sequence|sequential|sequentially;;Set3 Tue
+209;Defend;n;defend;defend against;defend kullanımı;defend|defense|defensive;;Set3 Tue
+210;Attribute;n;attribute;attribute sth to sth else;attribute kullanımı;attribute|attribution|attributive;;Set3 Tue
+211;Proposal;adj;proposal;marriage proposal|propose doing sth;proposal kullanımı;propose|proposal;;Set3 Tue
+212;Insist;n;insist;insist on sth|become;insist kullanımı;insist|insistence|insistent|insistently;;Set3 Tue
+213;Mate;n;mate;class|team;mate kullanımı;mate;;Set3 Tue
+214;End up;n;end up;end up doing sth|end up in a place;end up kullanımı;end up;;Set3 Tue
+215;Dimension;n;dimension;dig for sth;dimension kullanımı;dimension|dimensional;;Set3 Wed
+216;Indirect;n;indirect;Indirect speech;indirect kullanımı;indirect|indirectly;;Set3 Wed
+217;Virtual;adj;virtual;virtual reality;virtual kullanımı;virtual|virtually;;Set3 Wed
+218;Genius;n;genius;genius usage;genius kullanımı;genius;;Set3 Wed
+219;Company;n;company;have company|accompany sb;company kullanımı;accompany|company;;Set3 Wed
+220;Suburb;n;suburb;in a suburb|in the suburbs;suburb kullanımı;suburb|suburban;;Set3 Wed
+221;Shore;n;shore;sea shore;shore kullanımı;shore;;Set3 Wed
+222;Dismiss;n;dismiss;discriminate positively|unfairly;dismiss kullanımı;dismiss|dismissal|dismissive|dismissed;;Set3 Wed
+223;Sting;n;sting;a bee|wasp;sting kullanımı;sting;;Set3 Wed
+224;Trait;n;trait;personality|character trait;trait kullanımı;trait;;Set3 Wed
+225;Resign;n;resign;resign from|announce;resign kullanımı;resign|resignation;;Set3 Wed
+226;Coverage;n;coverage;live coverage;coverage kullanımı;cover|coverage;;Set3 Wed
+227;Fluctuate;v;fluctuate;sharply|considerably fluctuate;fluctuate kullanımı;fluctuate|fluctuation;;Set3 Wed
+228;Deficiency;n;deficiency;deficiency of, iron deficiency, vitamin deficiency, deficient in, deficiency in;deficiency kullanımı;deficiency|deficient;;Set3 Wed
+229;Rest;n;rest;civil|social;rest kullanımı;rest|unrest|restless;;Set3 Wed
+230;Conform;n;conform;conform to;conform kullanımı;conform|conformity|conformist;;Set3 Thu
+231;Stable;adj;stable;in a stable condition|shut;stable kullanımı;stability|instability|stable|unstable;;Set3 Thu
+232;Motivate;v;motivate;poor|low motivation;motivate kullanımı;motivate|motivation|demotivation|motivated|demotivated;;Set3 Thu
+233;Spite;n;spite;in spite of;spite kullanımı;spite|spiteful;;Set3 Thu
+234;Regard;n;regard;regard sth as sth|show;regard kullanımı;regard|regardless;;Set3 Thu
+235;Specialist;n;specialist;specialize in;specialist kullanımı;specialize|specialist|specialized|specially;;Set3 Thu
+236;Namely;adv;namely;namely usage;namely kullanımı;namely;;Set3 Thu
+237;Wing;n;wing;wing usage;wing kullanımı;wing;;Set3 Thu
+238;League;n;league;at the bottom|top of the;league kullanımı;league;;Set3 Thu
+239;Spontaneous;adj;spontaneous;spontaneous reaction|speech;spontaneous kullanımı;spontaneity|spontaneous|spontaneously;;Set3 Thu
+240;Trivial;adj;trivial;trivial matter|problem;trivial kullanımı;trivia|trivial;;Set3 Thu
+241;Dine;n;dine;dine usage;dine kullanımı;dine|dinner;;Set3 Thu
+242;Lifelong;n;lifelong;lifelong learning;lifelong kullanımı;lifelong;;Set3 Thu
+243;Deprive;adj;deprive;deprive sb of sth, social|economic;deprive kullanımı;deprivation|deprived;;Set3 Thu
+244;Harmony;n;harmony;in harmony (with sb|smth);harmony kullanımı;harmony|harmonious;;Set3 Thu
+245;Point out;n;point out;point smth out (to sb)|point out a mistake;point out kullanımı;point out;;Set3 Thu
+246;Urge;n;urge;urge to do sth|urge sb to do sth;urge kullanımı;urge;;Set3 Fri
+247;Direct;n;direct;dine out;direct kullanımı;direct|director;;Set3 Fri
+248;Otherwise;v;otherwise;otherwise usage;otherwise kullanımı;otherwise;;Set3 Fri
+249;Sector;n;sector;public|private sector;sector kullanımı;sector|sectoral;;Set3 Fri
+250;Essence;n;essence;real|true essence;essence kullanımı;essence;;Set3 Fri
+251;Reckon;n;reckon;reckon sth to be sth|I reckon that…;reckon kullanımı;reckon;;Set3 Fri
+252;Maximum;n;maximum;maximum usage;maximum kullanımı;;;Set3 Fri
+253;Proof;n;proof;prove to be innocent|guilty;proof kullanımı;prove|proof|proven;;Set3 Fri
+254;Grand;n;grand;grand usage;grand kullanımı;grandness|grand|grandly;;Set3 Fri
+255;Adjust;n;adjust;adjust usage;adjust kullanımı;;;Set3 Fri
+256;Clap;n;clap;give sb a big clap|clap loudly;clap kullanımı;clap;;Set3 Fri
+257;Transmit disease;n;transmit disease;transmit disease usage;transmit disease kullanımı;;;Set3 Fri
+258;Prize;v;prize;get|receive;prize kullanımı;prize;;Set3 Fri
+259;Angle;n;angle;from an angle|angle of;angle kullanımı;angle;;Set3 Fri
+260;Vision;n;vision;good|normal;vision kullanımı;vision;;Set3 Fri
+261;Meantime;n;meantime;in the meantime;meantime kullanımı;meantime;;Set3 Fri
+262;Convene;n;convene;annual|international;convene kullanımı;convene|convention|conventional|conventionally;;Set3 Fri
+263;Empathy;n;empathy;empathy for|with, empathize with sb;empathy kullanımı;empathize|empathy|empathetic;;Set3 Fri
+264;Drop;n;drop;drop the prices sharply, dramatically|drop sth (yoga class) for sth (aerobics);drop kullanımı;drop;;Set3 Fri
+265;Pile;n;pile;a pile of;pile kullanımı;pile;;Set4 Mon
+266;Hypothetical;adj;hypothetical;acceptable|working hypothesis;hypothetical kullanımı;hypothesis|hypothetical|hypothetically;;Set4 Mon
+267;Shortage;n;shortage;water|food;shortage kullanımı;shortage;;Set4 Mon
+268;Obedience;n;obedience;obedience to;obedience kullanımı;obey|disobey|obedience|disobedience|obedient|disobedient|obediently|disobediently;;Set4 Mon
+269;Outwards;n;outwards;facing|looking outwards;outwards kullanımı;outward|outward(s);;Set4 Mon
+270;Holy;n;holy;holy city|man;holy kullanımı;holy;;Set4 Mon
+271;Expertise;v;expertise;lack|need;expertise kullanımı;expertise|expert;;Set4 Mon
+272;Bundle;n;bundle;bundle of sth|in a bundle;bundle kullanımı;bundle|bundled;;Set4 Mon
+273;Residence;n;residence;residents of a place|residential home;residence kullanımı;reside|residence|resident|residential;;Set4 Mon
+274;Premises;n;premises;on the premises|off the premises;premises kullanımı;premises;;Set4 Mon
+275;Correlation;n;correlation;strong|high;correlation kullanımı;correlate|correlation|correlative;;Set4 Mon
+276;Funeral;adj;funeral;funeral ceremony|service;funeral kullanımı;funeral;;Set4 Mon
+277;Remark;n;remark;make a remark|a rude remark;remark kullanımı;remark;;Set4 Mon
+278;Comprehensive;adj;comprehensive;extremely|fully;comprehensive kullanımı;comprehend|comprehension|comprehensive|comprehensible;;Set4 Mon
+279;Exhaust;n;exhaust;be|feel mentally;exhaust kullanımı;exhaust|exhaustion|exhausted;;Set4 Mon
+280;Restless;adj;restless;restless usage;restless kullanımı;;;Set4 Tue
+281;Invade;n;invade;intrinsic nature of sth, intrinsic quality of sth, intrinsic property of sth, intrinsic to;invade kullanımı;invade|invasion|invader|invaded;;Set4 Tue
+282;Memorial;adj;memorial;memorial|ceremony service;memorial kullanımı;memorial;;Set4 Tue
+283;Foresee;n;foresee;foresee consequences|problems;foresee kullanımı;foresee|foresight|foreseeable|unforeseen;;Set4 Tue
+284;Initiate;v;initiate;take the initiative|have;initiate kullanımı;initiate|initiative;;Set4 Tue
+285;Idle;n;idle;remain|leave;idle kullanımı;idle|idly;;Set4 Tue
+286;Regime;n;regime;new|old;regime kullanımı;regime;;Set4 Tue
+287;Pitch;n;pitch;football pitch;pitch kullanımı;pitch;;Set4 Tue
+288;Deed;n;deed;deed usage;deed kullanımı;deed;;Set4 Tue
+289;Scarce;n;scarce;scarce resources|the scarcity of skilled workers;scarce kullanımı;scarcity|scarce;;Set4 Tue
+290;Breed;n;breed;rare breed|pure breed;breed kullanımı;breed;;Set4 Tue
+291;Motive;adj;motive;motivate sb to do smth|lack;motive kullanımı;motive;;Set4 Tue
+292;Boundary;adj;boundary;common|northern;boundary kullanımı;boundary;;Set4 Tue
+293;Ease;n;ease;great|remarkable ease in;ease kullanımı;ease|easy|easily;;Set4 Tue
+294;Substance;n;substance;substantial amount of sth;substance kullanımı;substance|substantial|substantially;;Set4 Tue
+295;Whisper;n;whisper;whisper sth to sb;whisper kullanımı;whisper;;Set4 Tue
+296;Parameter;n;parameter;set|define;parameter kullanımı;parameter;;Set4 Tue
+297;Refrain;n;refrain;refrain from (doing) smth;refrain kullanımı;refrain;;Set4 Tue
+298;Presumably;adv;presumably;rightly|wrongly presume;presumably kullanımı;presume|presumption|presumably;;Set4 Wed
+299;Mode;n;mode;normal mode;mode kullanımı;mode;;Set4 Wed
+300;Vast;n;vast;vast majority|vastly improved;vast kullanımı;vast|vastly;;Set4 Wed
+301;Facilitate;v;facilitate;further facilitate;facilitate kullanımı;facilitate|facilitation|facilitator;;Set4 Wed
+302;Surround;n;surround;surround usage;surround kullanımı;surround|surrounding;;Set4 Wed
+303;Compromise;v;compromise;agree on|arrive at;compromise kullanımı;compromise|compromised;;Set4 Wed
+304;Melt;n;melt;melt away;melt kullanımı;melt|melting|melted;;Set4 Wed
+305;Pride;n;pride;have pride|out of pride;pride kullanımı;pride|proud|proudly;;Set4 Wed
+306;Schedule/Scheme;adj;schedule / scheme;schedule example;schedule örnek;;;Set4 Wed
+307;Hierarchy;n;hierarchy;hierarchical structure|organisation;hierarchy kullanımı;hierarchy|hierarchical|hierarchically;;Set4 Wed
+308;Deficit;n;deficit;budget|trade deficit;deficit kullanımı;deficit;;Set4 Wed
+309;Simultaneous;adj;simultaneous;simultaneous usage;simultaneous kullanımı;simultaneous|simultaneously;;Set4 Wed
+310;Log;n;log;keep a log|web log;log kullanımı;log;;Set4 Wed
+311;Solid;n;solid;solid usage;solid kullanımı;solid;;Set4 Wed
+312;Literal;adj;literal;literal meaning|sense;literal kullanımı;literal|literally;;Set4 Wed
+313;Notify;v;notify;notify sb of sth, notify sb that, prior notification;notify kullanımı;notify|notification;;Set4 Wed
+314;Devote;n;devote;devote yourself to sth;devote kullanımı;devote|devotion|devoted;;Set4 Thu
+315;Beast;n;beast;beast usage;beast kullanımı;beast|beastly;;Set4 Thu
+316;Compatible;adj;compatible;compatible with;compatible kullanımı;compatibility incompatibility|compatible incompatible;;Set4 Thu
+317;Appendix;n;appendix;sth in the appendix;appendix kullanımı;appendix;;Set4 Thu
+318;Seize;v;seize;seize sth from sb;seize kullanımı;seize;;Set4 Thu
+319;Inclusive;adj;inclusive;possible inclusion|all inclusive;inclusive kullanımı;include|inclusion|inclusive|included;;Set4 Thu
+320;Master;n;master;master and servant|master the art of sth;master kullanımı;master;;Set4 Thu
+321;Shoot;n;shoot;shoot sb in the|leg;shoot kullanımı;shoot;;Set4 Thu
+322;Suspend;n;suspend;total|temporary;suspend kullanımı;suspend|suspension|suspended;;Set4 Thu
+323;Drugstore;n;drugstore;drugstore usage;drugstore kullanımı;drugstore;;Set4 Thu
+324;Gravity;n;gravity;force of gravity;gravity kullanımı;gravity;;Set4 Thu
+325;Fierce;n;fierce;fierce attack|opposition;fierce kullanımı;fierce|fiercely;;Set4 Thu
+326;Notable;adj;notable;notion of sth|notable example;notable kullanımı;note|notion|notable|notably;;Set4 Thu
+327;Generalize;v;generalize;generalize sth|make generalizations about sb;generalize kullanımı;generalize|generalization;;Set4 Thu
+328;Texture;n;texture;textured surface|fabric;texture kullanımı;texture|textured;;Set4 Thu
+329;Grease;n;grease;covered in grease|remove;grease kullanımı;grease;;Set4 Fri
+330;Raw;n;raw;raw material|food;raw kullanımı;raw;;Set4 Fri
+331;Implication;n;implication;implication usage;implication kullanımı;;;Set4 Fri
+332;Blade;n;blade;blade usage;blade kullanımı;blade;;Set4 Fri
+333;Bound;n;bound;within the bounds|out of bounds;bound kullanımı;bound;;Set4 Fri
+334;Pattern;n;pattern;pattern of sth;pattern kullanımı;pattern;;Set4 Fri
+335;Element;adj;element;basic|crucial;element kullanımı;element;;Set4 Fri
+336;Tackle;n;tackle;tackle sb about sth;tackle kullanımı;tackle;;Set4 Fri
+337;Indifferent;adj;indifferent;show indifference to|towards sth;indifferent kullanımı;indifference|indifferent|indifferently;;Set4 Fri
+338;Code;n;code;break|write in code;code kullanımı;code|code encode|coded|encoded;;Set4 Fri
+339;Detect;n;detect;detect usage;detect kullanımı;;;Set4 Fri
+340;Constrain;n;constrain;constraint on;constrain kullanımı;constrain|constraint|constrained;;Set4 Fri
+341;Atmosphere;n;atmosphere;atmosphere usage;atmosphere kullanımı;atmosphere|atmospheric;;Set4 Fri
+342;Supplement;adj;supplement;supplementary information|dietary supplements;supplement kullanımı;supplement|supplementary;;Set4 Fri
+343;Flood;n;flood;flood usage;flood kullanımı;flood|flooded;;Set4 Fri
+344;Hunger;n;hunger;extreme hunger|feel;hunger kullanımı;hunger|hungry;;Set4 Fri
+345;Profound;n;profound;profound effect|influence;profound kullanımı;profound|profoundly;;Set4 Fri
+346;Mechanism;n;mechanism;mechanism for doing smth|mechanism to do smth;mechanism kullanımı;mechanism mechanic|mechanical|mechanically;;Set5 Mon
+347;Outlook;n;outlook;outlook usage;outlook kullanımı;outlook;;Set5 Mon
+348;Transit;n;transit;transit passengers|transit through an airport;transit kullanımı;transit;;Set5 Mon
+349;Overlook;n;overlook;to overlook the sea|lake;overlook kullanımı;overlook;;Set5 Mon
+350;Hopeless/Hopeful;adj;hopeless / hopeful;hopeless example;hopeless örnek;;;Set5 Mon
+351;File;n;file;alphabetically file|fat;file kullanımı;file;;Set5 Mon
+352;Trace;n;trace;trace sth (back) to sth;trace kullanımı;trace;;Set5 Mon
+353;Campaign;n;campaign;campaign usage;campaign kullanımı;;;Set5 Mon
+354;Hook;n;hook;be|become;hook kullanımı;hook|hooked;;Set5 Mon
+355;Despair;n;despair;in|with despair;despair kullanımı;despair|desperation;;Set5 Mon
+356;Hence;n;hence;hence usage;hence kullanımı;hence;;Set5 Mon
+357;Multiply;adv;multiply;multiply smth by smth;multiply kullanımı;multiply|multiplication|multiplied;;Set5 Mon
+358;Settle;n;settle;settled in;settle kullanımı;settle|settlement|settler;;Set5 Mon
+359;Spot;n;spot;spot the difference;spot kullanımı;spot;;Set5 Mon
+360;Guideline;n;guideline;practical|clear;guideline kullanımı;guide|guideline|guided;;Set5 Mon
+361;Erupt;n;erupt;a volcano erupts|a volcanic eruption;erupt kullanımı;erupt|eruption;;Set5 Mon
+362;Draw (to attract attention);n;draw;draw usage;draw kullanımı;;;Set5 Mon
+363;Evoke;n;evoke;evoke memories;evoke kullanımı;evoke;;Set5 Mon
+364;Heritage;n;heritage;preserve cultural|national;heritage kullanımı;heritage;;Set5 Mon
+365;Constant;adj;constant;remain|stay constant;constant kullanımı;constantly;;Set5 Tue
+366;Hip;n;hip;hip usage;hip kullanımı;hip;;Set5 Tue
+367;Wonder;n;wonder;wonder how|technological wonders;wonder kullanımı;wonder;;Set5 Tue
+368;Modest;n;modest;show modesty;modest kullanımı;modesty|modest|modestly;;Set5 Tue
+369;Foster;n;foster;foster a child|foster family;foster kullanımı;foster;;Set5 Tue
+370;Messenger;n;messenger;don't shoot the messenger;messenger kullanımı;message|messenger;;Set5 Tue
+371;Incident;adj;incident;major|serious incident;incident kullanımı;incident|incidence|incidental|incidentally;;Set5 Tue
+372;In charge;n;in charge;be in charge of sth|put sb in charge of sth;in charge kullanımı;charge;;Set5 Tue
+373;Grain;n;grain;grain usage;grain kullanımı;grain;;Set5 Tue
+374;Hero;n;hero;great|brave hero;hero kullanımı;hero|heroine;;Set5 Tue
+375;Brief;n;brief;brief usage;brief kullanımı;brief|briefly;;Set5 Tue
+376;Grab;n;grab;try to|manage to grab;grab kullanımı;grab;;Set5 Wed
+377;Tempt;n;tempt;tempt sb into doing sth;tempt kullanımı;tempt|temptation|tempting;;Set5 Wed
+378;Limb;n;limb;broken|injured;limb kullanımı;limb;;Set5 Wed
+379;Rival;adj;rival;rival company|firm;rival kullanımı;rival|rivalry;;Set5 Wed
+380;Mining;n;mining;mining usage;mining kullanımı;;;Set5 Wed
+381;Address;n;address;address an issue|address the audience;address kullanımı;address;;Set5 Wed
+382;Inspect;n;inspect;carefully|thoroughly inspect;inspect kullanımı;inspect|Inspection|inspector;;Set5 Wed
+383;Split;n;split;split the bill|work;split kullanımı;split;;Set5 Wed
+384;Carriage;n;carriage;horse-drawn|train carriage;carriage kullanımı;carriage;;Set5 Wed
+385;Crown;n;crown;crown usage;crown kullanımı;crown;;Set5 Wed
+386;Scare;n;scare;scare the life|living daylights;scare kullanımı;scare|scared|scary;;Set5 Wed
+387;Fond;n;fond;be fond of great|special fondness;fond kullanımı;fondness|fond;;Set5 Wed
+388;Bother/bothersome;adj;bother / bothersome;bother example;bother örnek;;;Set5 Wed
+389;Reassure;n;reassure;reassure sb|reassuring manner;reassure kullanımı;reassure|reassurance|reassuring|reassuringly;;Set5 Wed
+390;Shelter;n;shelter;animal shelter|shelter sb;shelter kullanımı;shelter;;Set5 Wed
+391;Crack;n;crack;crack usage;crack kullanımı;crack;;Set5 Wed
+392;Depress;n;depress;feel depressed;depress kullanımı;depress|depression|depressive|depressed|depressing|depressively;;Set5 Wed
+393;Reasoning;n;reasoning;reasoning usage;reasoning kullanımı;;;Set5 Wed
+394;Parallel;n;parallel;parallel to;parallel kullanımı;parallel;;Set5 Thu
+395;Engage;n;engage;engage sb in sth|previous;engage kullanımı;engage|engagement|engaged|engaging;;Set5 Thu
+396;Reluctant;adj;reluctant;be reluctant to|reluctance to;reluctant kullanımı;reluctance|reluctant|reluctantly;;Set5 Thu
+397;Hunt;n;hunt;fox|seal;hunt kullanımı;hunt|hunter;;Set5 Thu
+398;Excess;n;excess;excess usage;excess kullanımı;;;Set5 Thu
+399;Jail;n;jail;jail usage;jail kullanımı;;;Set5 Thu
+400;Timeless;adj;timeless;timeless book|movie;timeless kullanımı;time|timeless;;Set5 Thu
+401;Scenario;n;scenario;worst-case|nightmare scenario;scenario kullanımı;scenario;;Set5 Thu
+402;Humble;n;humble;in my humble opinion|humble apologies;humble kullanımı;humble|humbly;;Set5 Thu
+403;Scale;n;scale;on a large scale;scale kullanımı;scale;;Set5 Thu
+404;Evolution;n;evolution;evolution usage;evolution kullanımı;;;Set5 Thu
+405;Tolerate;v;tolerate;tolerance of|towards;tolerate kullanımı;tolerate|tolerance|intolerance|tolerant|intolerant|tolerable|intolerable;;Set5 Thu
+406;Practical;adj;practical;practical person|practicalities of sth;practical kullanımı;practicality|practical|practically;;Set5 Thu
+407;Rigid;n;rigid;be|appear;rigid kullanımı;rigidity|rigid;;Set5 Thu
+408;Grind;n;grind;grind usage;grind kullanımı;grind|grinder;;Set5 Thu
+409;Flame;n;flame;flame usage;flame kullanımı;flame;;Set5 Thu
+410;Powder;n;powder;gun powder;powder kullanımı;powder;;Set5 Fri
+411;Policy;n;policy;foreign|economic;policy kullanımı;policy;;Set5 Fri
+412;Virtue;n;virtue;virtue usage;virtue kullanımı;virtue|virtuous|virtuously;;Set5 Fri
+413;Entitle;n;entitle;be entitled to do sth|entitle sb to do sth entitlement to holiday;entitle kullanımı;entitle|entitlement|entitled;;Set5 Fri
+414;Imprison;n;imprison;falsely|wrongly;imprison kullanımı;imprison|imprisonment;;Set5 Fri
+415;Shield;n;shield;shield against|shield sb;shield kullanımı;shield;;Set5 Fri
+416;Dare;n;dare;How dare you!|I dare you to ...;dare kullanımı;dare|daring;;Set5 Fri
+417;Military;adj;military;military forces|military action;military kullanımı;military|militarily;;Set5 Fri
+418;Exceed;n;exceed;expected to|likely to;exceed kullanımı;exceed|excess|excessive|excessively;;Set5 Fri
+419;Life expectancy;n;life expectancy;life expectancy usage;life expectancy kullanımı;;;Set5 Fri
+420;Penalty;n;penalty;pay a penalty|a penalty of up to three years in prison;penalty kullanımı;penalize|penalty;;Set5 Fri
+421;Plug;n;plug;pull the plug|plug sth in;plug kullanımı;plug|plugged|unplugged;;Set5 Fri
+422;Glue;n;glue;put on glue;glue kullanımı;glue;;Set5 Fri
+423;Sentence;n;sentence;sentence sb to sth (e.g. jail time, labor, etc.)|be sentenced to death;sentence kullanımı;sentence;;Set5 Fri
+424;Extrinsic;adj;extrinsic;extrinsic rewards|motivation;extrinsic kullanımı;extrinsic|extrinsically;;Set5 Fri
+425;Intrinsic;adj;intrinsic;to intervene (in) (smth) directly|a police;intrinsic kullanımı;intrinsic|intrinsically;;Set5 Fri
+426;Opt;n;opt;opt for|opt to do smth;opt kullanımı;opt|option|optional;;Set5 Fri
+427;Hollow;n;hollow;dark|natural;hollow kullanımı;hollow;;Set6 Mon
+428;Stare (at);n;stare;stare (at);stare kullanımı;stare;;Set6 Mon
+429;Persist;n;persist;persist in|show persistence;persist kullanımı;persist|persistence|persistent|persistently;;Set6 Mon
+430;Gentle;n;gentle;appear|look;gentle kullanımı;gentleman|gentle|gently;;Set6 Mon
+431;Hardship;n;hardship;cause|endure;hardship kullanımı;hardship|hard;;Set6 Mon
+432;Dominate;v;dominate;achieve|assert dominance over sb;dominate kullanımı;dominate|dominance|domination|dominant|dominantly;;Set6 Mon
+433;Bribe;n;bribe;bribe sb to do sth|bribe sb with sth;bribe kullanımı;bribe|bribery;;Set6 Mon
+434;Illuminate;v;illuminate;illuminate sth|be illuminated by sth;illuminate kullanımı;illuminate|illumination|illuminating;;Set6 Mon
+435;Basis;n;basis;base sth on sth|basis for;basis kullanımı;base|basis|basic|basically;;Set6 Mon
+436;Horizontal/Vertical;adj;horizontal / vertical;Horizontal|Vertical line;horizontal örnek;horizontal|vertical|horizontally|vertically;;Set6 Mon
+437;Relief;n;relief;considerable|deep;relief kullanımı;relieve|relief|relieved;;Set6 Mon
+438;Stiff;n;stiff;stiff joints;stiff kullanımı;stiff;;Set6 Mon
+439;Party ( a third party);n;party;party usage;party kullanımı;;;Set6 Mon
+440;Downward;n;downward;downward usage;downward kullanımı;downward|downwards;;Set6 Mon
+441;Cultivate;v;cultivate;cultivate land|cultivate an image;cultivate kullanımı;cultivate|cultivation|cultivated;;Set6 Mon
+442;Dialect;n;dialect;Chinese|Yorkshire dialect;dialect kullanımı;dialect;;Set6 Mon
+443;Flourish;n;flourish;flourishing economy;flourish kullanımı;flourish|flourishing;;Set6 Mon
+444;Loyal;adj;loyal;extremely|very loyal;loyal kullanımı;loyalty|disloyalty|loyal|disloyal|loyally;;Set6 Mon
+445;Foundation;n;foundation;The British Heart|Foundation;foundation kullanımı;found|foundation|founded;;Set6 Tue
+446;Expense;n;expense;leading|medical;expense kullanımı;expense|expensive;;Set6 Tue
+447;Abstract;n;abstract;abstract idea|concept;abstract kullanımı;abstract|abstraction;;Set6 Tue
+448;Fur;n;fur;thick|soft;fur kullanımı;fur|furry;;Set6 Tue
+449;Mixed;n;mixed;ethnically|socially;mixed kullanımı;mix|mixture|mixed;;Set6 Tue
+450;Stir;n;stir;stir sth with sth|stir sth in;stir kullanımı;stir;;Set6 Tue
+451;Utilize;v;utilize;utility room;utilize kullanımı;utilize|utility|utilizable;;Set6 Tue
+452;Terminate;v;terminate;early|sudden termination;terminate kullanımı;terminate|termination|terminator|terminated;;Set6 Tue
+453;Plough;n;plough;plough through sth;plough kullanımı;plough;;Set6 Tue
+454;Pinch;n;pinch;a pinch of;pinch kullanımı;pinch;;Set6 Tue
+455;Furnish;n;furnish;fully furnished|garden;furnish kullanımı;furnish|furniture|furnished;;Set6 Tue
+456;Bear;n;bear;to be|become bearable;bear kullanımı;bear|bearable|unbearable;;Set6 Tue
+457;Slight;n;slight;slight difference;slight kullanımı;slight|slightly;;Set6 Tue
+458;Exhibit;n;exhibit;small|important;exhibit kullanımı;exhibit|exhibition;;Set6 Tue
+459;Fitness;n;fitness;fitness usage;fitness kullanımı;fitness|fit;;Set6 Wed
+460;Improper/Proper;adj;improper / proper;proper way|place;improper örnek;improper|proper|properly improperly;;Set6 Wed
+461;Splendid;n;splendid;splendid usage;splendid kullanımı;splendid|splendidly;;Set6 Wed
+462;Projection;n;projection;projection usage;projection kullanımı;project|projection;;Set6 Wed
+463;Random;n;random;random sample|selection;random kullanımı;random|randomly;;Set6 Wed
+464;Scope;n;scope;beyond|outside;scope kullanımı;scope;;Set6 Wed
+465;Fundamental;adj;fundamental;seem|remain;fundamental kullanımı;fundamental|fundamentally;;Set6 Wed
+466;Precious;adj;precious;precious stone;precious kullanımı;precious;;Set6 Wed
+467;Facility;n;facility;childcare|leisure facilities;facility kullanımı;facility;;Set6 Wed
+468;Neat;n;neat;neat usage;neat kullanımı;neatness|neat|neatly;;Set6 Wed
+469;Label;n;label;put a label on sth|label sb as smth;label kullanımı;label;;Set6 Wed
+470;Instruct;n;instruct;Instances of discrimination|violence;instruct kullanımı;instruct|instruction instructor;;Set6 Wed
+471;Spill;n;spill;cry over spilt milk;spill kullanımı;spill|spilt;;Set6 Wed
+472;Sincere;n;sincere;insincere smile|promise;sincere kullanımı;sincerity|insincerity|sincere|insincere|sincerely|insincerely;;Set6 Wed
+473;Edge;n;edge;on the edge;edge kullanımı;edge;;Set6 Wed
+474;Sue;n;sue;sue (sb) for negligence|sue for damages;sue kullanımı;sue;;Set6 Wed
+475;Revolve;n;revolve;revolve around (sb|smth);revolve kullanımı;revolve|revolution;;Set6 Wed
+476;Pearl;n;pearl;pearl usage;pearl kullanımı;pearl;;Set6 Thu
+477;Rescue;n;rescue;rescue usage;rescue kullanımı;rescue;;Set6 Thu
+478;Ratio;n;ratio;the ratio between x and y|the ratio of x to y;ratio kullanımı;ratio;;Set6 Thu
+479;Sheet (of paper);n;sheet;sheet usage;sheet kullanımı;;;Set6 Thu
+480;Superior;n;superior;superiority complex, be superior to;superior kullanımı;superiority|superior;;Set6 Thu
+481;Executive;adj;executive;Chief Executive Officer|(CEO);executive kullanımı;execute|executive;;Set6 Thu
+482;Deceive;adj;deceive;deceptive appearance,|deceive sb;deceive kullanımı;deceive|deception|deceit|deceptive|deceitful|deceitfully;;Set6 Thu
+483;Limitation;n;limitation;limitation of nuclear weapons|despite limitations of sth;limitation kullanımı;limit|limitation|limiting|limitless;;Set6 Thu
+484;Bid;n;bid;bid against|bid for;bid kullanımı;bid;;Set6 Thu
+485;Recall;n;recall;recall clearly|vividly;recall kullanımı;recall;;Set6 Thu
+486;Enemy;n;enemy;defeat|destroy;enemy kullanımı;enemy;;Set6 Thu
+487;Motionless;adj;motionless;absolutely|virtually motionless;motionless kullanımı;motion|motionless;;Set6 Thu
+488;Monitor;n;monitor;carefully monitor smth|to monitor closely;monitor kullanımı;monitor|monitorial;;Set6 Thu
+489;Ditch;n;ditch;deep|wide shallow ditch;ditch kullanımı;ditch;;Set6 Thu
+490;Vague;n;vague;have a vague idea|feeling;vague kullanımı;vagueness|vague|vaguely;;Set6 Thu
+491;Prosperous;adj;prosperous;prosperous businessman|a prosperous country;prosperous kullanımı;prosper|prosperity|prosperous;;Set6 Thu
+492;Derive;adj;derive;derive from;derive kullanımı;derive;;Set6 Fri
+493;Comprise;v;comprise;be comprised of;comprise kullanımı;comprise|comprised;;Set6 Fri
+494;Thereby;n;thereby;thereby doing sth;thereby kullanımı;thereby;;Set6 Fri
+495;Reactor;n;reactor;nuclear reactor;reactor kullanımı;react|reactor;;Set6 Fri
+496;Impure/Pure;adj;impure / pure;pure silk|pure chance;impure örnek;impurity|purity|impure|pure|purely;;Set6 Fri
+497;Gain;n;gain;gain control|power;gain kullanımı;gain;;Set6 Fri
+498;Enable;adj;enable;enable sb|sth to do sth;enable kullanımı;enable|enabling;;Set6 Fri
+499;Stretch;n;stretch;stretch usage;stretch kullanımı;stretch;;Set6 Fri
+500;Maximize;v;maximize;maximum amount|number;maximize kullanımı;maximize|maximum;;Set6 Fri
+501;Nerve;n;nerve;calm|steady your nerves;nerve kullanımı;nerve|nervous;;Set6 Fri
+502;Norm;n;norm;become the norm|social;norm kullanımı;norm|normal|normally;;Set6 Fri
+503;Feast;n;feast;have a feast;feast kullanımı;feast;;Set6 Fri
+504;Pretend;n;pretend;pretend to be;pretend kullanımı;pretend|pretension|pretentious|pretentiously;;Set6 Fri
+505;Differentiate;v;differentiate;devoted to show devotion;differentiate kullanımı;differentiate|differentiation|different;;Set6 Fri
+506;Midst;n;midst;in the midst of;midst kullanımı;midst;;Set6 Fri
+507;Spit;n;spit;spit at|in;spit kullanımı;spit;;Set6 Fri
+508;Underlie;n;underlie;the underlying cause|reason, an underlying principle, an underlying problem;underlie kullanımı;underlie|underlying;;Set6 Fri
+509;Illusion;n;illusion;optical illusion|create an illusion of sth;illusion kullanımı;illusion|illusionist;;Set6 Fri
+510;Alter;n;alter;make alterations|undergo alteration;alter kullanımı;alter|alteration;;Set7 Mon
+511;Corporate;v;corporate;corporate crime;corporate kullanımı;corporation|corporate;;Set7 Mon
+512;Category;adj;category;categorize into|put sth into a category;category kullanımı;categorize|category;;Set7 Mon
+513;Ally;n;ally;have an ally|find an ally;ally kullanımı;ally;;Set7 Mon
+514;Violate;v;violate;violate rights|privacy;violate kullanımı;violate|violation|violator|violated;;Set7 Mon
+515;Rank;n;rank;rank high|low;rank kullanımı;rank;;Set7 Mon
+516;Resolve;n;resolve;an attempt to resolve|resolve sth through;resolve kullanımı;resolve|resolution|resolved;;Set7 Mon
+517;Omit;n;omit;omit usage;omit kullanımı;omit|omission;;Set7 Mon
+518;Disregard;n;disregard;rubbish|sewage;disregard kullanımı;disregard;;Set7 Mon
+519;Fine;n;fine;pay a (high) fine|a library;fine kullanımı;fine|fined;;Set7 Mon
+520;United;n;united;united usage;united kullanımı;;;Set7 Mon
+521;Zone;n;zone;an earthquake zone a nuclear-free zone a danger zone;zone kullanımı;zone;;Set7 Mon
+522;Authority;n;authority;deny|refuse;authority kullanımı;authorize|authority|authoritarian|authoritative;;Set7 Mon
+523;Sophisticated;n;sophisticated;sophisticated software;sophisticated kullanımı;sophisticate|sophisticated;;Set7 Mon
+524;Ancestor;n;ancestor;ancestor usage;ancestor kullanımı;;;Set7 Mon
+525;Moderate;v;moderate;in moderation|moderate amount of sth;moderate kullanımı;moderation|moderate|moderately;;Set7 Mon
+526;Legislation;n;legislation;legislate to do sth, legislation on, legislation to do sth, introduce|bring in legislation, existing;legislation kullanımı;legislate|legislation|legislative;;Set7 Mon
+527;Irrigate;v;irrigate;irrespective of sth;irrigate kullanımı;irrigate|irrigation|irrigated;;Set7 Mon
+528;Bet;n;bet;Bet on|against somebody;bet kullanımı;bet;;Set7 Tue
+529;Visual;adj;visual;visual usage;visual kullanımı;;;Set7 Tue
+530;Identical;adj;identical;look|seem identical;identical kullanımı;identical|identically;;Set7 Tue
+531;Creature;n;creature;creature usage;creature kullanımı;;;Set7 Tue
+532;Advance;n;advance;in advance|advanced level;advance kullanımı;advance|advancement|advanced;;Set7 Tue
+533;Craft;n;craft;arts and craft;craft kullanımı;craft;;Set7 Tue
+534;Prompt;n;prompt;prompt action;prompt kullanımı;promptness|prompt|promptly;;Set7 Tue
+535;Ethnic;adj;ethnic;ethnic origin|ethnic;ethnic kullanımı;ethnic;;Set7 Tue
+536;Straw;n;straw;the last straw;straw kullanımı;straw;;Set7 Tue
+537;Sow;n;sow;sowing the seeds of sth;sow kullanımı;sow;;Set7 Tue
+538;Major;n;major;big|vast majority;major kullanımı;majority|major;;Set7 Tue
+539;Capture;n;capture;try to|manage to;capture kullanımı;capture|captive|captured;;Set7 Tue
+540;Infrastructure;n;infrastructure;infrastructure usage;infrastructure kullanımı;infrastructure;;Set7 Tue
+541;Data;n;data;collect data;data kullanımı;data;;Set7 Tue
+542;Sin;n;sin;to commit|confess a sin;sin kullanımı;sin;;Set7 Tue
+543;Poverty;n;poverty;reduce|eliminate poverty;poverty kullanımı;poverty|poor;;Set7 Wed
+544;Concerning (as a preposition);n;concerning;concerning usage;concerning kullanımı;;;Set7 Wed
+545;Senior;n;senior;senior staff|management;senior kullanımı;senior;;Set7 Wed
+546;Reverse;n;reverse;reversal of sth|reverse a decision;reverse kullanımı;reverse|reversal|reversible|irreversible;;Set7 Wed
+547;Precede;n;precede;a type of cloud that precedes rain|preceding days;precede kullanımı;precede|precedent|preceding|unprecedented;;Set7 Wed
+548;Endurance;n;endurance;endurance test|endure doing sth;endurance kullanımı;endure|endurance|endurable;;Set7 Wed
+549;Acknowledge;n;acknowledge;openly|publicly acknowledge;acknowledge kullanımı;acknowledge|acknowledgement;;Set7 Wed
+550;Inordinate;v;inordinate;inordinate amount of time|inordinate number of problems;inordinate kullanımı;inordinateness|inordinate|inordinately;;Set7 Wed
+551;Paste;n;paste;copy and paste|tooth-paste;paste kullanımı;paste;;Set7 Wed
+552;Load;n;load;heavy|work;load kullanımı;load|loaded;;Set7 Wed
+553;Innovate;v;innovate;successful|scientific innovation;innovate kullanımı;innovate|innovation|innovator|innovative;;Set7 Wed
+554;Mild;n;mild;mild weather|illness;mild kullanımı;mild|mildly;;Set7 Wed
+555;Contagious;adj;contagious;contagious disease|infection;contagious kullanımı;contagious;;Set7 Wed
+556;Inhibit;n;inhibit;tend to|severely inhibit;inhibit kullanımı;inhibit|inhibition;;Set7 Thu
+557;Immense;n;immense;immense usage;immense kullanımı;immense|immensely;;Set7 Thu
+558;Consult;n;consult;consult sb about sth;consult kullanımı;consult|consultation|consultant;;Set7 Thu
+559;Soil;n;soil;soil usage;soil kullanımı;soil;;Set7 Thu
+560;Publicity;n;publicity;receive publicity|bad;publicity kullanımı;publicize|publicity;;Set7 Thu
+561;Dispute;n;dispute;a bitter|long-running dispute;dispute kullanımı;dispute|disputed|disputable|indisputable;;Set7 Thu
+562;Sew;n;sew;sew sth up;sew kullanımı;sew;;Set7 Thu
+563;Diversity;n;diversity;diversity usage;diversity kullanımı;;;Set7 Thu
+564;Undergo operation;n;undergo operation;undergo operation usage;undergo operation kullanımı;;;Set7 Thu
+565;Revenue;n;revenue;revenue usage;revenue kullanımı;revenue;;Set7 Thu
+566;Ambiguity;n;ambiguity;ambiguous smile|ambiguous reply;ambiguity kullanımı;ambiguousness|ambiguity|ambiguous|ambiguously;;Set7 Thu
+567;Historian;n;historian;contemporary|early;historian kullanımı;historian|history|historical|historic|historically;;Set7 Thu
+568;Creation;n;creation;creation usage;creation kullanımı;create|creation|creativity|creator|creature|creative|creatively;;Set7 Thu
+569;Appoint;n;appoint;appoint sb to do sth|appoint sb as sth;appoint kullanımı;appoint|appointment;;Set7 Thu
+570;Suck;n;suck;suck usage;suck kullanımı;suck;;Set7 Thu
+571;Subsequent;adj;subsequent;subsequent to sth;subsequent kullanımı;subsequent|subsequently;;Set7 Thu
+572;Landfill;n;landfill;landfill sites|waste;landfill kullanımı;landfill;;Set7 Thu
+573;Undermine;n;undermine;undermine sb’s confidence in smb|sth, undermine sb’s authority, undermine sb’s position;undermine kullanımı;undermine;;Set7 Thu
+574;Request;n;request;request usage;request kullanımı;;;Set7 Fri
+575;Drag;n;drag;drag usage;drag kullanımı;drag;;Set7 Fri
+576;Lately;adv;lately;lately usage;lately kullanımı;late|lately;;Set7 Fri
+577;Dissimilar;n;dissimilar;have|show;dissimilar kullanımı;dissimilar|similar;;Set7 Fri
+578;Isolate;v;isolate;to irrigate farmland|crops;isolate kullanımı;isolate|isolation|isolated;;Set7 Fri
+579;Privilege;n;privilege;have some|no special privileges;privilege kullanımı;privilege|privileged;;Set7 Fri
+580;Temple;n;temple;temple usage;temple kullanımı;temple;;Set7 Fri
+581;Obliged;n;obliged;to be|feel obliged to do sth to be obligatory for sb to do sth;obliged kullanımı;obligation|obliged|obligatory;;Set7 Fri
+582;Dissolve;n;dissolve;be|appear;dissolve kullanımı;dissolve|dissolver|dissolvent|dissolvable;;Set7 Fri
+583;Arise;v;arise;arise from|arise out of;arise kullanımı;arise;;Set7 Fri
+584;Broad;n;broad;broad range|broaden your horizons;broad kullanımı;broaden|broad;;Set7 Fri
+585;Veil;n;veil;veil usage;veil kullanımı;veil;;Set7 Fri
+586;Stocking;n;stocking;stocking usage;stocking kullanımı;stockings;;Set7 Fri
+587;Restrict;n;restrict;without restriction|restrict yourself;restrict kullanımı;restrict|restriction|restrictive|restricted;;Set7 Fri
+588;Allowance;n;allowance;weekly|daily allowance get;allowance kullanımı;allow|allowance;;Set7 Fri
+589;Refresh;n;refresh;refresh usage;refresh kullanımı;refresh|refreshments|refreshing|refreshed;;Set7 Fri
+590;Subtle;n;subtle;subtle taste|flavour;subtle kullanımı;subtle|subtly;;Set7 Fri
+591;Seal;adj;seal;seal an envelope;seal kullanımı;seal;;Set7 Fri
+592;Contest;n;contest;enter a contest|take part in;contest kullanımı;contest|contestant;;Set8 Mon
+593;Relate;v;relate;relate sth to sth|relation between;relate kullanımı;relate|Relation|relative|Related relative|relatively;;Set8 Mon
+594;Client;adj;client;client usage;client kullanımı;;;Set8 Mon
+595;Reinforce;n;reinforce;positive|negative reinforcement;reinforce kullanımı;reinforce|reinforcement|reinforced;;Set8 Mon
+596;Rural/urban;adj;rural / urban;rural example;rural örnek;;;Set8 Mon
+597;Sphere;n;sphere;sphere usage;sphere kullanımı;sphere|spherical;;Set8 Mon
+598;Respiration;n;respiration;the respiratory system|respiration rate;respiration kullanımı;respiration|respiratory;;Set8 Mon
+599;Exit;n;exit;exhibition|exhibit symptoms;exit kullanımı;exit;;Set8 Mon
+600;Deviate;v;deviate;deviate from;deviate kullanımı;deviate|deviation;;Set8 Mon
+601;Cotton;n;cotton;cotton usage;cotton kullanımı;cotton;;Set8 Mon
+602;Contradict;n;contradict;contradiction between x and y;contradict kullanımı;contradict|contradiction;;Set8 Mon
+603;Likewise;v;likewise;likewise usage;likewise kullanımı;likewise;;Set8 Mon
+604;Stimulate;v;stimulate;stimulate growth|demand;stimulate kullanımı;stimulate|stimulation|stimulant|stimulating;;Set8 Mon
+605;Terrify;v;terrify;terrify usage;terrify kullanımı;terrify|terrified|terrifying;;Set8 Mon
+606;Fade;n;fade;quickly fade|fade away;fade kullanımı;fade;;Set8 Mon
+607;Discriminate;v;discriminate;direct a film|film director;discriminate kullanımı;discriminate|discrimination;;Set8 Mon
+608;Lessen;v;lessen;lessen the risk|chance;lessen kullanımı;lessen;;Set8 Mon
+609;Supposedly;adv;supposedly;supposedly usage;supposedly kullanımı;;;Set8 Mon
+610;Nut;n;nut;nut usage;nut kullanımı;;;Set8 Tue
+611;Refuse;n;refuse;refuse to do sth|refusal to do sth;refuse kullanımı;refuse|refusal;;Set8 Tue
+612;Cliff;n;cliff;cliff usage;cliff kullanımı;cliff;;Set8 Tue
+613;Waist;n;waist;waist usage;waist kullanımı;waist;;Set8 Tue
+614;Insight;n;insight;have|gain;insight kullanımı;insight;;Set8 Tue
+615;Inaccessible/Accessible;adj;inaccessible / accessible;make sth|become;inaccessible örnek;access|accessibility|inaccessibility|accessible|inaccessible;;Set8 Tue
+616;Bulk;n;bulk;bulk of sth;bulk kullanımı;bulk;;Set8 Tue
+617;Sustain;n;sustain;sustain usage;sustain kullanımı;;;Set8 Tue
+618;Collaborate;v;collaborate;collaborate with sb on sth|collaborate in doing sth;collaborate kullanımı;collaborate|collaboration|collaborative;;Set8 Tue
+619;Vital;adj;vital;be vital to do sth|vital organs;vital kullanımı;vital;;Set8 Tue
+620;Retain;n;retain;retain employees|retain land;retain kullanımı;retain|retainable;;Set8 Tue
+621;Patriotic;adj;patriotic;patriotic usage;patriotic kullanımı;patriotism|patriot|patriotic;;Set8 Tue
+622;Ongoing;n;ongoing;ongoing project|research;ongoing kullanımı;ongoing;;Set8 Tue
+623;Distort;n;distort;seriously|severely distort sth;distort kullanımı;distort|distortion;;Set8 Tue
+624;Pose;n;pose;pose a question|threat;pose kullanımı;pose;;Set8 Tue
+625;Prescribe;n;prescribe;prescribe sb smth|prescribe smth for smth;prescribe kullanımı;prescribe|prescription;;Set8 Tue
+626;Intervene;n;intervene;tend to|be likely to intensify high;intervene kullanımı;intervene|intervention;;Set8 Wed
+627;Distract;n;distract;distract|sb;distract kullanımı;distract|distraction|distracted;;Set8 Wed
+628;Estimate;v;estimate;estimate usage;estimate kullanımı;;;Set8 Wed
+629;Layer;n;layer;thin|thick layer;layer kullanımı;layer;;Set8 Wed
+630;Mere;n;mere;mere coincidence|mere fact;mere kullanımı;mere|merely;;Set8 Wed
+631;Anonymous;adj;anonymous;anonymous donor|benefactor;anonymous kullanımı;anonymity|anonymous|anonymously;;Set8 Wed
+632;Worm;n;worm;book worm;worm kullanımı;worm;;Set8 Wed
+633;Commerce;n;commerce;cinema|radio;commerce kullanımı;commerce|commercial;;Set8 Wed
+634;Sticky;n;sticky;stick to;sticky kullanımı;stick|sticky;;Set8 Wed
+635;Breadth;n;breadth;breadth of sth;breadth kullanımı;breadth;;Set8 Wed
+636;Evidence;n;evidence;convincing|decisive;evidence kullanımı;evidence|evident|evidently;;Set8 Wed
+637;Defeat;n;defeat;accept|admit defeat;defeat kullanımı;defeat|defeated|undefeated;;Set8 Wed
+638;Colonize;v;colonize;establish a colony;colonize kullanımı;colonize|Colony|colonization|Colonized|Colonial;;Set8 Wed
+639;Collapse;n;collapse;collapse from sth|mental;collapse kullanımı;collapse;;Set8 Wed
+640;Worship;n;worship;worship a god;worship kullanımı;worship;;Set8 Wed
+641;Refute;n;refute;refute a hypothesis, refute a claim, refute an idea, refute a suggestion;refute kullanımı;refute|refutation;;Set8 Wed
+642;Shot;n;shot;shot of …;shot kullanımı;shot;;Set8 Thu
+643;Delicate;v;delicate;delicate matter;delicate kullanımı;delicacy|delicate|delicately;;Set8 Thu
+644;Assert;n;assert;assert your rights|independence;assert kullanımı;assert|assertion|assertiveness|assertive|assertively;;Set8 Thu
+645;Mankind;n;mankind;history of mankind;mankind kullanımı;mankind;;Set8 Thu
+646;Sacrifice;n;sacrifice;make sacrifices&animal|human sacrifice;sacrifice kullanımı;sacrifice;;Set8 Thu
+647;Disobey;n;disobey;dismissal of sb|reason for dismissal class;disobey kullanımı;disobey|obey|disobedience|obedience|obedient|disobedient;;Set8 Thu
+648;Inherent;adj;inherent;be inherent in sth;inherent kullanımı;inherent|inherently;;Set8 Thu
+649;Seek;n;seek;seek refuge|asylum;seek kullanımı;seek|seeker;;Set8 Thu
+650;Concrete;n;concrete;concrete evidence|built;concrete kullanımı;concrete|concretely;;Set8 Thu
+651;Integral;adj;integral;carefully|explicitly instruct;integral kullanımı;integrate|integration|integral;;Set8 Thu
+652;Stem;n;stem;stem (from);stem kullanımı;stem;;Set8 Thu
+653;Accompany;n;accompany;be accompanied by sb;accompany kullanımı;accompany|accompaniment|accompanied|accompanying;;Set8 Thu
+654;Analyst;n;analyst;analyze carefully|critically;analyst kullanımı;analyze|analyst|analysis|analytical|analytically;;Set8 Thu
+655;Vessel;n;vessel;vessel usage;vessel kullanımı;vessel;;Set8 Thu
+656;Speculate;v;speculate;speculate about what might happen|highly;speculate kullanımı;speculate|speculation|speculative|speculatively;;Set8 Thu
+657;Disguise;v;disguise;disguise yourself as sb|sth;disguise kullanımı;disguise;;Set8 Thu
+658;Rigour;n;rigour;rigour usage;rigour kullanımı;;;Set8 Thu
+659;Display;n;display;disobedience to sb punish sb for disobedience;display kullanımı;display;;Set8 Fri
+660;Comfort;n;comfort;find|get;comfort kullanımı;comfort|comfortable|comforting;;Set8 Fri
+661;Diminish;n;diminish;in two|three dimensions;diminish kullanımı;diminish;;Set8 Fri
+662;Spin;n;spin;Spin a ball.|My head is spinning.;spin kullanımı;spin;;Set8 Fri
+663;Protection;n;protection;protect against|from;protection kullanımı;protect|protection|protective;;Set8 Fri
+664;Prejudice;n;prejudice;experience|encounter prejudice, prejudiced against;prejudice kullanımı;prejudice|prejudicial;;Set8 Fri
+665;Horizon;n;horizon;northern|southern;horizon kullanımı;horizon;;Set8 Fri
+666;Trap;n;trap;be|feel trapped;trap kullanımı;trap;;Set8 Fri
+667;Domestic;adj;domestic;domestic usage;domestic kullanımı;;;Set8 Fri
+668;Cynical;adj;cynical;be cynical about sth|a cynical attitude;cynical kullanımı;cynical|cynically;;Set8 Fri
+669;Independence;n;independence;become|feel;independence kullanımı;independence|independent|independently;;Set8 Fri
+670;Trigger;n;trigger;trigger a memory|trigger the alarm pull the trigger;trigger kullanımı;trigger;;Set8 Fri
+671;Invaluable;adj;invaluable;military invasion|fear of invasion;invaluable kullanımı;value|invaluable|valuable;;Set8 Fri
+672;Tip;n;tip;tip of an iceberg|tip of your fingers;tip kullanımı;tip;;Set8 Fri
+673;Overlap;n;overlap;overlap with;overlap kullanımı;overlap|overlapping;;Set8 Fri
+674;Irrespective;adj;irrespective;remain|make sth invaluable;irrespective kullanımı;irrespective;;Set8 Fri
+675;Sum up;n;sum up;sum up usage;sum up kullanımı;;;Set8 Fri
+676;Verify;v;verify;verification of ID|employment;verify kullanımı;verify|verification|verified;;Set8 Fri
+Kur 5: 676 kelime, 1 – 676, eksik numara: yok

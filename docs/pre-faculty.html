@@ -262,11 +262,37 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .rp span{place-self:center;width:76px;height:76px;border-radius:50%;background:var(--yellow);color:#171a3d;font-size:32px;display:grid;place-items:center;padding-left:6px;box-shadow:0 6px 20px rgba(0,0,0,.4)}
 .reel p a{color:var(--yellow)}
 
-.seri{background:var(--yellow);color:#171a3d;font-weight:800;font-size:15px;border-radius:999px;padding:2px 10px;line-height:1.6;white-space:nowrap;margin-left:-8px}
 
 .seo{padding:40px 0;background:var(--bg)}
 .seo h2{font-size:24px}.seo p{color:var(--soft);max-width:46em;margin:8px 0}
 .seo .kl{display:flex;flex-wrap:wrap;gap:6px 14px}.seo .kl a{font-weight:700}
+
+.seri{display:inline-flex;align-items:center;gap:4px;background:var(--yellow);color:#171a3d;font-weight:800;font-size:15px;border-radius:999px;padding:2px 10px;line-height:1.6;white-space:nowrap;margin-left:-8px}
+.seri.off{background:#3a3f93;color:#c9ccf5}.seri.off .srf{filter:grayscale(1);opacity:.6}
+.seri .srn{display:inline-grid;overflow:hidden;height:1.6em;min-width:.7em;line-height:1.6}
+.seri .srn b{grid-area:1/1;text-align:center}
+.seri .srn b.out{animation:snOut .5s .45s ease-in forwards}
+.seri .srn b.in{transform:translateY(110%);animation:snIn .5s .55s ease-out forwards}
+@keyframes snOut{to{transform:translateY(-110%);opacity:0}}
+@keyframes snIn{to{transform:none}}
+.seri.shake{animation:sk .45s}
+.seri.shake .srf{display:inline-block;animation:fl 1.2s .4s}
+@keyframes sk{0%,100%{transform:none}20%{transform:rotate(-8deg)}40%{transform:rotate(7deg)}60%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}}
+@keyframes fl{0%,100%{transform:scale(1)}40%{transform:scale(1.5)}}
+.kutla{position:fixed;inset:0;z-index:50;display:grid;place-items:center;background:rgba(13,15,38,.86);overflow:hidden;cursor:pointer;animation:kIn .3s}
+.kutla.bit{opacity:0;transition:opacity .4s}
+.kutla .kk{display:grid;justify-items:center;text-align:center;color:#fff;padding:20px;animation:pop 1.4s ease-in-out}
+.kutla .kf{font-size:120px;line-height:1;filter:drop-shadow(0 0 30px rgba(247,210,62,.8))}
+.kutla b{font:800 clamp(34px,8vw,60px) "Baloo 2",sans-serif;color:var(--yellow)}
+.kutla span{font-size:18px;color:#eef0ff}
+.kutla.s10 .kf{font-size:150px;animation:fl 1s 1.4s 2}
+.kutla.s50 .kf{font-size:180px;animation:fl .8s 1.4s 3}
+.kutla.s50 b{font-size:clamp(44px,10vw,76px)}
+.kutla i{position:absolute;bottom:-60px;font-size:34px;font-style:normal;animation:rise 2.6s ease-out forwards}
+.kutla.s50 i{font-size:44px}
+@keyframes pop{0%{transform:scale(.2);opacity:0}35%{transform:scale(1.35);opacity:1}55%{transform:scale(.92)}75%{transform:scale(1.08)}100%{transform:scale(1)}}
+@keyframes kIn{from{opacity:0}}
+@keyframes rise{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-115vh) rotate(25deg);opacity:0}}
 </style>
 </head>
 <body>
@@ -419,16 +445,28 @@ function renderSeasons(){
     return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
       return `<div class="ec">${b.kapak?`<img src="${esc(b.kapak)}" alt="${code} ${esc(b.ad)} kapağı" loading="lazy" width="300" height="400">`:`<div class="blank">${code}</div>`}<div><b>${esc(b.ad)}</b><span class="nm">${code}</span><small>Kelime ${b.kelime[0]}–${b.kelime[1]}</small></div><div class="eb">${b.video?`<button data-play="${esc(b.id)}">▶ İzle</button>`:`<a href="${esc(b.instagram||IG)}">Instagram'da izle</a>`}${b.bolum?`<button data-ep="${esc(b.id)}">Kartlar →</button>`:''}</div></div>`}).join('')}</div>`}).join('');
 }
-// Seri: her gün girişte +1. Gizli haklar (h) arka planda: her 5 günde 1, en fazla 5; 40. günden sonra 6. Kaçırılan her gün 1 hak yer.
-function seri(){
-  const t=new Date(),gun=d=>Date.UTC(d[0],d[1]-1,d[2])/864e5,bugun=[t.getFullYear(),t.getMonth()+1,t.getDate()];
-  let S=store.get('pc_seri',null);const now=gun(bugun);
-  if(!S||typeof S.g!='number')S={g:now,n:1,h:0};
-  else if(now>S.g){const kac=now-S.g-1;if(kac>S.h)S={g:now,n:1,h:0};else{S.h-=kac;S.n++;S.g=now;if(S.n%5==0)S.h=Math.min(S.h+1,S.n>=40?6:5)}}
-  store.set('pc_seri',S);
-  const e=$('seri');e.hidden=false;e.textContent=`🔥 ${S.n}`;e.title=`Serin: ${S.n} gün üst üste`;e.setAttribute('aria-label',`Seri: ${S.n} gün üst üste`);
-}
-seri();
+// Seri: o gün en az 1 kart çalışınca +1. Gizli haklar (h) ASLA yazmaz: her 5 günde 1, en fazla 5; 40. günden sonra 6. Kaçırılan her gün 1 hak yer.
+const seriGun=()=>{const t=new Date();return Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/864e5};
+function seriDurum(){const S=store.get('pc_seri',null);if(!S||typeof S.g!='number')return{S:null,n:0,bugun:false};const now=seriGun();
+  if(S.g>=now)return{S,n:S.n,bugun:true};if(now-S.g-1>S.h)return{S,n:0,bugun:false};return{S,n:S.n,bugun:false}}
+function seriCiz(n,bugun){const e=$('seri');e.hidden=false;e.classList.toggle('off',!bugun);
+  e.innerHTML=`<span class="srf">🔥</span><span class="srn"><b>${n}</b></span>`;
+  e.title=bugun?`Serin: ${n} gün üst üste`:(n?`Serin ${n} gün. Bugün 1 kart çalış, alev yansın!`:'Bir kart çalış, serin başlasın!');e.setAttribute('aria-label',e.title)}
+function seriArttir(){const D=seriDurum();if(D.bugun)return;const now=seriGun();let S=D.S;
+  if(!S||D.n==0)S={g:now,n:1,h:0};else{S={...S};S.h-=now-S.g-1;S.n++;S.g=now;if(S.n%5==0)S.h=Math.min(S.h+1,S.n>=40?6:5)}
+  store.set('pc_seri',S);seriAnim(D.n,S.n)}
+function seriAnim(eski,yeni){const e=$('seri');e.classList.remove('off');e.title=`Serin: ${yeni} gün üst üste`;e.setAttribute('aria-label',e.title);
+  const sn=e.querySelector('.srn');sn.innerHTML=`<b class="out">${eski}</b><b class="in">${yeni}</b>`;
+  e.classList.remove('shake');void e.offsetWidth;e.classList.add('shake');
+  setTimeout(()=>{sn.innerHTML=`<b>${yeni}</b>`},1500);
+  if(yeni==1)seriKutla('Seri başladı!','Her gün 1 kart çalış, alevin sönmesin.','s1');
+  else if(yeni==10)seriKutla('10 gün seri!','Harikasın, alev büyüyor.','s10');
+  else if(yeni==50)seriKutla('50 gün seri!','Efsane. Bu alevi kimse söndüremez.','s50')}
+function seriKutla(baslik,alt,cls){const o=document.createElement('div');o.className='kutla '+cls;o.setAttribute('role','status');
+  const n=cls=='s50'?24:cls=='s10'?12:0;
+  o.innerHTML=`<div class="kk"><div class="kf">🔥</div><b>${baslik}</b><span>${alt}</span></div>`+Array.from({length:n},(_,i)=>`<i style="left:${(i*97)%100}%;animation-delay:${(i%8)*.15}s">🔥</i>`).join('');
+  document.body.appendChild(o);const kapat=()=>{o.classList.add('bit');setTimeout(()=>o.remove(),400)};o.onclick=kapat;setTimeout(kapat,cls=='s1'?2600:3600)}
+{const D=seriDurum();seriCiz(D.n,D.bugun)}
 let GR=null;
 function renderGram(){
   const L=GR&&GR[kur];if(!L){$('glist').innerHTML=GR?'':'<p class="hint">Yükleniyor…</p>';return}
@@ -495,7 +533,7 @@ function show(){
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(sn?`<div class="sn"><small>${orn?'ÖRNEK CÜMLE':'BÖLÜMDE'}</small>"${hl(sn,sf||w)}"</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'');
 }
-function next(ok){if(!q.length)return;const c=q.shift();mark(c[0],ok);if(ok)known++;else q.splice(Math.min(3,q.length),0,c);show();refreshChips()}
+function next(ok){if(!q.length)return;seriArttir();const c=q.shift();mark(c[0],ok);if(ok)known++;else q.splice(Math.min(3,q.length),0,c);show();refreshChips()}
 function refreshChips(){const B=bad(),G=good();const s=document.querySelector('#chipsets small');if(s)s.textContent=B.size;
   document.querySelectorAll('#dsel option').forEach(o=>{const d=decks[o.value];if(d&&!d.ep)o.textContent=`${d.n} (${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length})`})}
 $('reset').onclick=()=>{store.set('pc_bilmedik_'+kur,[]);store.set('pc_bildi_'+kur,[]);build(true);start(di)};

@@ -413,11 +413,11 @@
     ]
    ],
    "quiz": {
-    "kelime": "eager",
+    "kelime": "blank",
     "secenekler": [
-     "hevesli",
-     "kızgın",
-     "aç"
+     "boş",
+     "dolu",
+     "karışık"
     ],
     "dogru": 0
    },

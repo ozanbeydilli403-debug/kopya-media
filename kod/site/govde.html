@@ -1,5 +1,5 @@
 <header class="top"><div class="wrap">
-  <a class="logo" href="#kur-5">Prep Çocuğu</a>
+  <a class="logo" href="#kur-5">Prep Çocuğu</a><span class="seri" id="seri" hidden></span>
   <div class="kurs" id="kurs" aria-label="Kur seç"></div>
   <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#gramer">Grammar</a><a href="#film">Filmler</a><a href="#dizi" id="navdizi">Dizi</a><a href="#liste">Liste</a></nav>
 </div></header>
@@ -140,6 +140,16 @@ function renderSeasons(){
     return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
       return `<div class="ec">${b.kapak?`<img src="${esc(b.kapak)}" alt="${code} ${esc(b.ad)} kapağı" loading="lazy" width="300" height="400">`:`<div class="blank">${code}</div>`}<div><b>${esc(b.ad)}</b><span class="nm">${code}</span><small>Kelime ${b.kelime[0]}–${b.kelime[1]}</small></div><div class="eb">${b.video?`<button data-play="${esc(b.id)}">▶ İzle</button>`:`<a href="${esc(b.instagram||IG)}">Instagram'da izle</a>`}${b.bolum?`<button data-ep="${esc(b.id)}">Kartlar →</button>`:''}</div></div>`}).join('')}</div>`}).join('');
 }
+// Seri: her gün girişte +1. Gizli haklar (h) arka planda: her 5 günde 1, en fazla 5; 40. günden sonra 6. Kaçırılan her gün 1 hak yer.
+function seri(){
+  const t=new Date(),gun=d=>Date.UTC(d[0],d[1]-1,d[2])/864e5,bugun=[t.getFullYear(),t.getMonth()+1,t.getDate()];
+  let S=store.get('pc_seri',null);const now=gun(bugun);
+  if(!S||typeof S.g!='number')S={g:now,n:1,h:0};
+  else if(now>S.g){const kac=now-S.g-1;if(kac>S.h)S={g:now,n:1,h:0};else{S.h-=kac;S.n++;S.g=now;if(S.n%5==0)S.h=Math.min(S.h+1,S.n>=40?6:5)}}
+  store.set('pc_seri',S);
+  const e=$('seri');e.hidden=false;e.textContent=`🔥 ${S.n}`;e.title=`Serin: ${S.n} gün üst üste`;e.setAttribute('aria-label',`Seri: ${S.n} gün üst üste`);
+}
+seri();
 let GR=null;
 function renderGram(){
   const L=GR&&GR[kur];if(!L){$('glist').innerHTML=GR?'':'<p class="hint">Yükleniyor…</p>';return}

@@ -569,11 +569,11 @@
     ]
    ],
    "quiz": {
-    "kelime": "nuisance",
+    "kelime": "rumor",
     "secenekler": [
-     "baş belası",
-     "hemşire",
-     "haber"
+     "söylenti",
+     "sınav",
+     "şaka"
     ],
     "dogru": 0
    },

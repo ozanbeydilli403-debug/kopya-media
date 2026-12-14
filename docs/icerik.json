@@ -335,13 +335,13 @@
     ]
    ],
    "quiz": {
-    "kelime": "swollen",
+    "kelime": "miserable",
     "secenekler": [
-     "şişmiş",
-     "kırık",
-     "soğuk"
+     "zengin",
+     "yorgun",
+     "perişan"
     ],
-    "dogru": 0
+    "dogru": 2
    },
    "video": "video/k2r2.mp4",
    "kapak": "img/cat/k2r2.jpg",

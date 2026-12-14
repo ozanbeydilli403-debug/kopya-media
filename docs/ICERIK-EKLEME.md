@@ -12,4 +12,4 @@ Her yeni bölüm ya da kısa film Instagram'a planlanırken (video repoya Zapier
    - "yayin" = Instagram paylaşım saati (UTC, ISO). Saat gelince sitede kendiliğinden görünür, önceden gizli.
 4. Commit + push. Kelime listesi değişirse: `python3 kod/site/build_data.py`.
 Sınav tarihleri (geri sayım) da icerik.json → "sinavlar".
-Sayfa kodu: docs/index.html (kaynak parçaları kod/site/).
+Sayfa kodu: docs/index.html + 5 kur sayfası (elementary.html … pre-faculty.html) ve sitemap.xml, hepsi `python3 kod/site/birlestir.py` ile kod/site/ parçalarından üretilir; elle düzenleme.

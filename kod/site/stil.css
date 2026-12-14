@@ -238,3 +238,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .reel p a{color:var(--yellow)}
 
 .seri{background:var(--yellow);color:#171a3d;font-weight:800;font-size:15px;border-radius:999px;padding:2px 10px;line-height:1.6;white-space:nowrap;margin-left:-8px}
+
+.seo{padding:40px 0;background:var(--bg)}
+.seo h2{font-size:24px}.seo p{color:var(--soft);max-width:46em;margin:8px 0}
+.seo .kl{display:flex;flex-wrap:wrap;gap:6px 14px}.seo .kl a{font-weight:700}

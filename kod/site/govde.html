@@ -11,7 +11,7 @@
   <div class="wrap">
     <div>
       <div class="tags"><span id="htag"></span><span>Bilkent Prep</span><span>Yapay zekâ dizisi</span></div>
-      <h1>Wordlist'i <span>dizi izleyerek</span> tekrar et.</h1>
+      <h1>{{H1}}</h1>
       <p id="hp"></p>
       <div class="acts">
         <a class="btn y" href="#kart">Kartlarla tekrar et</a>
@@ -91,6 +91,12 @@
   </div>
 </div></section>
 
+<section class="seo"><div class="wrap">
+  <h2>Prep Çocuğu nedir?</h2>
+  <p>Prep Çocuğu, Bilkent hazırlık (prep) öğrencileri için ücretsiz bir kelime sitesi. Bilkent ELPP wordlist'lerinin 5 kurunun hepsi burada: her kelimenin Türkçesi, kalıpları (collocations) ve diğer hâlleri. Tekrar kartları, CAT vocabulary quizleri, grammar özetleri ve kelimeleri anlatan kısa filmlerle CAT'e hazırlan.</p>
+  <p class="kl"><a href="elementary">Elementary wordlist</a> <a href="pre-intermediate">Pre-Intermediate wordlist</a> <a href="intermediate">Intermediate wordlist</a> <a href="upper-intermediate">Upper-Intermediate wordlist</a> <a href="pre-faculty">Pre-Faculty wordlist</a></p>
+</div></section>
+
 <footer><div class="wrap">
   <span>© 2026 Prep Çocuğu</span>
   <span>Bağımsız bir öğrenci projesidir, Bilkent Üniversitesi'nin resmi sayfası değildir.</span>
@@ -101,6 +107,7 @@
 <script>
 {
 const IG='https://www.instagram.com/bilkoprep_cocugu/';
+const KUR0={{KUR0}};
 const KURS={5:['Pre-Faculty','PREFAC','B2'],4:['Upper-Intermediate','UPP','B1+'],3:['Intermediate','INT','B1'],2:['Pre-Intermediate','PIN','A2'],1:['Elementary','ELM','A1–A2']};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
@@ -174,6 +181,7 @@ fetch('gramer.json').then(r=>r.json()).then(d=>{GR=d;if(kur)renderGram()}).catch
 function setKur(k){
   kur=k;const [name,code,cefr]=KURS[k];
   document.querySelectorAll('#kurs a').forEach(a=>a.dataset.k==k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(KUR0)document.querySelector('.hero h1').innerHTML=`${name} wordlist'ini <span>dizi izleyerek</span> tekrar et.`;
   $('htag').textContent=`${code} · ${k}. Kur · ${cefr}`;
   $('hp').textContent=`${name} (${k}. kur) wordlist'i: kartlarla tekrar et, quiz çöz, kısa filmleri izle, tam listede kelimenin bütün hâllerine bak.`;
   const img=$('himg'),f1=IC.filmler.find(f=>f.kur==k&&live(f));
@@ -296,7 +304,7 @@ document.addEventListener('click',e=>{
   const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
 document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
 function route(){const z=location.hash.match(/^#quiz-([1-5])-([a-z0-9-]+)$/);if(z){const k=+z[1];if(k!=kur){PQ={k,s:z[2]};store.set('pc_kur',k);setKur(k)}else if(W.length)openQuiz(z[2]);else PQ={k,s:z[2]};return}
-  const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
+  const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||KUR0||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
 addEventListener('hashchange',route);
 if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 fetch('icerik.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{IC=d}).catch(()=>{}).finally(()=>{countdown();route()});

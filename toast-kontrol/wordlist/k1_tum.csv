@@ -1,0 +1,854 @@
+no;kelime;tür;türkçe;collocation;collocation türkçe;form;diğer anlamlar;hafta
+1;add;v;eklemek · toplamak;add sugar;şeker eklemek;add;;Unit1 RW|Unit1 LS
+2;answer;v/n;cevaplamak · cevap;answer a question;bir soruyu cevaplamak;answer;;Unit1 RW|Unit1 LS
+3;ask;v;sormak · istemek;ask a question;soru sormak;ask;ask for help: yardım istemek;Unit1 RW|Unit1 LS
+4;call;v/n;aramak (telefon) · seslenmek · çağrı;call a friend;arkadaşını aramak;call;be called: … adında olmak;Unit1 RW
+5;check;v;kontrol etmek;check your answers;cevaplarını kontrol etmek;check;;Unit1 RW|Unit1 LS
+6;choose;v;seçmek;choose the correct answer;doğru cevabı seçmek;choose;choice: seçim;Unit1 RW|Unit1 LS
+7;close;v;kapatmak;close the door;kapıyı kapatmak;close;close (adj): yakın;Unit1 RW|Unit1 LS
+8;come;v;gelmek;come home;eve gelmek;come;;Unit1 RW|Unit6 LS
+9;correct;v/adj;düzeltmek · doğru;correct a mistake;bir hatayı düzeltmek;correct;;Unit1 RW|Unit1 LS
+10;describe;v;tarif etmek, anlatmak;describe a person;bir kişiyi tarif etmek;describe;description: tarif;Unit1 RW|Unit2 LS
+11;do;v;yapmak;do homework;ödev yapmak;do;;Unit1 RW|Unit1 LS
+12;draw;v;çizmek;draw a picture;resim çizmek;draw;;Unit1 RW|Unit2 LS
+13;enjoy;v;keyif almak, sevmek;enjoy the party;partide eğlenmek;enjoy;;Unit1 RW|Unit2 LS
+14;exercise;n/v;egzersiz, alıştırma · spor yapmak;do exercise;spor yapmak;exercise;;Unit1 RW|Unit1 LS
+15;find;v;bulmak;find a job;iş bulmak;find;;Unit1 RW|Unit1 LS
+16;get;v;almak · olmak · varmak;get a present;hediye almak;get;get up: kalkmak;Unit1 RW|Unit2 LS
+17;give;v;vermek;give a present;hediye vermek;give;;Unit1 RW|Unit1 LS
+18;go;v;gitmek;go to school;okula gitmek;go;;Unit1 RW|Unit2 LS
+19;have;v;sahip olmak · yemek/içmek;have breakfast;kahvaltı yapmak;have;;Unit1 RW|Unit2 LS
+20;help;v/n;yardım etmek · yardım;help sb with sth;birine bir şeyde yardım etmek;help;;Unit1 RW|Unit2 LS
+21;hope;v/n;ummak · umut;hope so;öyle umuyorum;hope;;Unit1 RW
+22;know;v;bilmek, tanımak;know the answer;cevabı bilmek;know;;Unit1 RW|Unit2 LS
+23;learn;v;öğrenmek;learn English;İngilizce öğrenmek;learn;;Unit1 RW|Unit1 LS
+24;like;v;sevmek, hoşlanmak;like music;müziği sevmek;like;like (prep): gibi;Unit1 RW|Unit1 LS
+25;listen;v;dinlemek;listen to music;müzik dinlemek;listen;;Unit1 RW|Unit1 LS
+26;live;v;yaşamak, oturmak;live in a city;bir şehirde yaşamak;live;;Unit1 RW|Unit1 LS
+27;look;v;bakmak;look at the board;tahtaya bakmak;look;look for: aramak;Unit1 RW|Unit2 LS
+28;love;v/n;sevmek · aşk;love your family;aileni sevmek;love;;Unit1 RW|Unit1 LS
+29;make;v;yapmak;make a cake;kek yapmak;make;make a mistake: hata yapmak;Unit1 RW|Unit1 LS
+30;rain;v/n;yağmur yağmak · yağmur;heavy rain;şiddetli yağmur;rain;;Unit1 RW
+31;match;v;eşleştirmek · uymak;match the words;kelimeleri eşleştirmek;match;match (n): maç;Unit1 RW|Unit1 LS
+32;mean;v;anlamına gelmek;What does it mean?;Bu ne anlama geliyor?;mean;meaning: anlam;Unit1 RW|Unit6 LS
+33;play;v;oynamak · çalmak (müzik);play football;futbol oynamak;play;play the guitar: gitar çalmak;Unit1 RW|Unit2 LS
+34;prepare;v;hazırlamak;prepare dinner;akşam yemeği hazırlamak;prepare;;Unit1 RW|Unit2 LS
+35;read;v;okumak;read a book;kitap okumak;read;;Unit1 RW|Unit1 LS
+36;remember;v;hatırlamak;remember a name;bir ismi hatırlamak;remember;;Unit1 RW|Unit3 LS
+37;send;v;göndermek;send a message;mesaj göndermek;send;;Unit1 RW|Unit6 LS
+38;share;v;paylaşmak;share a room;oda paylaşmak;share;;Unit1 RW|Unit2 LS
+39;show;v;göstermek;show sb a photo;birine fotoğraf göstermek;show;show (n): gösteri;Unit1 RW|Unit1 LS
+40;sing;v;şarkı söylemek;sing a song;şarkı söylemek;sing;singer: şarkıcı;Unit1 RW
+41;speak;v;konuşmak;speak English;İngilizce konuşmak;speak;;Unit1 RW|Unit2 LS
+42;start;v;başlamak;start work;işe başlamak;start;;Unit1 RW|Unit3 LS
+43;study;v/n;ders çalışmak · okumak;study for an exam;sınava çalışmak;study;;Unit1 RW|Unit1 LS
+44;swim;v;yüzmek;swim in the sea;denizde yüzmek;swim;;Unit1 RW|Unit2 LS
+45;take;v;almak · götürmek · sürmek;take a photo;fotoğraf çekmek;take;take a bus: otobüse binmek;Unit1 RW|Unit2 LS
+46;talk;v;konuşmak;talk to a friend;bir arkadaşla konuşmak;talk;;Unit1 RW|Unit2 LS
+47;think;v;düşünmek;think about sth;bir şey hakkında düşünmek;think;;Unit1 RW|Unit2 LS
+48;travel;v;seyahat etmek;travel abroad;yurt dışına seyahat etmek;travel;;Unit1 RW|Unit1 LS
+49;understand;v;anlamak;understand the question;soruyu anlamak;understand;;Unit1 RW|Unit1 LS
+50;use;v;kullanmak;use a computer;bilgisayar kullanmak;use;;Unit1 RW|Unit2 LS
+51;visit;v;ziyaret etmek;visit a museum;müze gezmek;visit;;Unit1 RW|Unit7 LS
+52;want;v;istemek;want a coffee;kahve istemek;want;;Unit1 RW|Unit1 LS
+53;watch;v;izlemek;watch TV;televizyon izlemek;watch;watch (n): kol saati;Unit1 RW|Unit1 LS
+54;write;v;yazmak;write an email;e-posta yazmak;write;;Unit1 RW|Unit1 LS
+55;address;n;adres;email address;e-posta adresi;address;;Unit1 RW|Unit1 LS
+56;afternoon;n;öğleden sonra;in the afternoon;öğleden sonra;afternoon;;Unit1 RW|Unit3 LS
+57;age;n;yaş;at the age of 18;18 yaşında;age;;Unit1 RW|Unit1 LS
+58;air;n;hava;fresh air;temiz hava;air;;Unit1 RW
+59;april;n;nisan;in April;nisanda;april;;Unit1 RW
+60;art;n;sanat;modern art;modern sanat;art;;Unit1 RW|Unit7 LS
+61;birthday;n;doğum günü;happy birthday;doğum günün kutlu olsun;birthday;;Unit1 RW
+62;business;n;iş, ticaret;run a business;bir iş işletmek;business;;Unit1 RW|Unit7 LS
+63;capital;n;başkent · büyük harf;the capital city;başkent;capital;capital letter: büyük harf;Unit1 RW|Unit1 LS
+64;class;n;sınıf · ders;in class;derste;class;;Unit1 RW|Unit1 LS
+65;club;n;kulüp;join a club;bir kulübe katılmak;club;;Unit1 RW
+66;country;n;ülke;a foreign country;yabancı bir ülke;country;;Unit1 RW|Unit1 LS
+67;day;n;gün;every day;her gün;day;;Unit1 RW|Unit1 LS
+68;dictionary;n;sözlük;use a dictionary;sözlük kullanmak;dictionary;;Unit1 RW|Unit1 LS
+69;east;n;doğu;in the east;doğuda;east;;Unit1 RW|Unit5 LS
+70;family;n;aile;a big family;kalabalık bir aile;family;;Unit1 RW|Unit2 LS
+71;february;n;şubat;in February;şubatta;february;;Unit1 RW
+72;film;n;film;watch a film;film izlemek;film;;Unit1 RW|Unit8 LS
+73;food;n;yiyecek, yemek;fast food;hazır yemek;food;;Unit1 RW|Unit1 LS
+74;form;n;form · biçim;fill in a form;form doldurmak;form;;Unit1 RW|Unit1 LS
+75;friend;n;arkadaş;best friend;en yakın arkadaş;friend;;Unit1 RW|Unit1 LS
+76;group;n;grup;work in groups;grup halinde çalışmak;group;;Unit1 RW|Unit1 LS
+77;history;n;tarih;world history;dünya tarihi;history;;Unit1 RW|Unit6 LS
+78;hobby;n;hobi;have a hobby;bir hobisi olmak;hobby;;Unit1 RW|Unit1 LS
+79;information;n;bilgi;useful information;yararlı bilgi;information;;Unit1 RW|Unit1 LS
+80;july;n;temmuz;in July;temmuzda;july;;Unit1 RW
+81;language;n;dil;foreign language;yabancı dil;language;;Unit1 RW|Unit3 LS
+82;letter;n;mektup · harf;write a letter;mektup yazmak;letter;;Unit1 RW|Unit1 LS
+83;life;n;hayat, yaşam;daily life;günlük hayat;life;;Unit1 RW|Unit2 LS
+84;list;n;liste;a shopping list;alışveriş listesi;list;;Unit1 RW|Unit2 LS
+85;march;n;mart;in March;martta;march;;Unit1 RW
+86;month;n;ay;next month;gelecek ay;month;;Unit1 RW|Unit3 LS
+87;movie;n;film;watch a movie;film izlemek;movie;;Unit1 RW|Unit1 LS
+88;music;n;müzik;listen to music;müzik dinlemek;music;;Unit1 RW|Unit2 LS
+89;name;n;isim, ad;first name;ilk ad;name;;Unit1 RW|Unit1 LS
+90;newspaper;n;gazete;read a newspaper;gazete okumak;newspaper;;Unit1 RW|Unit2 LS
+91;painting;n;tablo, resim;an oil painting;yağlı boya tablo;painting;;Unit1 RW|Unit8 LS
+92;paragraph;n;paragraf;write a paragraph;paragraf yazmak;paragraph;;Unit1 RW|Unit7 LS
+93;people;n;insanlar;young people;gençler;people;;Unit1 RW|Unit2 LS
+94;person;n;kişi;a nice person;iyi bir insan;person;;Unit1 RW|Unit2 LS
+95;sentence;n;cümle;write a sentence;cümle yazmak;sentence;;Unit1 RW|Unit2 LS
+96;school;n;okul;go to school;okula gitmek;school;;Unit1 RW|Unit2 LS
+97;south;n;güney;in the south;güneyde;south;;Unit1 RW
+98;student;n;öğrenci;a university student;üniversite öğrencisi;student;;Unit1 RW|Unit1 LS
+99;subject;n;ders, konu;favourite subject;en sevdiği ders;subject;;Unit1 RW|Unit2 LS
+100;tennis;n;tenis;play tennis;tenis oynamak;tennis;;Unit1 RW|Unit1 LS
+101;text;n/v;metin · mesaj atmak;read the text;metni okumak;text;;Unit1 RW|Unit3 LS
+102;time;n;zaman · saat;What time is it?;Saat kaç?;time;;Unit1 RW|Unit1 LS
+103;vacation;n;tatil;summer vacation;yaz tatili;vacation;;Unit1 RW
+104;weather;n;hava (durumu);nice weather;güzel hava;weather;;Unit1 RW|Unit6 LS
+105;wind;n;rüzgâr;a strong wind;kuvvetli rüzgâr;wind;;Unit1 RW
+106;word;n;kelime;a new word;yeni bir kelime;word;;Unit1 RW|Unit1 LS
+107;world;n;dünya;around the world;dünya çapında;world;;Unit1 RW|Unit4 LS
+108;year;n;yıl;last year;geçen yıl;year;;Unit1 RW|Unit1 LS
+109;cold;adj;soğuk;cold weather;soğuk hava;cold;have a cold: soğuk algınlığı olmak;Unit1 RW|Unit6 LS
+110;different;adj;farklı;different from;-den farklı;different;;Unit1 RW|Unit2 LS
+111;difficult;adj;zor;a difficult question;zor bir soru;difficult;;Unit1 RW|Unit1 LS
+112;easy;adj;kolay;an easy test;kolay bir sınav;easy;;Unit1 RW|Unit2 LS
+113;favorite;adj;en sevilen, favori;my favorite food;en sevdiğim yemek;favorite;;Unit1 RW|Unit1 LS|Unit1 Extra
+114;free;adj;serbest, boş · ücretsiz;free time;boş zaman;free;;Unit1 RW|Unit1 LS
+115;great;adj;harika · büyük;a great idea;harika bir fikir;great;;Unit1 RW|Unit1 LS
+116;happy;adj;mutlu;a happy family;mutlu bir aile;happy;;Unit1 RW|Unit2 LS
+117;hard;adj/adv;zor · sert · çok (çalışmak);work hard;çok çalışmak;hard;;Unit1 RW|Unit3 LS
+118;hot;adj;sıcak · acı (biber);a hot day;sıcak bir gün;hot;;Unit1 RW|Unit5 LS
+119;ill;adj;hasta;feel ill;hasta hissetmek;ill;;Unit1 RW|Unit3 LS
+120;important;adj;önemli;an important meeting;önemli bir toplantı;important;;Unit1 RW|Unit1 LS
+121;large;adj;büyük, geniş;a large city;büyük bir şehir;large;;Unit1 RW|Unit2 LS
+122;new;adj;yeni;a new car;yeni bir araba;new;;Unit1 RW|Unit1 LS
+123;old;adj;yaşlı · eski;an old house;eski bir ev;old;;Unit1 RW|Unit1 LS
+124;simple;adj;basit;a simple question;basit bir soru;simple;;Unit1 RW|Unit1 LS
+125;sorry;adj;üzgün · özür dilerim;I'm sorry;özür dilerim;sorry;;Unit1 RW|Unit1 LS
+126;sure;adj;emin;be sure about sth;bir şeyden emin olmak;sure;;Unit1 RW|Unit1 LS
+127;true;adj;doğru, gerçek;a true story;gerçek bir hikâye;true;;Unit1 RW|Unit2 LS
+128;here;adv;burada, buraya;come here;buraya gel;here;;Unit1 RW|Unit1 LS
+129;now;adv;şimdi;right now;hemen şimdi;now;;Unit1 RW|Unit1 LS
+130;really;adv;gerçekten;really good;gerçekten iyi;really;Really?: Sahi mi?;Unit1 RW|Unit1 LS
+131;today;adv;bugün;see you today;bugün görüşürüz;today;;Unit1 RW|Unit1 LS
+132;please;adv;lütfen;yes, please;evet, lütfen;please;;Unit1 RW|Unit1 LS
+133;collect;v;toplamak, biriktirmek;collect stamps;pul biriktirmek;collect;;Unit1 LS
+134;compare;v;karşılaştırmak;compare A with B;A ile B'yi karşılaştırmak;compare;;Unit1 LS|Unit2 RW
+135;interview;n/v;röportaj, mülakat · görüşme yapmak;a job interview;iş görüşmesi;interview;;Unit1 LS|Unit7 RW
+136;last;adj/v;son · geçen · sürmek;last week;geçen hafta;last;;Unit1 LS|Unit2 RW
+137;meet;v;tanışmak · buluşmak;meet a friend;bir arkadaşla buluşmak;meet;;Unit1 LS|Unit2 RW
+138;open;v/adj;açmak · açık;open the window;pencereyi açmak;open;;Unit1 LS|Unit3 RW
+139;order;v/n;sipariş vermek · sıra;order food;yemek sipariş etmek;order;in order: sırayla;Unit1 LS|Unit4 RW
+140;repeat;v;tekrarlamak;repeat after me;benden sonra tekrarla;repeat;;Unit1 LS|Unit2 RW
+141;test;n/v;test, sınav · test etmek;take a test;sınava girmek;test;;Unit1 LS|Unit5 RW
+142;work;v/n;çalışmak · iş;work hard;çok çalışmak;work;;Unit1 LS|Unit2 RW
+143;bag;n;çanta;a school bag;okul çantası;bag;;Unit1 LS|Unit2 RW
+144;book;n/v;kitap · rezervasyon yapmak;read a book;kitap okumak;book;book a table: masa ayırtmak;Unit1 LS|Unit2 RW
+145;box;n;kutu;a big box;büyük bir kutu;box;;Unit1 LS|Unit2 RW
+146;brother;n;erkek kardeş;older brother;ağabey;brother;;Unit1 LS|Unit2 RW
+147;child;n;çocuk;an only child;tek çocuk;child;;Unit1 LS|Unit2 RW
+148;children;n;çocuklar;young children;küçük çocuklar;children;;Unit1 LS|Unit2 RW
+149;classroom;n;sınıf (oda);in the classroom;sınıfta;classroom;;Unit1 LS|Unit3 RW
+150;conversation;n;konuşma, sohbet;have a conversation;sohbet etmek;conversation;;Unit1 LS
+151;evening;n;akşam;in the evening;akşamleyin;evening;;Unit1 LS|Unit3 RW
+152;exam;n;sınav;pass an exam;sınavı geçmek;exam;;Unit1 LS|Unit3 RW
+153;game;n;oyun · maç;play a game;oyun oynamak;game;;Unit1 LS|Unit2 RW
+154;home;n;ev, yuva;at home;evde;home;;Unit1 LS|Unit2 RW
+155;homework;n;ev ödevi;do homework;ödev yapmak;homework;;Unit1 LS|Unit2 RW
+156;house;n;ev;a big house;büyük bir ev;house;;Unit1 LS|Unit2 RW
+157;job;n;iş;get a job;iş bulmak;job;;Unit1 LS|Unit4 RW
+158;kind;n/adj;tür, çeşit · nazik;a kind of;bir tür;kind;;Unit1 LS|Unit3 Extra|Unit7 RW
+159;night;n;gece;at night;gece;night;;Unit1 LS|Unit2 RW
+160;page;n;sayfa;on page 10;10. sayfada;page;;Unit1 LS|Unit3 RW
+161;present;n/adj;hediye · şimdiki;a birthday present;doğum günü hediyesi;present;present (v): sunmak;Unit1 LS|Unit4 RW
+162;project;n;proje;a school project;okul projesi;project;;Unit1 LS
+163;second;n/adj;saniye · ikinci;wait a second;bir saniye bekle;second;;Unit1 LS
+164;sport;n;spor;do sport;spor yapmak;sport;;Unit1 LS|Unit2 RW
+165;thing;n;şey;a lot of things;bir sürü şey;thing;;Unit1 LS|Unit3 RW
+166;unit;n;ünite;unit one;birinci ünite;unit;;Unit1 LS|Unit2 RW
+167;week;n;hafta;next week;gelecek hafta;week;;Unit1 LS|Unit2 RW
+168;weekend;n;hafta sonu;at the weekend;hafta sonunda;weekend;;Unit1 LS|Unit7 RW
+169;bad;adj;kötü;bad weather;kötü hava;bad;;Unit1 LS|Unit5 RW
+170;big;adj;büyük;a big city;büyük bir şehir;big;;Unit1 LS|Unit2 RW
+171;black;adj;siyah;a black cat;siyah bir kedi;black;;Unit1 LS|Unit2 RW
+172;expensive;adj;pahalı;an expensive car;pahalı bir araba;expensive;;Unit1 LS|Unit4 RW
+173;false;adj;yanlış;true or false;doğru mu yanlış mı;false;;Unit1 LS|Unit3 RW
+174;full;adj;dolu · tok;full of people;insanlarla dolu;full;;Unit1 LS
+175;interested;adj;ilgili, meraklı;be interested in sth;bir şeyle ilgilenmek;interested;;Unit1 LS|Unit7 RW
+176;negative;adj;olumsuz;a negative answer;olumsuz bir cevap;negative;;Unit1 LS|Unit3 RW
+177;pop;n/adj;pop (müzik);pop music;pop müzik;pop;;Unit1 LS|Unit3 RW
+178;popular;adj;popüler, sevilen;a popular singer;popüler bir şarkıcı;popular;;Unit1 LS|Unit4 RW
+179;positive;adj;olumlu;a positive attitude;olumlu tutum;positive;;Unit1 LS|Unit3 RW
+180;right;adj;doğru · sağ;the right answer;doğru cevap;right;on the right: sağda;Unit1 LS|Unit4 RW
+181;sad;adj;üzgün;feel sad;üzgün hissetmek;sad;;Unit1 LS|Unit2 RW
+182;short;adj;kısa;short hair;kısa saç;short;;Unit1 LS|Unit3 RW
+183;small;adj;küçük;a small room;küçük bir oda;small;;Unit1 LS|Unit3 RW
+184;terrible;adj;berbat, korkunç;a terrible day;berbat bir gün;terrible;;Unit1 LS|Unit5 RW
+185;wonderful;adj;harika;a wonderful time;harika vakit;wonderful;;Unit1 LS
+186;again;adv;tekrar;try again;tekrar dene;again;;Unit1 LS|Unit2 RW
+187;often;adv;sık sık;often go;sık sık gitmek;often;;Unit1 LS|Unit2 RW
+188;still;adv;hâlâ;still at home;hâlâ evde;still;;Unit1 LS|Unit7 RW
+189;well;adv;iyi;speak well;iyi konuşmak;well;well (n): kuyu;Unit1 LS|Unit2 RW
+190;fill;v;doldurmak;fill in the blanks;boşlukları doldurmak;fill;;Unit1 Extra
+191;businessperson;n;iş insanı;a successful businessperson;başarılı bir iş insanı;businessperson;;Unit1 Extra
+192;dormitory;n;yurt;live in a dormitory;yurtta kalmak;dormitory;;Unit1 Extra
+193;drama;n;drama, tiyatro;a TV drama;televizyon dizisi;drama;;Unit1 Extra
+194;elbow;n;dirsek;elbow pain;dirsek ağrısı;elbow;;Unit1 Extra
+195;engine;n;motor;a car engine;araba motoru;engine;;Unit1 Extra
+196;envelope;n;zarf;an envelope with a stamp;pullu bir zarf;envelope;;Unit1 Extra
+197;eyebrow;n;kaş;raise your eyebrows;kaşlarını kaldırmak;eyebrow;;Unit1 Extra
+198;fall;v/n;düşmek · sonbahar (AmE);fall down;düşmek;fall;;Unit1 Extra
+199;flag;n;bayrak;the Turkish flag;Türk bayrağı;flag;;Unit1 Extra
+200;fair;adj;adil · (saç) sarı;a fair decision;adil bir karar;fair;;Unit1 Extra
+201;break;v/n;kırmak · mola;take a break;mola vermek;break;;Unit2 RW|Unit3 LS
+202;change;v/n;değiştirmek · değişiklik · bozuk para;change your clothes;üstünü değiştirmek;change;;Unit2 RW|Unit2 LS
+203;clean;v/adj;temizlemek · temiz;clean the room;odayı temizlemek;clean;;Unit2 RW
+204;cook;v/n;yemek pişirmek · aşçı;cook dinner;akşam yemeği pişirmek;cook;;Unit2 RW|Unit5 LS
+205;decide;v;karar vermek;decide to go;gitmeye karar vermek;decide;;Unit2 RW|Unit2 LS
+206;dislike;v;sevmemek;dislike sth;bir şeyi sevmemek;dislike;;Unit2 RW|Unit4 LS
+207;drink;v/n;içmek · içecek;drink water;su içmek;drink;;Unit2 RW|Unit5 LS
+208;eat;v;yemek;eat lunch;öğle yemeği yemek;eat;;Unit2 RW|Unit2 LS
+209;feel;v;hissetmek;feel tired;yorgun hissetmek;feel;;Unit2 RW|Unit2 LS
+210;hear;v;duymak;hear a noise;bir ses duymak;hear;;Unit2 RW|Unit2 LS
+211;miss;v;özlemek · kaçırmak;miss the bus;otobüsü kaçırmak;miss;;Unit2 RW
+212;need;v;ihtiyacı olmak;need help;yardıma ihtiyacı olmak;need;;Unit2 RW|Unit2 LS
+213;tell;v;anlatmak, söylemek;tell a story;hikâye anlatmak;tell;;Unit2 RW|Unit2 LS
+214;try;v;denemek;try again;tekrar denemek;try;;Unit2 RW|Unit2 LS
+215;wash;v;yıkamak;wash your hands;ellerini yıkamak;wash;;Unit2 RW
+216;water;v/n;sulamak · su;water the plants;bitkileri sulamak;water;;Unit2 RW|Unit4 LS
+217;animal;n;hayvan;a wild animal;vahşi hayvan;animal;;Unit2 RW|Unit8 LS
+218;apartment;n;daire;a small apartment;küçük bir daire;apartment;;Unit2 RW|Unit3 LS
+219;aunt;n;teyze, hala;my aunt;teyzem / halam;aunt;;Unit2 RW|Unit2 LS
+220;bathroom;n;banyo;clean the bathroom;banyoyu temizlemek;bathroom;;Unit2 RW
+221;bed;n;yatak;go to bed;yatmak;bed;;Unit2 RW|Unit6 LS
+222;boy;n;erkek çocuk;a little boy;küçük bir oğlan;boy;;Unit2 RW
+223;bread;n;ekmek;a loaf of bread;bir somun ekmek;bread;;Unit2 RW|Unit5 LS
+224;breakfast;n;kahvaltı;have breakfast;kahvaltı yapmak;breakfast;;Unit2 RW|Unit5 LS
+225;building;n;bina;a tall building;yüksek bir bina;building;;Unit2 RW|Unit3 LS
+226;bus;n;otobüs;take the bus;otobüse binmek;bus;;Unit2 RW|Unit3 LS
+227;cake;n;kek, pasta;a birthday cake;doğum günü pastası;cake;;Unit2 RW|Unit5 LS
+228;car;n;araba;drive a car;araba sürmek;car;;Unit2 RW|Unit3 LS
+229;cat;n;kedi;feed the cat;kediyi beslemek;cat;;Unit2 RW
+230;chart;n;grafik, çizelge;look at the chart;çizelgeye bakmak;chart;;Unit2 RW
+231;clothes;n;kıyafetler;put on clothes;kıyafet giymek;clothes;;Unit2 RW|Unit2 LS
+232;coffee;n;kahve;a cup of coffee;bir fincan kahve;coffee;;Unit2 RW|Unit4 LS
+233;company;n;şirket;work for a company;bir şirkette çalışmak;company;;Unit2 RW|Unit6 LS
+234;dad;n;baba;my dad;babam;dad;;Unit2 RW|Unit2 LS
+235;daughter;n;kız evlat;my daughter;kızım;daughter;;Unit2 RW|Unit2 LS
+236;desk;n;sıra, çalışma masası;sit at a desk;masada oturmak;desk;;Unit2 RW|Unit3 LS
+237;dinner;n;akşam yemeği;have dinner;akşam yemeği yemek;dinner;;Unit2 RW|Unit3 LS
+238;dog;n;köpek;walk the dog;köpeği gezdirmek;dog;;Unit2 RW
+239;father;n;baba;my father;babam;father;;Unit2 RW|Unit2 LS
+240;fish;n;balık;fish and chips;balık ve patates kızartması;fish;;Unit2 RW|Unit5 LS
+241;flower;n;çiçek;a bunch of flowers;bir demet çiçek;flower;;Unit2 RW
+242;friday;n;cuma;on Friday;cuma günü;friday;;Unit2 RW
+243;fruit;n;meyve;fresh fruit;taze meyve;fruit;;Unit2 RW|Unit5 LS
+244;fun;n/adj;eğlence · eğlenceli;have fun;eğlenmek;fun;;Unit2 RW|Unit2 LS
+245;grandfather;n;büyükbaba, dede;my grandfather;dedem;grandfather;;Unit2 RW|Unit2 LS
+246;grandmother;n;büyükanne, nine;my grandmother;ninem / anneannem;grandmother;;Unit2 RW|Unit2 LS
+247;husband;n;koca, eş;her husband;onun kocası;husband;;Unit2 RW|Unit2 LS
+248;lunch;n;öğle yemeği;have lunch;öğle yemeği yemek;lunch;;Unit2 RW|Unit3 LS
+249;meal;n;öğün, yemek;a big meal;büyük bir öğün;meal;;Unit2 RW|Unit5 LS
+250;milk;n;süt;a glass of milk;bir bardak süt;milk;;Unit2 RW|Unit5 LS
+251;morning;n;sabah;in the morning;sabahleyin;morning;;Unit2 RW|Unit5 LS
+252;mother;n;anne;my mother;annem;mother;;Unit2 RW|Unit2 LS
+253;nephew;n;erkek yeğen;my nephew;yeğenim (erkek);nephew;;Unit2 RW
+254;niece;n;kız yeğen;my niece;yeğenim (kız);niece;;Unit2 RW
+255;palace;n;saray;Topkapı Palace;Topkapı Sarayı;palace;;Unit2 RW
+256;partner;n;partner, eş, ortak;work with a partner;eşli çalışmak;partner;;Unit2 RW|Unit2 LS
+257;pasta;n;makarna;a plate of pasta;bir tabak makarna;pasta;;Unit2 RW
+258;pet;n;evcil hayvan;have a pet;evcil hayvanı olmak;pet;;Unit2 RW
+259;place;n;yer;a nice place;güzel bir yer;place;;Unit2 RW|Unit3 LS
+260;shelf;n;raf;on the shelf;rafta;shelf;;Unit2 RW
+261;shirt;n;gömlek;a white shirt;beyaz bir gömlek;shirt;;Unit2 RW
+262;sister;n;kız kardeş;older sister;abla;sister;;Unit2 RW|Unit2 LS
+263;son;n;oğul;my son;oğlum;son;;Unit2 RW|Unit2 LS
+264;sunday;n;pazar;on Sunday;pazar günü;sunday;;Unit2 RW
+265;taxi;n;taksi;take a taxi;taksiye binmek;taxi;;Unit2 RW|Unit4 LS
+266;thursday;n;perşembe;on Thursday;perşembe günü;thursday;;Unit2 RW
+267;town;n;kasaba;a small town;küçük bir kasaba;town;;Unit2 RW
+268;tuesday;n;salı;on Tuesday;salı günü;tuesday;;Unit2 RW
+269;uncle;n;amca, dayı;my uncle;amcam / dayım;uncle;;Unit2 RW|Unit2 LS
+270;weekday;n;hafta içi;on weekdays;hafta içi;weekday;;Unit2 RW
+271;wife;n;eş, karı;his wife;onun karısı;wife;;Unit2 RW|Unit2 LS
+272;busy;adj;meşgul, yoğun;a busy day;yoğun bir gün;busy;;Unit2 RW|Unit7 LS
+273;early;adj/adv;erken;get up early;erken kalkmak;early;;Unit2 RW|Unit3 LS
+274;famous;adj;ünlü;a famous actor;ünlü bir oyuncu;famous;;Unit2 RW|Unit5 LS
+275;healthy;adj;sağlıklı;healthy food;sağlıklı yiyecek;healthy;;Unit2 RW|Unit5 LS
+276;high;adj;yüksek;a high mountain;yüksek bir dağ;high;;Unit2 RW|Unit2 LS
+277;living;adj/n;canlı, yaşayan · geçim;living room;oturma odası;living;;Unit2 RW|Unit8 LS
+278;married;adj;evli;be married to sb;biriyle evli olmak;married;;Unit2 RW|Unit2 LS
+279;special;adj;özel;a special day;özel bir gün;special;;Unit2 RW|Unit2 LS
+280;usual;adj;her zamanki;as usual;her zamanki gibi;usual;usually: genellikle;Unit2 RW|Unit4 LS
+281;white;adj;beyaz;a white shirt;beyaz gömlek;white;;Unit2 RW
+282;always;adv;her zaman;always late;her zaman geç;always;;Unit2 RW|Unit3 LS
+283;once;adv;bir kez · bir zamanlar;once a week;haftada bir;once;;Unit2 RW|Unit4 LS
+284;sometimes;adv;bazen;sometimes go;bazen gitmek;sometimes;;Unit2 RW|Unit2 LS
+285;then;adv;sonra · o zaman;and then;ve sonra;then;;Unit2 RW|Unit2 LS
+286;together;adv;birlikte;work together;birlikte çalışmak;together;;Unit2 RW|Unit3 LS
+287;very;adv;çok;very good;çok iyi;very;;Unit2 RW|Unit2 LS
+288;after;prep/conj;-den sonra;after school;okuldan sonra;after;;Unit2 RW|Unit3 LS
+289;before;prep/conj;-den önce;before dinner;akşam yemeğinden önce;before;;Unit2 RW|Unit2 LS
+290;buy;v;satın almak;buy a ticket;bilet almak;buy;;Unit2 LS|Unit4 RW
+291;experience;n/v;deneyim · yaşamak;work experience;iş deneyimi;experience;;Unit2 LS|Unit8 RW
+292;keep;v;tutmak, saklamak;keep a secret;sır saklamak;keep;;Unit2 LS|Unit3 RW
+293;plan;n/v;plan · planlamak;make a plan;plan yapmak;plan;;Unit2 LS|Unit3 RW
+294;put;v;koymak;put sth on the table;bir şeyi masaya koymak;put;;Unit2 LS|Unit3 RW
+295;teach;v;öğretmek;teach English;İngilizce öğretmek;teach;;Unit2 LS|Unit4 RW
+296;tree;n;ağaç;climb a tree;ağaca tırmanmak;tree;;Unit2 LS
+297;walk;v/n;yürümek · yürüyüş;go for a walk;yürüyüşe çıkmak;walk;;Unit2 LS|Unit4 RW
+298;beach;n;plaj;go to the beach;plaja gitmek;beach;;Unit2 LS
+299;doctor;n;doktor;see a doctor;doktora görünmek;doctor;;Unit2 LS|Unit6 RW
+300;festival;n;festival;a music festival;müzik festivali;festival;;Unit2 LS
+301;future;n;gelecek;in the future;gelecekte;future;;Unit2 LS|Unit7 RW
+302;grandparents;n;büyükanne ve büyükbaba;visit my grandparents;büyükanne ve büyükbabamı ziyaret etmek;grandparents;;Unit2 LS|Unit7 RW
+303;hotel;n;otel;stay at a hotel;otelde kalmak;hotel;;Unit2 LS|Unit3 RW
+304;library;n;kütüphane;study in the library;kütüphanede çalışmak;library;;Unit2 LS|Unit3 RW
+305;man;n;adam, erkek;a tall man;uzun boylu bir adam;man;;Unit2 LS|Unit4 RW
+306;middle;n;orta;in the middle of;-in ortasında;middle;;Unit2 LS
+307;money;n;para;save money;para biriktirmek;money;;Unit2 LS|Unit4 RW
+308;part;n;parça, bölüm;part of the plan;planın bir parçası;part;;Unit2 LS|Unit5 RW
+309;picture;n;resim, fotoğraf;take a picture;fotoğraf çekmek;picture;;Unit2 LS|Unit3 RW
+310;practice;n;alıştırma, pratik;practice makes perfect;pratik mükemmelleştirir;practice;;Unit2 LS
+311;relatives;n;akrabalar;visit relatives;akrabaları ziyaret etmek;relatives;;Unit2 LS
+312;roommate;n;oda arkadaşı;my roommate;oda arkadaşım;roommate;;Unit2 LS|Unit3 RW
+313;street;n;sokak, cadde;cross the street;karşıya geçmek;street;;Unit2 LS|Unit4 RW
+314;table;n;masa;set the table;sofrayı kurmak;table;;Unit2 LS|Unit3 RW
+315;way;n;yol · yöntem;by the way;bu arada;way;;Unit2 LS|Unit4 RW
+316;woman;n;kadın;a young woman;genç bir kadın;woman;;Unit2 LS|Unit4 RW
+317;alone;adj/adv;yalnız, tek başına;live alone;yalnız yaşamak;alone;;Unit2 LS|Unit2 Extra
+318;lazy;adj;tembel;a lazy student;tembel bir öğrenci;lazy;;Unit2 LS
+319;little;adj;küçük · az;a little girl;küçük bir kız;little;a little: biraz;Unit2 LS|Unit3 RW
+320;noisy;adj;gürültülü;a noisy street;gürültülü bir sokak;noisy;;Unit2 LS
+321;only;adj/adv;tek · sadece;the only one;tek kişi / tek şey;only;;Unit2 LS|Unit3 RW
+322;pretty;adj/adv;güzel, hoş · oldukça;a pretty dress;güzel bir elbise;pretty;;Unit2 LS|Unit6 RW
+323;young;adj;genç;young people;gençler;young;;Unit2 LS
+324;tomorrow;adv;yarın;see you tomorrow;yarın görüşürüz;tomorrow;;Unit2 LS|Unit7 RW
+325;look forward to;phr v;dört gözle beklemek;look forward to the weekend;hafta sonunu dört gözle beklemek;look forward to;;Unit2 Extra
+326;lip;n;dudak;bite your lip;dudağını ısırmak;lip;;Unit2 Extra
+327;liter;n;litre;a liter of water;bir litre su;liter;;Unit2 Extra
+328;midday;n;öğle vakti;at midday;öğle vakti;midday;;Unit2 Extra
+329;mirror;n;ayna;look in the mirror;aynaya bakmak;mirror;;Unit2 Extra
+330;mobile phone;n;cep telefonu;turn off your mobile phone;cep telefonunu kapatmak;mobile phone;;Unit2 Extra
+331;moon;n;ay (gökteki);a full moon;dolunay;moon;;Unit2 Extra
+332;moonlight;n;ay ışığı;in the moonlight;ay ışığında;moonlight;;Unit2 Extra
+333;motorbike;n;motosiklet;ride a motorbike;motosiklet sürmek;motorbike;;Unit2 Extra
+334;mouth;n;ağız;open your mouth;ağzını açmak;mouth;;Unit2 Extra
+335;neighbor;n;komşu;next-door neighbor;yan komşu;neighbor;;Unit2 Extra|Unit8 LS
+336;north;n;kuzey;in the north;kuzeyde;north;;Unit2 Extra
+337;routine;n;rutin, gündelik düzen;daily routine;günlük rutin;routine;;Unit2 Extra
+338;sand;n;kum;on the sand;kumda;sand;;Unit2 Extra
+339;season;n;mevsim;my favourite season;en sevdiğim mevsim;season;;Unit2 Extra
+340;seaside;n;deniz kenarı;go to the seaside;deniz kenarına gitmek;seaside;;Unit2 Extra
+341;umbrella;n;şemsiye;take an umbrella;şemsiye almak;umbrella;;Unit2 Extra|Unit3 Extra
+342;war;n;savaş;the Second World War;İkinci Dünya Savaşı;war;;Unit2 Extra
+343;rude;adj;kaba;be rude to sb;birine kaba davranmak;rude;;Unit2 Extra
+344;selfish;adj;bencil;a selfish person;bencil biri;selfish;;Unit2 Extra
+345;circle;n;daire, çember;draw a circle;daire çizmek;circle;;Unit3 RW|Unit3 LS
+346;drive;v;araba sürmek;drive a car;araba kullanmak;drive;;Unit3 RW|Unit4 LS
+347;forget;v;unutmak;forget a name;bir ismi unutmak;forget;;Unit3 RW|Unit7 LS
+348;grow;v;büyümek · yetiştirmek;grow up;büyümek;grow;;Unit3 RW|Unit5 LS
+349;prefer;v;tercih etmek;prefer tea to coffee;çayı kahveye tercih etmek;prefer;;Unit3 RW|Unit4 LS
+350;shop;n/v;dükkân · alışveriş yapmak;go shopping;alışverişe gitmek;shop;;Unit3 RW|Unit4 LS
+351;sit;v;oturmak;sit down;oturmak;sit;;Unit3 RW|Unit3 LS
+352;sleep;v/n;uyumak · uyku;go to sleep;uyumak;sleep;;Unit3 RW|Unit6 LS
+353;tidy;v/adj;toplamak · düzenli;tidy your room;odanı toplamak;tidy;;Unit3 RW
+354;turn;v/n;dönmek, çevirmek · sıra;turn left;sola dönmek;turn;your turn: senin sıran;Unit3 RW|Unit6 LS
+355;bedroom;n;yatak odası;a small bedroom;küçük bir yatak odası;bedroom;;Unit3 RW|Unit3 LS
+356;chair;n;sandalye;sit on a chair;sandalyede oturmak;chair;;Unit3 RW|Unit3 LS
+357;city;n;şehir;a big city;büyük bir şehir;city;;Unit3 RW|Unit3 LS
+358;computer;n;bilgisayar;use a computer;bilgisayar kullanmak;computer;;Unit3 RW|Unit3 LS
+359;corner;n;köşe;on the corner;köşede;corner;;Unit3 RW
+360;dorm;n;yurt;live in a dorm;yurtta kalmak;dorm;;Unit3 RW|Unit3 LS
+361;earth;n;dünya, yeryüzü;on Earth;dünyada;earth;;Unit3 RW
+362;floor;n;zemin · kat;on the second floor;ikinci katta;floor;;Unit3 RW|Unit4 LS
+363;garden;n;bahçe;in the garden;bahçede;garden;;Unit3 RW
+364;green;adj/n;yeşil;green tea;yeşil çay;green;;Unit3 RW
+365;hour;n;saat (süre);an hour later;bir saat sonra;hour;;Unit3 RW|Unit6 LS
+366;jacket;n;ceket;put on a jacket;ceket giymek;jacket;;Unit3 RW|Unit4 LS
+367;inside;prep/adv;içinde, içeride;stay inside;içeride kalmak;inside;;Unit3 RW|Unit8 LS
+368;kitchen;n;mutfak;in the kitchen;mutfakta;kitchen;;Unit3 RW|Unit4 LS
+369;lamp;n;lamba;turn on the lamp;lambayı açmak;lamp;;Unit3 RW|Unit4 LS
+370;lesson;n;ders;an English lesson;İngilizce dersi;lesson;;Unit3 RW
+371;light;n/adj;ışık · hafif · açık (renk);turn on the light;ışığı açmak;light;;Unit3 RW|Unit3 LS
+372;location;n;konum, yer;a good location;iyi bir konum;location;;Unit3 RW|Unit7 LS
+373;map;n;harita;look at the map;haritaya bakmak;map;;Unit3 RW|Unit4 LS
+374;monday;n;pazartesi;on Monday;pazartesi günü;monday;;Unit3 RW
+375;office;n;ofis;work in an office;ofiste çalışmak;office;;Unit3 RW|Unit4 LS
+376;orange;n/adj;portakal · turuncu;orange juice;portakal suyu;orange;;Unit3 RW
+377;paper;n;kâğıt;a piece of paper;bir parça kâğıt;paper;;Unit3 RW|Unit3 LS
+378;pen;n;tükenmez kalem;a black pen;siyah kalem;pen;;Unit3 RW|Unit4 LS
+379;pencil;n;kurşun kalem;write with a pencil;kurşun kalemle yazmak;pencil;;Unit3 RW|Unit4 LS
+380;radio;n;radyo;listen to the radio;radyo dinlemek;radio;;Unit3 RW|Unit4 LS
+381;room;n;oda;a double room;çift kişilik oda;room;;Unit3 RW|Unit3 LS
+382;seat;n;koltuk, oturacak yer;take a seat;oturmak;seat;;Unit3 RW|Unit8 LS
+383;space;n;alan, boşluk · uzay;parking space;park yeri;space;;Unit3 RW|Unit3 LS
+384;sun;n;güneş;in the sun;güneşte;sun;;Unit3 RW|Unit3 LS
+385;wall;n;duvar;on the wall;duvarda;wall;;Unit3 RW|Unit3 LS
+386;wednesday;n;çarşamba;on Wednesday;çarşamba günü;wednesday;;Unit3 RW
+387;window;n;pencere;open the window;pencereyi açmak;window;;Unit3 RW
+388;beautiful;adj;güzel;a beautiful view;güzel bir manzara;beautiful;;Unit3 RW|Unit6 LS
+389;blue;adj;mavi;blue sky;mavi gökyüzü;blue;;Unit3 RW
+390;boring;adj;sıkıcı;a boring film;sıkıcı bir film;boring;;Unit3 RW|Unit7 LS
+391;comfortable;adj;rahat;a comfortable chair;rahat bir sandalye;comfortable;;Unit3 RW
+392;daily;adj/adv;günlük;daily life;günlük hayat;daily;;Unit3 RW
+393;outside;adv/prep;dışarıda;play outside;dışarıda oynamak;outside;;Unit3 RW|Unit6 LS
+394;pink;adj;pembe;a pink dress;pembe bir elbise;pink;;Unit3 RW
+395;quiet;adj;sessiz, sakin;a quiet room;sessiz bir oda;quiet;;Unit3 RW|Unit3 LS
+396;red;adj;kırmızı;a red car;kırmızı bir araba;red;;Unit3 RW
+397;similar;adj;benzer;similar to sth;bir şeye benzer;similar;;Unit3 RW|Unit3 LS
+398;warm;adj;ılık, sıcak;warm clothes;kalın kıyafetler;warm;;Unit3 RW|Unit6 LS
+399;yellow;adj;sarı;a yellow flower;sarı bir çiçek;yellow;;Unit3 RW
+400;dance;v/n;dans etmek · dans;dance together;birlikte dans etmek;dance;;Unit3 LS
+401;finish;v;bitirmek;finish work;işi bitirmek;finish;;Unit3 LS|Unit4 RW
+402;park;n/v;park · park etmek;park the car;arabayı park etmek;park;;Unit3 LS|Unit5 RW
+403;phone;n/v;telefon · telefon etmek;answer the phone;telefona cevap vermek;phone;;Unit3 LS|Unit4 RW
+404;rent;v/n;kiralamak · kira;rent a flat;daire kiralamak;rent;;Unit3 LS|Unit4 RW
+405;spend;v;harcamak · geçirmek (zaman);spend money;para harcamak;spend;spend time: vakit geçirmek;Unit3 LS|Unit4 RW
+406;wait;v;beklemek;wait for the bus;otobüsü beklemek;wait;;Unit3 LS|Unit5 RW
+407;bike;n;bisiklet;ride a bike;bisiklete binmek;bike;;Unit3 LS
+408;clock;n;saat (duvar);an alarm clock;çalar saat;clock;;Unit3 LS|Unit7 RW
+409;dress;n/v;elbise · giyinmek;a long dress;uzun bir elbise;dress;;Unit3 LS
+410;energy;n;enerji;full of energy;enerji dolu;energy;;Unit3 LS
+411;field;n;tarla, alan, saha;a football field;futbol sahası;field;;Unit3 LS|Unit8 RW
+412;furniture;n;mobilya;a piece of furniture;bir mobilya;furniture;;Unit3 LS
+413;garage;n;garaj;park in the garage;garaja park etmek;garage;;Unit3 LS
+414;gift;n;hediye;a birthday gift;doğum günü hediyesi;gift;;Unit3 LS|Unit4 RW
+415;hand;n;el;wash your hands;ellerini yıkamak;hand;;Unit3 LS
+416;key;n;anahtar;lose your keys;anahtarlarını kaybetmek;key;;Unit3 LS|Unit6 RW
+417;lab;n;laboratuvar;a science lab;fen laboratuvarı;lab;;Unit3 LS|Unit8 RW
+418;nurse;n;hemşire;a hospital nurse;hastane hemşiresi;nurse;;Unit3 LS|Unit8 RW
+419;police;n;polis;call the police;polisi aramak;police;;Unit3 LS|Unit8 RW
+420;professor;n;profesör;a university professor;üniversite profesörü;professor;;Unit3 LS|Unit7 RW
+421;shape;n;şekil;a round shape;yuvarlak bir şekil;shape;;Unit3 LS
+422;tour;n;tur;a city tour;şehir turu;tour;;Unit3 LS|Unit8 RW
+423;trip;n;gezi;a school trip;okul gezisi;trip;;Unit3 LS|Unit4 LS|Unit7 RW
+424;winter;n;kış;in winter;kışın;winter;;Unit3 LS
+425;amazing;adj;harika, inanılmaz;an amazing view;harika bir manzara;amazing;;Unit3 LS
+426;cheap;adj;ucuz;cheap clothes;ucuz kıyafetler;cheap;;Unit3 LS|Unit5 RW
+427;foreign;adj;yabancı;a foreign language;yabancı dil;foreign;;Unit3 LS
+428;loud;adj;yüksek sesli;loud music;yüksek sesli müzik;loud;;Unit3 LS
+429;ready;adj;hazır;get ready;hazırlanmak;ready;;Unit3 LS
+430;thin;adj;ince, zayıf;a thin book;ince bir kitap;thin;;Unit3 LS|Unit5 RW
+431;tired;adj;yorgun;feel tired;yorgun hissetmek;tired;;Unit3 LS|Unit6 RW
+432;also;adv;ayrıca, de/da;me also;ben de;also;;Unit3 LS
+433;snow;n/v;kar · kar yağmak;heavy snow;yoğun kar;snow;;Unit3 Extra
+434;spell;v;hecelemek;spell your name;adını hecelemek;spell;spelling: yazım;Unit3 Extra
+435;try on;phr v;denemek (giysi);try on a dress;elbise denemek;try on;;Unit3 Extra
+436;piano;n;piyano;play the piano;piyano çalmak;piano;;Unit3 Extra
+437;queen;n;kraliçe;the Queen of England;İngiltere Kraliçesi;queen;;Unit3 Extra
+438;racing;n;yarış (araba);car racing;araba yarışı;racing;;Unit3 Extra
+439;railway;n;demiryolu;railway station;tren istasyonu;railway;;Unit3 Extra
+440;rat;n;sıçan;a big rat;büyük bir sıçan;rat;;Unit3 Extra
+441;road;n;yol;cross the road;yolun karşısına geçmek;road;;Unit3 Extra
+442;ship;n;gemi;travel by ship;gemiyle seyahat etmek;ship;;Unit3 Extra
+443;shower;n;duş;take a shower;duş almak;shower;;Unit3 Extra
+444;sibling;n;kardeş;brothers and sisters / siblings;kardeşler;sibling;;Unit3 Extra
+445;skirt;n;etek;a short skirt;kısa etek;skirt;;Unit3 Extra
+446;sky;n;gökyüzü;blue sky;mavi gökyüzü;sky;;Unit3 Extra
+447;software programmer;n;yazılımcı;work as a software programmer;yazılımcı olarak çalışmak;software programmer;;Unit3 Extra
+448;spring;n;ilkbahar;in spring;ilkbaharda;spring;;Unit3 Extra
+449;stamp;n;pul;a stamp collection;pul koleksiyonu;stamp;;Unit3 Extra
+450;station;n;istasyon;a train station;tren istasyonu;station;;Unit3 Extra
+451;suit;n;takım elbise;wear a suit;takım elbise giymek;suit;;Unit3 Extra|Unit4 Extra
+452;toy;n;oyuncak;a toy car;oyuncak araba;toy;;Unit3 Extra
+453;traffic;n;trafik;a traffic jam;trafik sıkışıklığı;traffic;;Unit3 Extra
+454;trousers;n;pantolon;a pair of trousers;bir pantolon;trousers;;Unit3 Extra
+455;wrist;n;bilek;a broken wrist;kırık bilek;wrist;;Unit3 Extra
+456;unkind;adj;kaba, nazik olmayan;be unkind to sb;birine kaba davranmak;unkind;;Unit3 Extra
+457;cost;v/n;mal olmak · maliyet;How much does it cost?;Bu ne kadar?;cost;;Unit4 RW|Unit4 LS
+458;end;n/v;son · bitirmek;at the end of;-in sonunda;end;;Unit4 RW|Unit4 LS
+459;pay;v;ödemek;pay the bill;hesabı ödemek;pay;;Unit4 RW|Unit4 LS
+460;post;v/n;postalamak · paylaşmak · gönderi;post a letter;mektup postalamak;post;;Unit4 RW
+461;ride;v/n;binmek, sürmek · yolculuk;ride a horse;ata binmek;ride;;Unit4 RW|Unit4 LS
+462;save;v;biriktirmek · kurtarmak · kaydetmek;save money;para biriktirmek;save;;Unit4 RW|Unit4 LS
+463;sell;v;satmak;sell a car;araba satmak;sell;;Unit4 RW|Unit4 LS
+464;snack;n;atıştırmalık;have a snack;bir şeyler atıştırmak;snack;;Unit4 RW|Unit5 LS
+465;stay;v/n;kalmak · konaklama;stay at home;evde kalmak;stay;;Unit4 RW|Unit6 LS|Unit8 LS
+466;bank;n;banka;go to the bank;bankaya gitmek;bank;;Unit4 RW|Unit4 LS
+467;beef;n;sığır eti;roast beef;rosto;beef;;Unit4 RW
+468;bicycle;n;bisiklet;ride a bicycle;bisiklete binmek;bicycle;;Unit4 RW|Unit8 LS
+469;bill;n;fatura · hesap;pay the bill;hesabı ödemek;bill;;Unit4 RW|Unit4 LS
+470;channel;n;kanal;change the channel;kanalı değiştirmek;channel;;Unit4 RW
+471;cheese;n;peynir;a cheese sandwich;peynirli sandviç;cheese;;Unit4 RW|Unit5 LS
+472;course;n;kurs, ders;take a course;kursa gitmek;course;of course: elbette;Unit4 RW|Unit5 LS|Unit8 LS
+473;cow;n;inek;milk a cow;inek sağmak;cow;;Unit4 RW
+474;dessert;n;tatlı;for dessert;tatlı olarak;dessert;;Unit4 RW|Unit5 LS
+475;dish;n;yemek · tabak;a main dish;ana yemek;dish;;Unit4 RW|Unit5 LS
+476;gas;n;gaz · benzin (AmE);a gas station;benzin istasyonu;gas;;Unit4 RW
+477;price;n;fiyat;a low price;düşük fiyat;price;;Unit4 RW|Unit4 LS
+478;problem;n;sorun;no problem;sorun değil;problem;;Unit4 RW|Unit4 LS
+479;shoes;n;ayakkabı;a pair of shoes;bir çift ayakkabı;shoes;;Unit4 RW|Unit4 LS
+480;accurate;adj;doğru, kesin;accurate information;doğru bilgi;accurate;;Unit4 RW
+481;careful;adj;dikkatli;be careful;dikkatli ol;careful;;Unit4 RW
+482;fast;adj/adv;hızlı;a fast car;hızlı bir araba;fast;;Unit4 RW|Unit5 LS
+483;wrong;adj;yanlış;the wrong answer;yanlış cevap;wrong;;Unit4 RW|Unit7 LS
+484;never;adv;asla, hiç;never late;asla geç kalmamak;never;;Unit4 RW|Unit5 LS
+485;soon;adv;yakında;see you soon;yakında görüşürüz;soon;;Unit4 RW
+486;cut;v/n;kesmek · kesik;cut the bread;ekmeği kesmek;cut;;Unit4 LS
+487;hate;v;nefret etmek;hate waiting;beklemekten nefret etmek;hate;;Unit4 LS
+488;return;v/n;geri dönmek · geri vermek · dönüş;return home;eve dönmek;return;;Unit4 LS
+489;chicken;n;tavuk;chicken soup;tavuk çorbası;chicken;;Unit4 LS|Unit5 RW
+490;customer;n;müşteri;a happy customer;memnun müşteri;customer;;Unit4 LS|Unit5 RW
+491;flat;n/adj;daire · düz;rent a flat;daire kiralamak;flat;;Unit4 LS
+492;knife;n;bıçak;a sharp knife;keskin bıçak;knife;;Unit4 LS
+493;magazine;n;dergi;read a magazine;dergi okumak;magazine;;Unit4 LS|Unit5 RW
+494;role-play;n;canlandırma, rol yapma;do a role-play;canlandırma yapmak;role-play;;Unit4 LS
+495;round;adj/n;yuvarlak · tur;a round table;yuvarlak masa;round;;Unit4 LS
+496;sales;n;satış;sales manager;satış müdürü;sales;;Unit4 LS
+497;tea;n;çay;a cup of tea;bir fincan çay;tea;;Unit4 LS|Unit5 RW
+498;ticket;n;bilet;buy a ticket;bilet almak;ticket;;Unit4 LS
+499;heavy;adj;ağır;a heavy bag;ağır bir çanta;heavy;;Unit4 LS
+500;rich;adj;zengin;a rich man;zengin bir adam;rich;;Unit4 LS
+501;else;adv;başka;something else;başka bir şey;else;;Unit4 LS|Unit6 RW
+502;be born;v;doğmak;be born in 2005;2005'te doğmak;be born;;Unit4 Extra
+503;brush;v/n;fırçalamak · fırça;brush your teeth;dişlerini fırçalamak;brush;;Unit4 Extra
+504;earn;v;kazanmak (para);earn money;para kazanmak;earn;;Unit4 Extra
+505;imagine;v;hayal etmek;imagine a world;bir dünya hayal etmek;imagine;;Unit4 Extra
+506;seal;n/v;fok · mühür · kapatmak;a baby seal;yavru fok;seal;;Unit4 Extra
+507;shave;v;tıraş olmak;shave every day;her gün tıraş olmak;shave;;Unit4 Extra
+508;armchair;n;koltuk;sit in an armchair;koltukta oturmak;armchair;;Unit4 Extra
+509;autumn;n;sonbahar;in autumn;sonbaharda;autumn;;Unit4 Extra
+510;ball;n;top;kick a ball;topa vurmak;ball;;Unit4 Extra
+511;bath;n;küvet · banyo;have a bath;banyo yapmak;bath;;Unit4 Extra
+512;breast;n;göğüs;chicken breast;tavuk göğsü;breast;;Unit4 Extra
+513;carpet;n;halı;a red carpet;kırmızı halı;carpet;;Unit4 Extra
+514;chin;n;çene (alt kısım);a double chin;gıdı;chin;;Unit4 Extra
+515;christmas;n;Noel;Merry Christmas;Mutlu Noeller;christmas;;Unit4 Extra
+516;cinema;n;sinema;go to the cinema;sinemaya gitmek;cinema;;Unit4 Extra
+517;coat;n;mont, palto;a winter coat;kışlık mont;coat;;Unit4 Extra
+518;comedy;n;komedi;a romantic comedy;romantik komedi;comedy;;Unit4 Extra
+519;corn;n;mısır;corn on the cob;koçan mısır;corn;;Unit4 Extra
+520;gloves;n;eldiven;a pair of gloves;bir çift eldiven;gloves;;Unit4 Extra
+521;instrument;n;enstrüman, alet;play an instrument;bir enstrüman çalmak;instrument;;Unit4 Extra
+522;island;n;ada;a small island;küçük bir ada;island;;Unit4 Extra
+523;jaw;n;çene;a strong jaw;güçlü çene;jaw;;Unit4 Extra
+524;jeans;n;kot pantolon;a pair of jeans;bir kot pantolon;jeans;;Unit4 Extra
+525;journal;n;günlük · dergi;keep a journal;günlük tutmak;journal;;Unit4 Extra
+526;river;n;nehir;swim in the river;nehirde yüzmek;river;;Unit4 Extra
+527;rock climbing;n;kaya tırmanışı;go rock climbing;kaya tırmanışına gitmek;rock climbing;;Unit4 Extra
+528;semester;n;dönem, yarıyıl;this semester;bu dönem;semester;;Unit4 Extra
+529;storm;n;fırtına;a heavy storm;şiddetli fırtına;storm;;Unit4 Extra
+530;story;n;hikâye;tell a story;hikâye anlatmak;story;;Unit4 Extra
+531;surname;n;soyadı;your surname;soyadın;surname;;Unit4 Extra
+532;television/tv;n;televizyon;watch TV;televizyon izlemek;television|tv;;Unit4 Extra
+533;tent;n;çadır;put up a tent;çadır kurmak;tent;;Unit4 Extra
+534;tooth;n;diş;a broken tooth;kırık diş;tooth;;Unit4 Extra
+535;towel;n;havlu;a bath towel;banyo havlusu;towel;;Unit4 Extra
+536;tie;n/v;kravat · bağlamak;wear a tie;kravat takmak;tie;;Unit4 Extra
+537;toe;n;ayak parmağı;big toe;ayak başparmağı;toe;;Unit4 Extra
+538;blonde;adj;sarışın;blonde hair;sarı saç;blonde;;Unit4 Extra
+539;gray;adj;gri;gray hair;kır saç;gray;;Unit4 Extra
+540;grey;adj;gri (BrE);a grey sky;gri gökyüzü;grey;;Unit4 Extra
+541;retired;adj;emekli;a retired teacher;emekli öğretmen;retired;;Unit4 Extra
+542;romantic;adj;romantik;a romantic dinner;romantik akşam yemeği;romantic;;Unit4 Extra
+543;tall;adj;uzun boylu;a tall man;uzun boylu bir adam;tall;;Unit4 Extra
+544;yesterday;adv;dün;yesterday morning;dün sabah;yesterday;;Unit4 Extra
+545;congratulations;exclam;tebrikler;Congratulations on your success!;Başarın için tebrikler!;congratulations;;Unit4 Extra
+546;arrive;v;varmak;arrive at school;okula varmak;arrive;;Unit5 RW
+547;move;v/n;taşınmak · hareket etmek;move house;ev taşımak;move;;Unit5 RW|Unit6 LS
+548;serve;v;servis yapmak, hizmet etmek;serve food;yemek servis etmek;serve;;Unit5 RW
+549;candy;n;şeker (tatlı);a piece of candy;bir şeker;candy;;Unit5 RW|Unit6 LS
+550;chef;n;şef, aşçı;a famous chef;ünlü bir şef;chef;;Unit5 RW|Unit8 LS
+551;juice;n;meyve suyu;orange juice;portakal suyu;juice;;Unit5 RW|Unit5 LS
+552;meat;n;et;red meat;kırmızı et;meat;;Unit5 RW|Unit5 LS
+553;menu;n;menü;look at the menu;menüye bakmak;menu;;Unit5 RW|Unit5 LS
+554;minute;n;dakika;wait a minute;bir dakika bekle;minute;;Unit5 RW
+555;noon;n;öğle vakti;at noon;öğlende;noon;;Unit5 RW|Unit5 LS
+556;oil;n;yağ;olive oil;zeytinyağı;oil;;Unit5 RW|Unit5 LS
+557;restaurant;n;restoran;eat at a restaurant;restoranda yemek;restaurant;;Unit5 RW|Unit8 LS
+558;rice;n;pirinç · pilav;rice and beans;pilav ve fasulye;rice;;Unit5 RW|Unit5 LS
+559;salad;n;salata;a green salad;yeşil salata;salad;;Unit5 RW|Unit5 LS
+560;soup;n;çorba;a bowl of soup;bir kâse çorba;soup;;Unit5 RW|Unit5 LS
+561;speed;n;hız;at high speed;yüksek hızda;speed;;Unit5 RW|Unit6 LS
+562;vegetable;n;sebze;fresh vegetables;taze sebzeler;vegetable;;Unit5 RW
+563;excited;adj;heyecanlı;be excited about sth;bir şey için heyecanlı olmak;excited;;Unit5 RW|Unit7 LS
+564;far;adj/adv;uzak;far from home;evden uzak;far;;Unit5 RW
+565;fresh;adj;taze;fresh bread;taze ekmek;fresh;;Unit5 RW|Unit5 LS
+566;left;adj/n;sol;turn left;sola dönmek;left;;Unit5 RW|Unit6 LS
+567;polite;adj;kibar;a polite answer;kibar bir cevap;polite;;Unit5 RW|Unit6 LS
+568;regular;adj;düzenli;regular exercise;düzenli egzersiz;regular;;Unit5 RW|Unit6 LS
+569;slow;adj;yavaş;a slow train;yavaş bir tren;slow;;Unit5 RW|Unit5 LS
+570;strong;adj;güçlü;strong coffee;sert kahve;strong;;Unit5 RW
+571;weak;adj;zayıf, güçsüz;feel weak;halsiz hissetmek;weak;;Unit5 RW
+572;belong;v;ait olmak;belong to sb;birine ait olmak;belong;;Unit5 LS|Unit6 RW
+573;boil;v;kaynatmak, kaynamak;boil water;su kaynatmak;boil;;Unit5 LS
+574;leave;v;ayrılmak · bırakmak;leave home;evden ayrılmak;leave;;Unit5 LS
+575;mix;v;karıştırmak;mix the eggs;yumurtaları çırpmak;mix;;Unit5 LS
+576;beans;n;fasulye;green beans;taze fasulye;beans;;Unit5 LS
+577;butter;n;tereyağı;bread and butter;ekmek ve tereyağı;butter;;Unit5 LS
+578;cereal;n;tahıl gevreği;a bowl of cereal;bir kâse gevrek;cereal;;Unit5 LS
+579;chocolate;n;çikolata;a bar of chocolate;bir kalıp çikolata;chocolate;;Unit5 LS
+580;egg;n;yumurta;a boiled egg;haşlanmış yumurta;egg;;Unit5 LS
+581;market;n;pazar, market;go to the market;pazara gitmek;market;;Unit5 LS
+582;midnight;n;gece yarısı;at midnight;gece yarısı;midnight;;Unit5 LS|Unit7 RW
+583;pepper;n;biber;salt and pepper;tuz ve biber;pepper;;Unit5 LS
+584;potato;n;patates;mashed potatoes;patates püresi;potato;;Unit5 LS
+585;salt;n;tuz;add salt;tuz eklemek;salt;;Unit5 LS
+586;sauce;n;sos;tomato sauce;domates sosu;sauce;;Unit5 LS
+587;sugar;n;şeker;no sugar;şekersiz;sugar;;Unit5 LS
+588;sweet;adj/n;tatlı · şeker;sweet food;tatlı yiyecekler;sweet;;Unit5 LS
+589;west;n;batı;in the west;batıda;west;;Unit5 LS
+590;delicious;adj;lezzetli;a delicious meal;lezzetli bir yemek;delicious;;Unit5 LS
+591;stressed;adj;stresli;feel stressed;stresli hissetmek;stressed;;Unit5 LS|Unit6 RW
+592;kill;v;öldürmek;kill time;vakit öldürmek;kill;;Unit5 Extra
+593;kiss;v/n;öpmek · öpücük;kiss sb goodbye;veda öpücüğü vermek;kiss;;Unit5 Extra
+594;smoke;v/n;sigara içmek · duman;stop smoking;sigarayı bırakmak;smoke;;Unit5 Extra
+595;apple;n;elma;an apple a day;günde bir elma;apple;;Unit5 Extra
+596;biscuit;n;bisküvi;a packet of biscuits;bir paket bisküvi;biscuit;;Unit5 Extra
+597;chips;n;patates kızartması · cips;fish and chips;balık ve patates kızartması;chips;;Unit5 Extra
+598;cloud;n;bulut;a white cloud;beyaz bir bulut;cloud;;Unit5 Extra
+599;cup;n;fincan;a cup of tea;bir fincan çay;cup;;Unit5 Extra
+600;cupboard;n;dolap (mutfak);in the cupboard;dolapta;cupboard;;Unit5 Extra
+601;dining room;n;yemek odası;in the dining room;yemek odasında;dining room;;Unit5 Extra
+602;drawer;n;çekmece;open the drawer;çekmeceyi açmak;drawer;;Unit5 Extra
+603;hair;n;saç;long hair;uzun saç;hair;;Unit5 Extra
+604;hill;n;tepe;on the hill;tepede;hill;;Unit5 Extra
+605;kilometer;n;kilometre;ten kilometers;on kilometre;kilometer;;Unit5 Extra
+606;lab/laboratory;n;laboratuvar;work in a laboratory;laboratuvarda çalışmak;lab|laboratory;;Unit5 Extra
+607;ladder;n;merdiven (seyyar);climb a ladder;merdivene tırmanmak;ladder;;Unit5 Extra
+608;leaf;n;yaprak;green leaves;yeşil yapraklar;leaf;;Unit5 Extra
+609;lemon;n;limon;lemon juice;limon suyu;lemon;;Unit5 Extra
+610;living room;n;oturma odası;in the living room;oturma odasında;living room;;Unit5 Extra
+611;moment;n;an;at the moment;şu anda;moment;;Unit5 Extra
+612;onion;n;soğan;chop an onion;soğan doğramak;onion;;Unit5 Extra
+613;oven;n;fırın;in the oven;fırında;oven;;Unit5 Extra
+614;pack;v/n;(bavul) hazırlamak · paket;pack your bag;çantanı hazırlamak;pack;;Unit5 Extra
+615;packet;n;paket;a packet of crisps;bir paket cips;packet;;Unit5 Extra
+616;party;n;parti;a birthday party;doğum günü partisi;party;;Unit5 Extra
+617;pig;n;domuz;a pig farm;domuz çiftliği;pig;;Unit5 Extra
+618;plate;n;tabak;a plate of food;bir tabak yemek;plate;;Unit5 Extra
+619;platform;n;peron;platform 2;2. peron;platform;;Unit5 Extra
+620;pocket;n;cep;in my pocket;cebimde;pocket;;Unit5 Extra
+621;pool;n;havuz;a swimming pool;yüzme havuzu;pool;;Unit5 Extra
+622;pub;n;bar, birahane;go to the pub;bara gitmek;pub;;Unit5 Extra
+623;spoon;n;kaşık;a spoon of sugar;bir kaşık şeker;spoon;;Unit5 Extra
+624;supermarket;n;süpermarket;go to the supermarket;süpermarkete gitmek;supermarket;;Unit5 Extra
+625;tomato;n;domates;tomato salad;domates salatası;tomato;;Unit5 Extra
+626;ton;n;ton;a ton of;bir ton / çok fazla;ton;;Unit5 Extra
+627;tongue;n;dil (organ);stick out your tongue;dilini çıkarmak;tongue;;Unit5 Extra
+628;dirty;adj;kirli;dirty clothes;kirli çamaşırlar;dirty;;Unit5 Extra
+629;empty;adj;boş;an empty room;boş bir oda;empty;;Unit5 Extra
+630;lovely;adj;hoş, güzel;a lovely day;güzel bir gün;lovely;;Unit5 Extra
+631;modern;adj;modern;modern art;modern sanat;modern;;Unit5 Extra
+632;widow;n;dul kadın;a young widow;genç bir dul;widow;;Unit5 Extra
+633;downstairs;adv;aşağıda, alt katta;go downstairs;aşağı inmek;downstairs;;Unit5 Extra
+634;upstairs;adv;yukarıda, üst katta;go upstairs;yukarı çıkmak;upstairs;;Unit5 Extra
+635;catch;v;yakalamak · yetişmek;catch a ball;top yakalamak;catch;catch a bus: otobüse yetişmek;Unit6 RW
+636;happen;v;olmak, meydana gelmek;What happened?;Ne oldu?;happen;;Unit6 RW|Unit7 LS
+637;cycling;n;bisiklet sürme;go cycling;bisiklete binmek;cycling;;Unit6 RW
+638;news;n;haber(ler);watch the news;haberleri izlemek;news;;Unit6 RW|Unit8 LS
+639;saturday;n;cumartesi;on Saturday;cumartesi günü;saturday;;Unit6 RW
+640;software;n;yazılım;install software;yazılım yüklemek;software;;Unit6 RW
+641;song;n;şarkı;sing a song;şarkı söylemek;song;;Unit6 RW
+642;summer;n;yaz;in summer;yazın;summer;;Unit6 RW
+643;late;adj/adv;geç;be late for school;okula geç kalmak;late;;Unit6 RW|Unit7 LS
+644;sick;adj;hasta;feel sick;midesi bulanmak / hasta hissetmek;sick;;Unit6 RW|Unit6 LS
+645;successful;adj;başarılı;a successful business;başarılı bir iş;successful;;Unit6 RW
+646;ago;adv;önce;two years ago;iki yıl önce;ago;;Unit6 RW
+647;ever;adv;hiç (soru);Have you ever been to London?;Hiç Londra'ya gittin mi?;ever;;Unit6 RW|Unit6 LS
+648;quite;adv;oldukça;quite good;oldukça iyi;quite;;Unit6 RW
+649;continue;v;devam etmek;continue studying;okumaya devam etmek;continue;;Unit6 LS|Unit7 RW
+650;lift;v/n;kaldırmak · asansör;lift a box;kutu kaldırmak;lift;;Unit6 LS
+651;lose;v;kaybetmek;lose a game;bir maçı kaybetmek;lose;;Unit6 LS
+652;relax;v;rahatlamak, dinlenmek;relax at home;evde dinlenmek;relax;;Unit6 LS|Unit7 RW
+653;smile;v/n;gülümsemek · gülümseme;smile at sb;birine gülümsemek;smile;;Unit6 LS
+654;wake;v;uyanmak;wake up early;erken uyanmak;wake;;Unit6 LS
+655;bowling;n;bovling;go bowling;bovlinge gitmek;bowling;;Unit6 LS
+656;ear;n;kulak;ear ache;kulak ağrısı;ear;;Unit6 LS
+657;feedback;n;geri bildirim;give feedback;geri bildirim vermek;feedback;;Unit6 LS
+658;feet;n;ayaklar;cold feet;soğuk ayaklar;feet;;Unit6 LS
+659;foot;n;ayak;on foot;yürüyerek;foot;;Unit6 LS
+660;habit;n;alışkanlık;a bad habit;kötü bir alışkanlık;habit;;Unit6 LS
+661;headache;n;baş ağrısı;have a headache;başı ağrımak;headache;;Unit6 LS
+662;hiking;n;doğa yürüyüşü;go hiking;doğa yürüyüşüne çıkmak;hiking;;Unit6 LS
+663;sea;n;deniz;swim in the sea;denizde yüzmek;sea;;Unit6 LS
+664;shoulder;n;omuz;shoulder pain;omuz ağrısı;shoulder;;Unit6 LS
+665;team;n;takım;a football team;futbol takımı;team;;Unit6 LS|Unit7 RW
+666;train;n/v;tren · antrenman yapmak;take the train;trene binmek;train;;Unit6 LS|Unit7 RW
+667;calm;adj;sakin;stay calm;sakin kalmak;calm;;Unit6 LS
+668;crowded;adj;kalabalık;a crowded bus;kalabalık bir otobüs;crowded;;Unit6 LS|Unit8 RW
+669;fat;adj/n;şişman · yağ;get fat;şişmanlamak;fat;;Unit6 LS
+670;serious;adj;ciddi;a serious problem;ciddi bir sorun;serious;;Unit6 LS
+671;everywhere;adv;her yerde;look everywhere;her yere bakmak;everywhere;;Unit6 LS
+672;somewhere;adv;bir yerde, bir yere;somewhere else;başka bir yerde;somewhere;;Unit6 LS|Unit7 RW
+673;chop;v;doğramak;chop vegetables;sebze doğramak;chop;;Unit6 Extra
+674;climb;v;tırmanmak;climb a mountain;dağa tırmanmak;climb;;Unit6 Extra
+675;dive;v;dalmak;dive into the water;suya dalmak;dive;;Unit6 Extra
+676;drop;v/n;düşürmek · damla;drop a glass;bardağı düşürmek;drop;;Unit6 Extra
+677;dry;adj/v;kuru · kurutmak;dry your hair;saçını kurutmak;dry;;Unit6 Extra
+678;blackboard;n;kara tahta;write on the blackboard;tahtaya yazmak;blackboard;;Unit6 Extra
+679;boat;n;tekne, kayık;go by boat;tekneyle gitmek;boat;;Unit6 Extra
+680;bone;n;kemik;a broken bone;kırık kemik;bone;;Unit6 Extra
+681;book store;n;kitapçı;go to a book store;kitapçıya gitmek;book store;;Unit6 Extra
+682;bookshelf;n;kitaplık;on the bookshelf;kitaplıkta;bookshelf;;Unit6 Extra
+683;bookshop;n;kitapçı;a small bookshop;küçük bir kitapçı;bookshop;;Unit6 Extra
+684;bottle;n;şişe;a bottle of water;bir şişe su;bottle;;Unit6 Extra
+685;cable;n;kablo;a phone cable;telefon kablosu;cable;;Unit6 Extra
+686;desert;n;çöl;the Sahara Desert;Sahra Çölü;desert;;Unit6 Extra
+687;fog;n;sis;thick fog;yoğun sis;fog;;Unit6 Extra
+688;forecast;n;tahmin (hava);the weather forecast;hava durumu;forecast;;Unit6 Extra
+689;fork;n;çatal;a knife and fork;bıçak ve çatal;fork;;Unit6 Extra
+690;fridge;n;buzdolabı;in the fridge;buzdolabında;fridge;;Unit6 Extra
+691;gate;n;kapı (bahçe), kapı (havalimanı);the school gate;okul kapısı;gate;;Unit6 Extra
+692;gun;n;silah, tabanca;a toy gun;oyuncak tabanca;gun;;Unit6 Extra
+693;afraid;adj;korkmuş;be afraid of dogs;köpeklerden korkmak;afraid;;Unit6 Extra
+694;angry;adj;kızgın;be angry with sb;birine kızgın olmak;angry;;Unit6 Extra
+695;dark;adj;karanlık · koyu;a dark room;karanlık bir oda;dark;;Unit6 Extra
+696;divorced;adj;boşanmış;get divorced;boşanmak;divorced;;Unit6 Extra
+697;foggy;adj;sisli;a foggy morning;sisli bir sabah;foggy;;Unit6 Extra
+698;fried;adj;kızarmış;fried eggs;sahanda yumurta;fried;;Unit6 Extra
+699;abroad;adv;yurt dışında, yurt dışına;study abroad;yurt dışında okumak;abroad;;Unit6 Extra
+700;begin;v;başlamak;begin a lesson;derse başlamak;begin;;Unit7 RW
+701;email;n/v;e-posta · e-posta atmak;send an email;e-posta göndermek;email;;Unit7 RW
+702;mail;n;posta;check your mail;postanı kontrol etmek;mail;;Unit7 RW
+703;stop;v/n;durmak · durak;stop talking;konuşmayı kesmek;stop;bus stop: otobüs durağı;Unit7 RW
+704;airport;n;havalimanı;at the airport;havalimanında;airport;;Unit7 RW
+705;august;n;ağustos;in August;ağustosta;august;;Unit7 RW
+706;cousin;n;kuzen;my cousin;kuzenim;cousin;;Unit7 RW|Unit7 LS
+707;date;n;tarih · randevu, buluşma;What's the date today?;Bugün ayın kaçı?;date;;Unit7 RW|Unit7 LS
+708;december;n;aralık;in December;aralıkta;december;;Unit7 RW
+709;flight;n;uçuş;a long flight;uzun bir uçuş;flight;;Unit7 RW|Unit8 LS
+710;holiday;n;tatil;go on holiday;tatile gitmek;holiday;;Unit7 RW
+711;invitation;n;davet;an invitation to a party;partiye davet;invitation;;Unit7 RW|Unit7 LS
+712;january;n;ocak;in January;ocakta;january;;Unit7 RW
+713;june;n;haziran;in June;haziranda;june;;Unit7 RW
+714;lake;n;göl;swim in the lake;gölde yüzmek;lake;;Unit7 RW
+715;may;n;mayıs;in May;mayısta;may;;Unit7 RW
+716;mobile;n/adj;cep telefonu · mobil;call my mobile;cebimi ara;mobile;;Unit7 RW
+717;november;n;kasım;in November;kasımda;november;;Unit7 RW
+718;october;n;ekim;in October;ekimde;october;;Unit7 RW
+719;planet;n;gezegen;planet Earth;Dünya gezegeni;planet;;Unit7 RW
+720;president;n;cumhurbaşkanı, başkan;the president of the club;kulüp başkanı;president;;Unit7 RW
+721;september;n;eylül;in September;eylülde;september;;Unit7 RW
+722;tonight;adv;bu gece;see you tonight;bu gece görüşürüz;tonight;;Unit7 RW|Unit7 LS
+723;surprised;adj;şaşırmış;be surprised at sth;bir şeye şaşırmak;surprised;;Unit7 RW
+724;wear;v;giymek;wear a jacket;ceket giymek;wear;;Unit7 LS
+725;win;v;kazanmak;win a game;maç kazanmak;win;;Unit7 LS
+726;eye;n;göz;blue eyes;mavi gözler;eye;;Unit7 LS
+727;guest;n;misafir;a special guest;özel bir misafir;guest;;Unit7 LS|Unit8 RW
+728;museum;n;müze;visit a museum;müze gezmek;museum;;Unit7 LS
+729;appear;v;görünmek, belirmek;appear on TV;televizyona çıkmak;appear;;Unit7 Extra
+730;chew;v;çiğnemek;chew gum;sakız çiğnemek;chew;;Unit7 Extra
+731;cry;v;ağlamak · bağırmak;start to cry;ağlamaya başlamak;cry;;Unit7 Extra
+732;actor;n;erkek oyuncu;a famous actor;ünlü bir aktör;actor;;Unit7 Extra
+733;actress;n;kadın oyuncu;a famous actress;ünlü bir aktris;actress;;Unit7 Extra
+734;athlete;n;atlet, sporcu;a professional athlete;profesyonel sporcu;athlete;;Unit7 Extra
+735;bridge;n;köprü;cross a bridge;köprüden geçmek;bridge;;Unit7 Extra
+736;captain;n;kaptan;the team captain;takım kaptanı;captain;;Unit7 Extra
+737;century;n;yüzyıl;the 21st century;21. yüzyıl;century;;Unit7 Extra
+738;character;n;karakter;the main character;ana karakter;character;;Unit7 Extra
+739;chewing gum;n;sakız;chew chewing gum;sakız çiğnemek;chewing gum;;Unit7 Extra
+740;firm;n;firma, şirket;a law firm;hukuk firması;firm;;Unit7 Extra
+741;concert;n;konser;go to a concert;konsere gitmek;concert;;Unit7 Extra
+742;continent;n;kıta;the African continent;Afrika kıtası;continent;;Unit7 Extra
+743;cottage;n;kır evi, kulübe;a country cottage;kır evi;cottage;;Unit7 Extra
+744;countryside;n;kırsal bölge;in the countryside;kırsalda;countryside;;Unit7 Extra
+745;examination;n;sınav;pass an examination;sınavı geçmek;examination;;Unit7 Extra
+746;father-in-law;n;kayınpeder;my father-in-law;kayınpederim;father-in-law;;Unit7 Extra
+747;gentleman;n;beyefendi;ladies and gentlemen;bayanlar baylar;gentleman;;Unit7 Extra
+748;girl;n;kız;a little girl;küçük bir kız;girl;;Unit7 Extra
+749;glass;n;bardak · cam;a glass of water;bir bardak su;glass;;Unit7 Extra
+750;gram;n;gram;100 grams;100 gram;gram;;Unit7 Extra
+751;granddaughter;n;kız torun;my granddaughter;kız torunum;granddaughter;;Unit7 Extra
+752;grandson;n;erkek torun;my grandson;erkek torunum;grandson;;Unit7 Extra
+753;homemaker;n;ev hanımı / ev işlerini yapan kişi;work as a homemaker;ev işleriyle ilgilenmek;homemaker;;Unit7 Extra
+754;horse;n;at;ride a horse;ata binmek;horse;;Unit7 Extra
+755;housewife;n;ev hanımı;a busy housewife;meşgul bir ev hanımı;housewife;;Unit7 Extra
+756;kid;n;çocuk;a young kid;küçük bir çocuk;kid;;Unit7 Extra
+757;lady;n;hanımefendi;a young lady;genç bir hanım;lady;;Unit7 Extra
+758;luggage;n;bagaj;carry luggage;bagaj taşımak;luggage;;Unit7 Extra
+759;meter/metre;n;metre;two meters tall;iki metre boyunda;meter|metre;;Unit7 Extra
+760;mile;n;mil;ten miles;on mil;mile;;Unit7 Extra
+761;mother-in-law;n;kayınvalide;my mother-in-law;kayınvalidem;mother-in-law;;Unit7 Extra
+762;mouse;n;fare;a computer mouse;bilgisayar faresi;mouse;;Unit7 Extra
+763;passenger;n;yolcu;bus passengers;otobüs yolcuları;passenger;;Unit7 Extra
+764;passport;n;pasaport;show your passport;pasaportunu göstermek;passport;;Unit7 Extra
+765;peace;n;barış;world peace;dünya barışı;peace;;Unit7 Extra
+766;petrol;n;benzin;a petrol station;benzin istasyonu;petrol;;Unit7 Extra
+767;plumber;n;tesisatçı;call a plumber;tesisatçı çağırmak;plumber;;Unit7 Extra
+768;poem;n;şiir;write a poem;şiir yazmak;poem;;Unit7 Extra
+769;rectangle;n;dikdörtgen;draw a rectangle;dikdörtgen çizmek;rectangle;;Unit7 Extra
+770;referee;n;hakem;a football referee;futbol hakemi;referee;;Unit7 Extra
+771;roundabout;n;göbek, kavşak;at the roundabout;göbekte;roundabout;;Unit7 Extra
+772;sights;n;görülecek yerler;see the sights;görülecek yerleri gezmek;sights;;Unit7 Extra
+773;square;n/adj;meydan · kare;the main square;ana meydan;square;;Unit7 Extra
+774;stripe;n;çizgi;black and white stripes;siyah beyaz çizgiler;stripe;;Unit7 Extra
+775;horrible;adj;korkunç, berbat;a horrible smell;berbat bir koku;horrible;;Unit7 Extra
+776;major;adj;büyük, önemli;a major city;büyük bir şehir;major;;Unit7 Extra
+777;silly;adj;aptalca, saçma;a silly mistake;aptalca bir hata;silly;;Unit7 Extra
+778;stupid;adj;aptal;a stupid question;aptalca bir soru;stupid;;Unit7 Extra
+779;thirsty;adj;susamış;feel thirsty;susamak;thirsty;;Unit7 Extra
+780;nowhere;adv;hiçbir yerde;go nowhere;hiçbir yere gitmemek;nowhere;;Unit7 Extra
+781;banker;n;bankacı;work as a banker;bankacı olarak çalışmak;banker;;Unit8 RW
+782;dentist;n;diş hekimi;go to the dentist;dişçiye gitmek;dentist;;Unit8 RW
+783;farm;n;çiftlik;live on a farm;çiftlikte yaşamak;farm;;Unit8 RW|Unit8 LS
+784;hat;n;şapka;wear a hat;şapka takmak;hat;;Unit8 RW
+785;hospital;n;hastane;go to hospital;hastaneye gitmek;hospital;;Unit8 RW|Unit8 LS
+786;manager;n;müdür, yönetici;a bank manager;banka müdürü;manager;;Unit8 RW|Unit8 LS
+787;nationality;n;uyruk, milliyet;What's your nationality?;Uyruğun ne?;nationality;;Unit8 RW
+788;teeth;n;dişler;brush your teeth;dişlerini fırçalamak;teeth;;Unit8 RW
+789;view;n;manzara · görüş;a beautiful view;güzel bir manzara;view;;Unit8 RW
+790;excellent;adj;mükemmel;an excellent idea;mükemmel bir fikir;excellent;;Unit8 RW|Unit8 LS
+791;hardworking;adj;çalışkan;a hardworking student;çalışkan bir öğrenci;hardworking;;Unit8 RW
+792;private;adj;özel;a private school;özel okul;private;;Unit8 RW
+793;die;v;ölmek;die young;genç yaşta ölmek;die;;Unit8 LS
+794;graduate;v/n;mezun olmak · mezun;graduate from university;üniversiteden mezun olmak;graduate;;Unit8 LS
+795;rest;v/n;dinlenmek · geri kalan;have a rest;dinlenmek;rest;;Unit8 LS
+796;accident;n;kaza;have an accident;kaza geçirmek;accident;;Unit8 LS
+797;businessman/businesswoman;n;iş adamı / iş kadını;a successful businessman;başarılı bir iş adamı;businessman|businesswoman;;Unit8 LS
+798;face;n;yüz;wash your face;yüzünü yıkamak;face;;Unit8 LS
+799;firefighter;n;itfaiyeci;call a firefighter;itfaiyeci çağırmak;firefighter;;Unit8 LS
+800;jewelry;n;mücevher;wear jewelry;takı takmak;jewelry;;Unit8 LS
+801;journey;n;yolculuk;a long journey;uzun bir yolculuk;journey;;Unit8 LS
+802;pilot;n;pilot;an airline pilot;havayolu pilotu;pilot;;Unit8 LS
+803;plane;n;uçak;by plane;uçakla;plane;;Unit8 LS
+804;double;adj;çift;a double room;çift kişilik oda;double;;Unit8 LS
+805;international;adj;uluslararası;an international school;uluslararası okul;international;;Unit8 LS
+806;avenue;n;cadde, bulvar;Fifth Avenue;Beşinci Cadde;avenue;;Unit8 Extra
+807;barber;n;berber;go to the barber;berbere gitmek;barber;;Unit8 Extra
+808;bear;n;ayı;a brown bear;boz ayı;bear;;Unit8 Extra
+809;bird;n;kuş;a small bird;küçük bir kuş;bird;;Unit8 Extra
+810;chemist;n;eczacı · kimyager;ask the chemist;eczacıya sormak;chemist;;Unit8 Extra
+811;chemist’s;n;eczane;go to the chemist's;eczaneye gitmek;chemist’s;;Unit8 Extra
+812;civil servant;n;devlet memuru;work as a civil servant;memur olarak çalışmak;civil servant;;Unit8 Extra
+813;deer;n;geyik;a young deer;genç bir geyik;deer;;Unit8 Extra
+814;detective;n;dedektif;a private detective;özel dedektif;detective;;Unit8 Extra
+815;donkey;n;eşek;ride a donkey;eşeğe binmek;donkey;;Unit8 Extra
+816;dove;n;güvercin;a white dove;beyaz güvercin;dove;;Unit8 Extra
+817;duck;n;ördek;feed the ducks;ördekleri beslemek;duck;;Unit8 Extra
+818;elephant;n;fil;a big elephant;büyük bir fil;elephant;;Unit8 Extra
+819;goat;n;keçi;goat cheese;keçi peyniri;goat;;Unit8 Extra
+820;inch;n;inç;ten inches;on inç;inch;;Unit8 Extra
+821;lawyer;n;avukat;talk to a lawyer;avukatla konuşmak;lawyer;;Unit8 Extra
+822;monkey;n;maymun;a funny monkey;komik bir maymun;monkey;;Unit8 Extra
+823;police officer;n;polis memuru;ask a police officer;polis memuruna sormak;police officer;;Unit8 Extra
+824;post office;n;postane;go to the post office;postaneye gitmek;post office;;Unit8 Extra
+825;rabbit;n;tavşan;a white rabbit;beyaz tavşan;rabbit;;Unit8 Extra
+826;sheep;n;koyun;a flock of sheep;bir koyun sürüsü;sheep;;Unit8 Extra
+827;shop assistant;n;tezgâhtar;work as a shop assistant;tezgâhtar olarak çalışmak;shop assistant;;Unit8 Extra
+828;snake;n;yılan;afraid of snakes;yılandan korkmak;snake;;Unit8 Extra
+829;spider;n;örümcek;a big spider;büyük bir örümcek;spider;;Unit8 Extra
+830;triangle;n;üçgen;draw a triangle;üçgen çizmek;triangle;;Unit8 Extra
+831;village;n;köy;a small village;küçük bir köy;village;;Unit8 Extra
+832;wool;n;yün;a wool sweater;yün kazak;wool;;Unit8 Extra
+833;zoo;n;hayvanat bahçesi;go to the zoo;hayvanat bahçesine gitmek;zoo;;Unit8 Extra
+834;awful;adj;berbat;an awful day;berbat bir gün;awful;;Unit8 Extra
+835;clever;adj;zeki, akıllı;a clever student;zeki bir öğrenci;clever;;Unit8 Extra
+836;underground;n/adj;metro (BrE) · yer altı;take the underground;metroya binmek;underground;;Unit8 Extra
+837;adjective;n;sıfat;use an adjective;sıfat kullanmak;adjective;;A1 List
+838;alphabet;n;alfabe;the English alphabet;İngiliz alfabesi;alphabet;;A1 List
+839;brown;adj;kahverengi;brown eyes;kahverengi gözler;brown;;A1 List
+840;capitalization;n;büyük harf kullanımı;rules of capitalization;büyük harf kuralları;capitalization;;A1 List
+841;elevator;n;asansör;take the elevator;asansöre binmek;elevator;;A1 List
+842;English;n/adj;İngilizce · İngiliz;speak English;İngilizce konuşmak;English;;A1 List
+843;football;n;futbol;play football;futbol oynamak;football;;A1 List
+844;grammar;n;dil bilgisi;English grammar;İngilizce dil bilgisi;grammar;;A1 List
+845;not;adv;değil;not bad;fena değil;not;;A1 List
+846;noun;n;isim (dil bilgisi);a plural noun;çoğul isim;noun;;A1 List
+847;plural;adj/n;çoğul;plural form;çoğul hali;plural;;A1 List
+848;pronunciation;n;telaffuz;good pronunciation;iyi telaffuz;pronunciation;;A1 List
+849;punctuation;n;noktalama;punctuation marks;noktalama işaretleri;punctuation;;A1 List
+850;purple;adj;mor;a purple dress;mor bir elbise;purple;;A1 List
+851;singular;adj/n;tekil;singular form;tekil hali;singular;;A1 List
+852;verb;n;fiil;an irregular verb;düzensiz fiil;verb;;A1 List
+853;vocabulary;n;kelime bilgisi;learn vocabulary;kelime öğrenmek;vocabulary;;A1 List

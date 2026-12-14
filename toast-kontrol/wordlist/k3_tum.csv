@@ -1,653 +1,733 @@
 no;kelime;tür;türkçe;collocation;collocation türkçe;form;diğer anlamlar;hafta
-1;Affect;n;affect;affect usage;affect kullanımı;;;Set1 Mon
-2;Effective/Ineffective;adj;effective / ineffective;effective example;effective örnek;;;Set1 Mon
-3;Attach;n;attach;attach usage;attach kullanımı;;;Set1 Mon
-4;Coloured;n;coloured;coloured usage;coloured kullanımı;;;Set1 Mon
-5;Criticize;v;criticize;criticize usage;criticize kullanımı;;;Set1 Mon
-6;Define/Redefine;adj;define / redefine;define example;define örnek;;;Set1 Mon
-7;Current;adj;current;current usage;current kullanımı;;;Set1 Mon
-8;Access;n;access;access usage;access kullanımı;;;Set1 Mon
-9;Amaze;n;amaze;amaze usage;amaze kullanımı;;;Set1 Mon
-10;Communicate;v;communicate;communicate usage;communicate kullanımı;;;Set1 Mon
-11;Developmental;adj;developmental;developmental usage;developmental kullanımı;;;Set1 Mon
-12;Poverty;n;poverty;poverty usage;poverty kullanımı;;;Set1 Mon
-13;Skill;n;skill;skill usage;skill kullanımı;;;Set1 Mon
-14;Speaker;n;speaker;speaker usage;speaker kullanımı;;;Set1 Mon
-15;Symbol;n;symbol;symbol usage;symbol kullanımı;;;Set1 Mon
-16;Cage;n;cage;cage usage;cage kullanımı;;;Set1 Mon
-17;Fever;n;fever;fever usage;fever kullanımı;;;Set1 Mon
-18;Garbage;n;garbage;garbage usage;garbage kullanımı;;;Set1 Mon
-19;Guest;n;guest;guest usage;guest kullanımı;;;Set1 Mon
-20;Poorly;adv;poorly;poorly usage;poorly kullanımı;;;Set1 Mon
-21;Dead;n;dead;dead usage;dead kullanımı;;;Set1 Tue
-22;Entry;n;entry;entry usage;entry kullanımı;;;Set1 Tue
-23;Hunt;n;hunt;hunt usage;hunt kullanımı;;;Set1 Tue
-24;Measure;n;measure;measure usage;measure kullanımı;;;Set1 Tue
-25;Protection;n;protection;protection usage;protection kullanımı;;;Set1 Tue
-26;Edit;n;edit;edit usage;edit kullanımı;;;Set1 Tue
-27;Enable;adj;enable;enable usage;enable kullanımı;;;Set1 Tue
-28;Entertain;n;entertain;entertain usage;entertain kullanımı;;;Set1 Tue
-29;Extend (arms);n;extend;extend usage;extend kullanımı;;;Set1 Tue
-30;Familiar/unfamiliar;adj;familiar / unfamiliar;familiar example;familiar örnek;;;Set1 Tue
-31;Appropriate/Inappropriate;adj;appropriate / inappropriate;appropriate example;appropriate örnek;;;Set1 Tue
-32;Hardly;adv;hardly;hardly usage;hardly kullanımı;;;Set1 Tue
-33;Wide;n;wide;wide usage;wide kullanımı;;;Set1 Tue
-34;Widespread;n;widespread;widespread usage;widespread kullanımı;;;Set1 Tue
-35;Habitat;n;habitat;habitat usage;habitat kullanımı;;;Set1 Tue
-36;Income;n;income;income usage;income kullanımı;;;Set1 Tue
-37;Index;n;index;index usage;index kullanımı;;;Set1 Tue
-38;Issue;n;issue;issue usage;issue kullanımı;;;Set1 Tue
-39;Sharp;n;sharp;sharp usage;sharp kullanımı;;;Set1 Wed
-40;Survive;adj;survive;survive usage;survive kullanımı;;;Set1 Wed
-41;Trade;n;trade;trade usage;trade kullanımı;;;Set1 Wed
-42;Ability/inability;adj;ability / inability;ability example;ability örnek;;;Set1 Wed
-43;Adult;n;adult;adult usage;adult kullanımı;;;Set1 Wed
-44;Inform;n;inform;inform usage;inform kullanımı;;;Set1 Wed
-45;Motivate;v;motivate;motivate usage;motivate kullanımı;;;Set1 Wed
-46;Presentation;n;presentation;presentation usage;presentation kullanımı;;;Set1 Wed
-47;Remind;n;remind;remind usage;remind kullanımı;;;Set1 Wed
-48;Agriculture;n;agriculture;agriculture usage;agriculture kullanımı;;;Set1 Wed
-49;Bandage;n;bandage;bandage usage;bandage kullanımı;;;Set1 Wed
-50;Belief;n;belief;belief usage;belief kullanımı;;;Set1 Wed
-51;Bully;adv;bully;bully usage;bully kullanımı;;;Set1 Wed
-52;Click;n;click;click usage;click kullanımı;;;Set1 Wed
-53;Mortal;adj;mortal;mortal usage;mortal kullanımı;;;Set1 Wed
-54;Organism;n;organism;organism usage;organism kullanımı;;;Set1 Wed
-55;Peaceful;adj;peaceful;peaceful usage;peaceful kullanımı;;;Set1 Wed
-56;Ray (of light);n;ray;ray usage;ray kullanımı;;;Set1 Wed
-57;Chance;n;chance;chance usage;chance kullanımı;;;Set1 Thu
-58;Curious;adj;curious;curious usage;curious kullanımı;;;Set1 Thu
-59;Diagram;n;diagram;diagram usage;diagram kullanımı;;;Set1 Thu
-60;Giant;adj;giant;giant usage;giant kullanımı;;;Set1 Thu
-61;Human (being);n;human;human usage;human kullanımı;;;Set1 Thu
-62;Biology (Dep);n;biology;biology usage;biology kullanımı;;;Set1 Thu
-63;Conference;n;conference;conference usage;conference kullanımı;;;Set1 Thu
-64;Context;n;context;context usage;context kullanımı;;;Set1 Thu
-65;Degree;n;degree;degree usage;degree kullanımı;;;Set1 Thu
-66;Device;n;device;device usage;device kullanımı;;;Set1 Thu
-67;Drown;n;drown;drown usage;drown kullanımı;;;Set1 Thu
-68;Fetch;n;fetch;fetch usage;fetch kullanımı;;;Set1 Thu
-69;Gather (ideas);n;gather;gather usage;gather kullanımı;;;Set1 Thu
-70;Harm;n;harm;harm usage;harm kullanımı;;;Set1 Thu
-71;Ashamed;n;ashamed;ashamed usage;ashamed kullanımı;;;Set1 Thu
-72;Tool;n;tool;tool usage;tool kullanımı;;;Set1 Thu
-73;Weakness;n;weakness;weakness usage;weakness kullanımı;;;Set1 Thu
-74;Deduce;n;deduce;deduce usage;deduce kullanımı;;;Set1 Thu
-75;Length;n;length;length usage;length kullanımı;;;Set1 Fri
-76;Species;n;species;species usage;species kullanımı;;;Set1 Fri
-77;Status;n;status;status usage;status kullanımı;;;Set1 Fri
-78;Task;n;task;task usage;task kullanımı;;;Set1 Fri
-79;Virus;n;virus;virus usage;virus kullanımı;;;Set1 Fri
-80;District;n;district;district usage;district kullanımı;;;Set1 Fri
-81;Level;n;level;level usage;level kullanımı;;;Set1 Fri
-82;Nest;n;nest;nest usage;nest kullanımı;;;Set1 Fri
-83;Objective;adj;objective;objective usage;objective kullanımı;;;Set1 Fri
-84;Port;n;port;port usage;port kullanımı;;;Set1 Fri
-85;Realise;v;realise;realise usage;realise kullanımı;;;Set1 Fri
-86;Yawn;n;yawn;yawn usage;yawn kullanımı;;;Set1 Fri
-87;Absent;adj;absent;absent usage;absent kullanımı;;;Set1 Fri
-88;Alarm;n;alarm;alarm usage;alarm kullanımı;;;Set1 Fri
-89;Naughty;n;naughty;naughty usage;naughty kullanımı;;;Set1 Fri
-90;Weird;n;weird;weird usage;weird kullanımı;;;Set1 Fri
-91;Fluent;adj;fluent;fluent usage;fluent kullanımı;;;Set1 Fri
-92;Knit;n;knit;knit usage;knit kullanımı;;;Set1 Fri
-93;Appear/Disappear;adj;appear / disappear;appear example;appear örnek;;;Set2 Mon
-94;Challenge;n;challenge;challenge usage;challenge kullanımı;;;Set2 Mon
-95;Contribute (to);n;contribute;contribute usage;contribute kullanımı;;;Set2 Mon
-96;Cover;n;cover;cover usage;cover kullanımı;;;Set2 Mon
-97;Demand;n;demand;demand usage;demand kullanımı;;;Set2 Mon
-98;Plastic;adj;plastic;plastic usage;plastic kullanımı;;;Set2 Mon
-99;Rose;n;rose;rose usage;rose kullanımı;;;Set2 Mon
-100;Surface;n;surface;surface usage;surface kullanımı;;;Set2 Mon
-101;Tap (water);n;tap;tap usage;tap kullanımı;;;Set2 Mon
-102;Valley;n;valley;valley usage;valley kullanımı;;;Set2 Mon
-103;Ocean;n;ocean;ocean usage;ocean kullanımı;;;Set2 Mon
-104;Wind;n;wind;wind usage;wind kullanımı;;;Set2 Mon
-105;Ugly;n;ugly;ugly usage;ugly kullanımı;;;Set2 Mon
-106;Breath;n;breath;breath usage;breath kullanımı;;;Set2 Mon
-107;Disgusting;n;disgusting;disgusting usage;disgusting kullanımı;;;Set2 Mon
-108;Grocery;n;grocery;grocery usage;grocery kullanımı;;;Set2 Mon
-109;Handkerchief;n;handkerchief;handkerchief usage;handkerchief kullanımı;;;Set2 Mon
-110;Destroy;n;destroy;destroy usage;destroy kullanımı;;;Set2 Tue
-111;Industry;n;industry;industry usage;industry kullanımı;;;Set2 Tue
-112;Melt;n;melt;melt usage;melt kullanımı;;;Set2 Tue
-113;Unpleasant/Pleasant;adj;unpleasant / pleasant;unpleasant example;unpleasant örnek;;;Set2 Tue
-114;Pull;n;pull;pull usage;pull kullanımı;;;Set2 Tue
-115;Annual;adj;annual;annual usage;annual kullanımı;;;Set2 Tue
-116;Deep/Shallow;adj;deep / shallow;deep example;deep örnek;;;Set2 Tue
-117;Global;adj;global;global usage;global kullanımı;;;Set2 Tue
-118;Likely/unlikely;adj;likely / unlikely;likely example;likely örnek;;;Set2 Tue
-119;Force;n;force;force usage;force kullanımı;;;Set2 Tue
-120;Adopt (a child);n;adopt;adopt usage;adopt kullanımı;;;Set2 Tue
-121;Avoid;n;avoid;avoid usage;avoid kullanımı;;;Set2 Tue
-122;Bomb;n;bomb;bomb usage;bomb kullanımı;;;Set2 Tue
-123;Recycle;n;recycle;recycle usage;recycle kullanımı;;;Set2 Tue
-124;Stereotype;n;stereotype;stereotype usage;stereotype kullanımı;;;Set2 Tue
-125;Handwriting;n;handwriting;handwriting usage;handwriting kullanımı;;;Set2 Tue
-126;Inn;n;inn;inn usage;inn kullanımı;;;Set2 Tue
-127;Outbreak;n;outbreak;outbreak usage;outbreak kullanımı;;;Set2 Tue
-128;Rise;n;rise;rise usage;rise kullanımı;;;Set2 Wed
-129;Separate;v;separate;separate usage;separate kullanımı;;;Set2 Wed
-130;Academic;adj;academic;academic usage;academic kullanımı;;;Set2 Wed
-131;Audience;n;audience;audience usage;audience kullanımı;;;Set2 Wed
-132;Basic;adj;basic;basic usage;basic kullanımı;;;Set2 Wed
-133;Allow;n;allow;allow usage;allow kullanımı;;;Set2 Wed
-134;Argue;n;argue;argue usage;argue kullanımı;;;Set2 Wed
-135;Damage;n;damage;damage usage;damage kullanımı;;;Set2 Wed
-136;Expect;n;expect;expect usage;expect kullanımı;;;Set2 Wed
-137;Supply;adv;supply;supply usage;supply kullanımı;;;Set2 Wed
-138;Portrait;n;portrait;portrait usage;portrait kullanımı;;;Set2 Wed
-139;Praise;v;praise;praise usage;praise kullanımı;;;Set2 Wed
-140;Pray;n;pray;pray usage;pray kullanımı;;;Set2 Wed
-141;Autonomy;n;autonomy;autonomy usage;autonomy kullanımı;;;Set2 Wed
-142;Ceiling;n;ceiling;ceiling usage;ceiling kullanımı;;;Set2 Wed
-143;Precaution;n;precaution;precaution usage;precaution kullanımı;;;Set2 Wed
-144;Resource;n;resource;resource usage;resource kullanımı;;;Set2 Wed
-145;Source;n;source;source usage;source kullanımı;;;Set2 Wed
-146;Cave;n;cave;cave usage;cave kullanımı;;;Set2 Thu
-147;Cotton;n;cotton;cotton usage;cotton kullanımı;;;Set2 Thu
-148;Forest;n;forest;forest usage;forest kullanımı;;;Set2 Thu
-149;Fuel/Gas;adj;fuel / gas;fuel example;fuel örnek;;;Set2 Thu
-150;Highway;n;highway;highway usage;highway kullanımı;;;Set2 Thu
-151;Heat;n;heat;heat usage;heat kullanımı;;;Set2 Thu
-152;Leak;n;leak;leak usage;leak kullanımı;;;Set2 Thu
-153;Provide;n;provide;provide usage;provide kullanımı;;;Set2 Thu
-154;Ship;n;ship;ship usage;ship kullanımı;;;Set2 Thu
-155;Method;n;method;method usage;method kullanımı;;;Set2 Thu
-156;Store;n;store;store usage;store kullanımı;;;Set2 Thu
-157;Wrap;n;wrap;wrap usage;wrap kullanımı;;;Set2 Thu
-158;Agency;n;agency;agency usage;agency kullanımı;;;Set2 Thu
-159;Discount;n;discount;discount usage;discount kullanımı;;;Set2 Thu
-160;Elegant;adj;elegant;elegant usage;elegant kullanımı;;;Set2 Thu
-161;Essential;adj;essential;essential usage;essential kullanımı;;;Set2 Thu
-162;Nasty;n;nasty;nasty usage;nasty kullanımı;;;Set2 Thu
-163;Reasonable;adj;reasonable;reasonable usage;reasonable kullanımı;;;Set2 Thu
-164;Insect;n;insect;insect usage;insect kullanımı;;;Set2 Fri
-165;Nation;n;nation;nation usage;nation kullanımı;;;Set2 Fri
-166;Natural;adj;natural;natural usage;natural kullanımı;;;Set2 Fri
-167;Percent;adj;percent;percent usage;percent kullanımı;;;Set2 Fri
-168;Planet;n;planet;planet usage;planet kullanımı;;;Set2 Fri
-169;Accurate/inaccurate;adj;accurate / inaccurate;accurate example;accurate örnek;;;Set2 Fri
-170;Alternative;adj;alternative;alternative usage;alternative kullanımı;;;Set2 Fri
-171;Friendship;n;friendship;friendship usage;friendship kullanımı;;;Set2 Fri
-172;Hunger;n;hunger;hunger usage;hunger kullanımı;;;Set2 Fri
-173;Certificate;v;certificate;certificate usage;certificate kullanımı;;;Set2 Fri
-174;Chapter;n;chapter;chapter usage;chapter kullanımı;;;Set2 Fri
-175;Cue;n;cue;cue usage;cue kullanımı;;;Set2 Fri
-176;Solar;n;solar;solar usage;solar kullanımı;;;Set2 Fri
-177;Base;n;base;base usage;base kullanımı;;;Set2 Fri
-178;Reception;n;reception;reception usage;reception kullanımı;;;Set2 Fri
-179;Drug;n;drug;drug usage;drug kullanımı;;;Set2 Fri
-180;Attempt;n;attempt;attempt usage;attempt kullanımı;;;Set3 Mon
-181;Behave;n;behave;behave usage;behave kullanımı;;;Set3 Mon
-182;Benefit;n;benefit;benefit usage;benefit kullanımı;;;Set3 Mon
-183;Builder;n;builder;builder usage;builder kullanımı;;;Set3 Mon
-184;Connect;n;connect;connect usage;connect kullanımı;;;Set3 Mon
-185;Essay;n;essay;essay usage;essay kullanımı;;;Set3 Mon
-186;Height;n;height;height usage;height kullanımı;;;Set3 Mon
-187;Network;n;network;network usage;network kullanımı;;;Set3 Mon
-188;Period;n;period;period usage;period kullanımı;;;Set3 Mon
-189;Quality;n;quality;quality usage;quality kullanımı;;;Set3 Mon
-190;Suggest;n;suggest;suggest usage;suggest kullanımı;;;Set3 Mon
-191;Airlines;n;airlines;airlines usage;airlines kullanımı;;;Set3 Mon
-192;Condition;n;condition;condition usage;condition kullanımı;;;Set3 Mon
-193;Vowel/Consonant;adj;vowel / consonant;vowel example;vowel örnek;;;Set3 Mon
-194;Distance;n;distance;distance usage;distance kullanımı;;;Set3 Mon
-195;Lie;n;lie;lie usage;lie kullanımı;;;Set3 Mon
-196;Squeeze;n;squeeze;squeeze usage;squeeze kullanımı;;;Set3 Mon
-197;Trick;n;trick;trick usage;trick kullanımı;;;Set3 Mon
-198;Accent;adj;accent;accent usage;accent kullanımı;;;Set3 Mon
-199;Brilliant;adj;brilliant;brilliant usage;brilliant kullanımı;;;Set3 Mon
-200;Consider/Reconsider;adj;consider / reconsider;consider example;consider örnek;;;Set3 Tue
-201;Increase/Decrease;adj;increase / decrease;increase example;increase örnek;;;Set3 Tue
-202;Expand;n;expand;expand usage;expand kullanımı;;;Set3 Tue
-203;Notice;n;notice;notice usage;notice kullanımı;;;Set3 Tue
-204;Pollution;n;pollution;pollution usage;pollution kullanımı;;;Set3 Tue
-205;Rail;n;rail;rail usage;rail kullanımı;;;Set3 Tue
-206;Tax;n;tax;tax usage;tax kullanımı;;;Set3 Tue
-207;Theatre;n;theatre;theatre usage;theatre kullanımı;;;Set3 Tue
-208;Urban/Rural;adj;urban / rural;urban example;urban örnek;;;Set3 Tue
-209;Violent;adj;violent;violent usage;violent kullanımı;;;Set3 Tue
-210;Figure;n;figure;figure usage;figure kullanımı;;;Set3 Tue
-211;Goal (sports/aim);adj;goal (sports / aim);goal (sports example;goal (sports örnek;;;Set3 Tue
-212;Goods;n;goods;goods usage;goods kullanımı;;;Set3 Tue
-213;Layout;n;layout;layout usage;layout kullanımı;;;Set3 Tue
-214;Purpose;n;purpose;purpose usage;purpose kullanımı;;;Set3 Tue
-215;Chaos;n;chaos;chaos usage;chaos kullanımı;;;Set3 Tue
-216;Civilization/civilisation;adj;civilization / civilisation;civilization example;civilization örnek;;;Set3 Tue
-217;Courage;n;courage;courage usage;courage kullanımı;;;Set3 Tue
-218;Curriculum;n;curriculum;curriculum usage;curriculum kullanımı;;;Set3 Tue
-219;Cushion;n;cushion;cushion usage;cushion kullanımı;;;Set3 Tue
-220;Prove;n;prove;prove usage;prove kullanımı;;;Set3 Wed
-221;Require;n;require;require usage;require kullanımı;;;Set3 Wed
-222;Runner;n;runner;runner usage;runner kullanımı;;;Set3 Wed
-223;Set (the table);n;set;set usage;set kullanımı;;;Set3 Wed
-224;Value;n;value;value usage;value kullanımı;;;Set3 Wed
-225;Fair (just)/Unfair;adj;fair (just) / unfair;fair (just) example;fair (just) örnek;;;Set3 Wed
-226;Later;n;later;later usage;later kullanımı;;;Set3 Wed
-227;Overall;n;overall;overall usage;overall kullanımı;;;Set3 Wed
-228;Apart;n;apart;apart usage;apart kullanımı;;;Set3 Wed
-229;Since;n;since;since usage;since kullanımı;;;Set3 Wed
-230;Section;n;section;section usage;section kullanımı;;;Set3 Wed
-231;Significant/insignificant;adj;significant / insignificant;significant example;significant örnek;;;Set3 Wed
-232;Speed;n;speed;speed usage;speed kullanımı;;;Set3 Wed
-233;System;n;system;system usage;system kullanımı;;;Set3 Wed
-234;Transport/transportation;adj;transport / transportation;transport example;transport örnek;;;Set3 Wed
-235;Deaf;n;deaf;deaf usage;deaf kullanımı;;;Set3 Wed
-236;Deadline;n;deadline;deadline usage;deadline kullanımı;;;Set3 Wed
-237;Empire;n;empire;empire usage;empire kullanımı;;;Set3 Wed
-238;Enemy;n;enemy;enemy usage;enemy kullanımı;;;Set3 Wed
-239;Era;n;era;era usage;era kullanımı;;;Set3 Wed
-240;Aggressive;adj;aggressive;aggressive usage;aggressive kullanımı;;;Set3 Thu
-241;Anger;n;anger;anger usage;anger kullanımı;;;Set3 Thu
-242;Architecture;n;architecture;architecture usage;architecture kullanımı;;;Set3 Thu
-243;Baggage;n;baggage;baggage usage;baggage kullanımı;;;Set3 Thu
-244;Blank;n;blank;blank usage;blank kullanımı;;;Set3 Thu
-245;Cure;n;cure;cure usage;cure kullanımı;;;Set3 Thu
-246;Deal (with);adj;deal;deal usage;deal kullanımı;;;Set3 Thu
-247;Obey;n;obey;obey usage;obey kullanımı;;;Set3 Thu
-248;Fail;n;fail;fail usage;fail kullanımı;;;Set3 Thu
-249;Fix;n;fix;fix usage;fix kullanımı;;;Set3 Thu
-250;Vehicle;n;araç;motor vehicle|electric vehicle;motorlu araç;;taşıt;Set3 Thu
-251;Narrow;n;narrow;narrow usage;narrow kullanımı;;;Set3 Thu
-252;Severe (pain/illness);adj;severe (pain / illness);severe (pain example;severe (pain örnek;;;Set3 Thu
-253;Arrival;adj;arrival;arrival usage;arrival kullanımı;;;Set3 Thu
-254;Consume;n;consume;consume usage;consume kullanımı;;;Set3 Thu
-255;Fee;n;fee;fee usage;fee kullanımı;;;Set3 Thu
-256;Format;n;format;format usage;format kullanımı;;;Set3 Thu
-257;Lorry;n;lorry;lorry usage;lorry kullanımı;;;Set3 Thu
-258;Pedestrian;n;pedestrian;pedestrian usage;pedestrian kullanımı;;;Set3 Thu
-259;Principal;adj;principal;principal usage;principal kullanımı;;;Set3 Thu
-260;Liar;n;liar;liar usage;liar kullanımı;;;Set3 Thu
-261;Destination;n;destination;destination usage;destination kullanımı;;;Set3 Fri
-262;Economy;n;economy;economy usage;economy kullanımı;;;Set3 Fri
-263;Efficient/inefficient;adj;efficient / inefficient;efficient example;efficient örnek;;;Set3 Fri
-264;Emergency;n;emergency;emergency usage;emergency kullanımı;;;Set3 Fri
-265;Equipment;adj;equipment;equipment usage;equipment kullanımı;;;Set3 Fri
-266;Focus (on);n;focus;focus usage;focus kullanımı;;;Set3 Fri
-267;Identify;v;identify;identify usage;identify kullanımı;;;Set3 Fri
-268;Punish;n;punish;punish usage;punish kullanımı;;;Set3 Fri
-269;Push;n;push;push usage;push kullanımı;;;Set3 Fri
-270;Solution;n;solution;solution usage;solution kullanımı;;;Set3 Fri
-271;Defend;n;defend;defend usage;defend kullanımı;;;Set3 Fri
-272;Deliver;n;deliver;deliver usage;deliver kullanımı;;;Set3 Fri
-273;Forgive;adj;forgive;forgive usage;forgive kullanımı;;;Set3 Fri
-274;Insert (card);n;insert;insert usage;insert kullanımı;;;Set3 Fri
-275;Keep;n;keep;keep usage;keep kullanımı;;;Set3 Fri
-276;Strength;n;strength;strength usage;strength kullanımı;;;Set3 Fri
-277;Site;n;site;site usage;site kullanımı;;;Set3 Fri
-278;Truck;n;truck;truck usage;truck kullanımı;;;Set3 Fri
-279;Undergraduate;v;undergraduate;undergraduate usage;undergraduate kullanımı;;;Set3 Fri
-280;Zone;n;zone;zone usage;zone kullanımı;;;Set3 Fri
-281;Prime (number);n;prime;prime usage;prime kullanımı;;;Set3 Fri
-282;Underwater;n;underwater;underwater usage;underwater kullanımı;;;Set3 Fri
-283;Anti;n;anti;anti usage;anti kullanımı;;;Set3 Fri
-284;Explore;n;explore;explore usage;explore kullanımı;;;Set4 Mon
-285;Greet;n;greet;greet usage;greet kullanımı;;;Set4 Mon
-286;Highlight;n;highlight;highlight usage;highlight kullanımı;;;Set4 Mon
-287;Knowledge;n;knowledge;knowledge usage;knowledge kullanımı;;;Set4 Mon
-288;Lack;n;lack;lack usage;lack kullanımı;;;Set4 Mon
-289;Original;adj;original;original usage;original kullanımı;;;Set4 Mon
-290;Accept;n;accept;accept usage;accept kullanımı;;;Set4 Mon
-291;Advert (Advertisement);n;advert;advert usage;advert kullanımı;;;Set4 Mon
-292;Attract;n;attract;attract usage;attract kullanımı;;;Set4 Mon
-293;Belongings;n;belongings;belongings usage;belongings kullanımı;;;Set4 Mon
-294;Total;adj;total;total usage;total kullanımı;;;Set4 Mon
-295;Announce;n;announce;announce usage;announce kullanımı;;;Set4 Mon
-296;Bargain;n;bargain;bargain usage;bargain kullanımı;;;Set4 Mon
-297;Concentrate;v;concentrate;concentrate usage;concentrate kullanımı;;;Set4 Mon
-298;Conflict;n;conflict;conflict usage;conflict kullanımı;;;Set4 Mon
-299;Pregnant;adj;pregnant;pregnant usage;pregnant kullanımı;;;Set4 Mon
-300;Roof;n;roof;roof usage;roof kullanımı;;;Set4 Mon
-301;Root;n;root;root usage;root kullanımı;;;Set4 Mon
-302;Frequent;adj;frequent;frequent usage;frequent kullanımı;;;Set4 Mon
-303;Link;n;link;link usage;link kullanımı;;;Set4 Tue
-304;Prevent;adj;prevent;prevent usage;prevent kullanımı;;;Set4 Tue
-305;Receive;adj;receive;receive usage;receive kullanımı;;;Set4 Tue
-306;Refuse;n;refuse;refuse usage;refuse kullanımı;;;Set4 Tue
-307;Replace;n;replace;replace usage;replace kullanımı;;;Set4 Tue
-308;Circle;n;circle;circle usage;circle kullanımı;;;Set4 Tue
-309;Convince;n;convince;convince usage;convince kullanımı;;;Set4 Tue
-310;Discover;n;discover;discover usage;discover kullanımı;;;Set4 Tue
-311;Interact (with);n;interact;interact usage;interact kullanımı;;;Set4 Tue
-312;Interrupt;n;interrupt;interrupt usage;interrupt kullanımı;;;Set4 Tue
-313;Determine;n;determine;determine usage;determine kullanımı;;;Set4 Tue
-314;Disappoint;n;disappoint;disappoint usage;disappoint kullanımı;;;Set4 Tue
-315;Fold;n;fold;fold usage;fold kullanımı;;;Set4 Tue
-316;Hide;n;hide;hide usage;hide kullanımı;;;Set4 Tue
-317;Suicide;n;suicide;suicide usage;suicide kullanımı;;;Set4 Tue
-318;Tribe;n;tribe;tribe usage;tribe kullanımı;;;Set4 Tue
-319;Wheel;n;wheel;wheel usage;wheel kullanımı;;;Set4 Tue
-320;Respond;n;respond;respond usage;respond kullanımı;;;Set4 Wed
-321;Shake;n;shake;shake usage;shake kullanımı;;;Set4 Wed
-322;Spread;n;spread;spread usage;spread kullanımı;;;Set4 Wed
-323;Summary;adj;summary;summary usage;summary kullanımı;;;Set4 Wed
-324;Tendency;n;tendency;tendency usage;tendency kullanımı;;;Set4 Wed
-325;Respect;n;respect;respect usage;respect kullanımı;;;Set4 Wed
-326;Treat;v;davranmak;treat someone well|treat a patient;birine iyi davranmak;;tedavi etmek;Set4 Wed
-327;Anniversary;adj;anniversary;anniversary usage;anniversary kullanımı;;;Set4 Wed
-328;Attitude;n;attitude;attitude usage;attitude kullanımı;;;Set4 Wed
-329;Custom (tradition);n;custom;custom usage;custom kullanımı;;;Set4 Wed
-330;Organisation;n;organisation;organisation usage;organisation kullanımı;;;Set4 Wed
-331;Shave;n;shave;shave usage;shave kullanımı;;;Set4 Wed
-332;Study;n;study;study usage;study kullanımı;;;Set4 Wed
-333;Train;n;train;train usage;train kullanımı;;;Set4 Wed
-334;Adolescent;adj;adolescent;adolescent usage;adolescent kullanımı;;;Set4 Wed
-335;Cognitive;adj;cognitive;cognitive usage;cognitive kullanımı;;;Set4 Wed
-336;Compact;n;compact;compact usage;compact kullanımı;;;Set4 Wed
-337;Exhausted;n;exhausted;exhausted usage;exhausted kullanımı;;;Set4 Wed
-338;Tip;n;tip;tip usage;tip kullanımı;;;Set4 Thu
-339;Event;adj;event;event usage;event kullanımı;;;Set4 Thu
-340;Generation;n;generation;generation usage;generation kullanımı;;;Set4 Thu
-341;Historic/Historical;adj;historic / historical;historic example;historic örnek;;;Set4 Thu
-342;Locally;adv;locally;locally usage;locally kullanımı;;;Set4 Thu
-343;Dishonest/Honest;adj;dishonest / honest;dishonest example;dishonest örnek;;;Set4 Thu
-344;Neighbour;n;neighbour;neighbour usage;neighbour kullanımı;;;Set4 Thu
-345;podcast;n;podcast;podcast usage;podcast kullanımı;;;Set4 Thu
-346;Recipe;n;recipe;recipe usage;recipe kullanımı;;;Set4 Thu
-347;Screen;v;screen;screen usage;screen kullanımı;;;Set4 Thu
-348;Bucket;n;bucket;bucket usage;bucket kullanımı;;;Set4 Thu
-349;Cuisine;n;cuisine;cuisine usage;cuisine kullanımı;;;Set4 Thu
-350;God/goddess;adj;god / goddess;god example;god örnek;;;Set4 Thu
-351;Heaven;v;heaven;heaven usage;heaven kullanımı;;;Set4 Thu
-352;Hole;n;hole;hole usage;hole kullanımı;;;Set4 Thu
-353;Oral;adj;oral;oral usage;oral kullanımı;;;Set4 Thu
-354;Situated (in/on/by);adj;situated (in / on / by);situated (in example;situated (in örnek;;;Set4 Thu
-355;Backwards;n;backwards;backwards usage;backwards kullanımı;;;Set4 Thu
-356;Margin;n;margin;margin usage;margin kullanımı;;;Set4 Fri
-357;Occasion;n;occasion;occasion usage;occasion kullanımı;;;Set4 Fri
-358;Term (terminology);n;term;term usage;term kullanımı;;;Set4 Fri
-359;Public;adj;public;public usage;public kullanımı;;;Set4 Fri
-360;Obvious;adj;obvious;obvious usage;obvious kullanımı;;;Set4 Fri
-361;Sense;n;sense;sense usage;sense kullanımı;;;Set4 Fri
-362;Shape;n;shape;shape usage;shape kullanımı;;;Set4 Fri
-363;Incorrect/Correct;adj;incorrect / correct;incorrect example;incorrect örnek;;;Set4 Fri
-364;Exact;n;exact;exact usage;exact kullanımı;;;Set4 Fri
-365;Softly;adv;softly;softly usage;softly kullanımı;;;Set4 Fri
-366;Hut;n;hut;hut usage;hut kullanımı;;;Set4 Fri
-367;Mystery;n;mystery;mystery usage;mystery kullanımı;;;Set4 Fri
-368;Pants;n;pants;pants usage;pants kullanımı;;;Set4 Fri
-369;Path;n;path;path usage;path kullanımı;;;Set4 Fri
-370;Pill;n;pill;pill usage;pill kullanımı;;;Set4 Fri
-371;Somehow;n;somehow;somehow usage;somehow kullanımı;;;Set4 Fri
-372;Sex;n;sex;sex usage;sex kullanımı;;;Set4 Fri
-373;Shortly;adv;shortly;shortly usage;shortly kullanımı;;;Set4 Fri
-374;Addition;n;addition;addition usage;addition kullanımı;;;Set5 Mon
-375;Ban;n;ban;ban usage;ban kullanımı;;;Set5 Mon
-376;Bleed;n;bleed;bleed usage;bleed kullanımı;;;Set5 Mon
-377;Contain;n;contain;contain usage;contain kullanımı;;;Set5 Mon
-378;Flavour;n;flavour;flavour usage;flavour kullanımı;;;Set5 Mon
-379;Legal/illegal;adj;legal / illegal;legal example;legal örnek;;;Set5 Mon
-380;Leisure;n;leisure;leisure usage;leisure kullanımı;;;Set5 Mon
-381;Nutrient;adj;nutrient;nutrient usage;nutrient kullanımı;;;Set5 Mon
-382;Opportunity;n;opportunity;opportunity usage;opportunity kullanımı;;;Set5 Mon
-383;Pressure;n;pressure;pressure usage;pressure kullanımı;;;Set5 Mon
-384;Mostly;adv;mostly;mostly usage;mostly kullanımı;;;Set5 Mon
-385;Accuse;n;accuse;accuse usage;accuse kullanımı;;;Set5 Mon
-386;Act;n;act;act usage;act kullanımı;;;Set5 Mon
-387;blame;n;blame;blame usage;blame kullanımı;;;Set5 Mon
-388;Cancel;n;cancel;cancel usage;cancel kullanımı;;;Set5 Mon
-389;Underwear;n;underwear;underwear usage;underwear kullanımı;;;Set5 Mon
-390;Vandal;adj;vandal;vandal usage;vandal kullanımı;;;Set5 Mon
-391;Mind;n;mind;mind usage;mind kullanımı;;;Set5 Mon
-392;Involve;n;involve;involve usage;involve kullanımı;;;Set5 Tue
-393;Lead;n;lead;lead usage;lead kullanımı;;;Set5 Tue
-394;Limit;n;limit;limit usage;limit kullanımı;;;Set5 Tue
-395;Manage;n;manage;manage usage;manage kullanımı;;;Set5 Tue
-396;Predict;n;predict;predict usage;predict kullanımı;;;Set5 Tue
-397;Irresponsible/Responsible;adj;irresponsible / responsible;irresponsible example;irresponsible örnek;;;Set5 Tue
-398;Series;n;series;series usage;series kullanımı;;;Set5 Tue
-399;Unnecessary/Necessary;adj;unnecessary / necessary;unnecessary example;unnecessary örnek;;;Set5 Tue
-400;Doubt;n;doubt;doubt usage;doubt kullanımı;;;Set5 Tue
-401;Fascinate;v;fascinate;fascinate usage;fascinate kullanımı;;;Set5 Tue
-402;Depend (on);n;depend;depend usage;depend kullanımı;;;Set5 Tue
-403;Explode;n;explode;explode usage;explode kullanımı;;;Set5 Tue
-404;Poison;n;poison;poison usage;poison kullanımı;;;Set5 Tue
-405;Preferable;adj;preferable;preferable usage;preferable kullanımı;;;Set5 Tue
-406;Request;n;request;request usage;request kullanımı;;;Set5 Tue
-407;Junior;n;junior;junior usage;junior kullanımı;;;Set5 Tue
-408;Keen;n;keen;keen usage;keen kullanımı;;;Set5 Tue
-409;Raise;v;raise;raise usage;raise kullanımı;;;Set5 Wed
-410;Reach;n;reach;reach usage;reach kullanımı;;;Set5 Wed
-411;Recommend;n;recommend;recommend usage;recommend kullanımı;;;Set5 Wed
-412;Remove;n;remove;remove usage;remove kullanımı;;;Set5 Wed
-413;Report;n;report;report usage;report kullanımı;;;Set5 Wed
-414;Loss;n;loss;loss usage;loss kullanımı;;;Set5 Wed
-415;Participate;v;participate;participate usage;participate kullanımı;;;Set5 Wed
-416;Perform;n;perform;perform usage;perform kullanımı;;;Set5 Wed
-417;Persuade;n;persuade;persuade usage;persuade kullanımı;;;Set5 Wed
-418;Reduce;n;reduce;reduce usage;reduce kullanımı;;;Set5 Wed
-419;Addiction;n;addiction;addiction usage;addiction kullanımı;;;Set5 Wed
-420;Basin;n;basin;basin usage;basin kullanımı;;;Set5 Wed
-421;Cheek;n;cheek;cheek usage;cheek kullanımı;;;Set5 Wed
-422;Cloud;n;cloud;cloud usage;cloud kullanımı;;;Set5 Wed
-423;Clue;n;clue;clue usage;clue kullanımı;;;Set5 Wed
-424;Optimistic;adj;optimistic;optimistic usage;optimistic kullanımı;;;Set5 Wed
-425;Organic;adj;organic;organic usage;organic kullanımı;;;Set5 Wed
-426;Suffer;n;suffer;suffer usage;suffer kullanımı;;;Set5 Thu
-427;Support;n;support;support usage;support kullanımı;;;Set5 Thu
-428;Variety;n;variety;variety usage;variety kullanımı;;;Set5 Thu
-429;Weigh;n;weigh;weigh usage;weigh kullanımı;;;Set5 Thu
-430;Amount;n;amount;amount usage;amount kullanımı;;;Set5 Thu
-431;Register;n;register;register usage;register kullanımı;;;Set5 Thu
-432;Sign;n;sign;sign usage;sign kullanımı;;;Set5 Thu
-433;Emotion;n;emotion;emotion usage;emotion kullanımı;;;Set5 Thu
-434;Fat;n;fat;fat usage;fat kullanımı;;;Set5 Thu
-435;Crop;n;crop;crop usage;crop kullanımı;;;Set5 Thu
-436;Envelope;n;envelope;envelope usage;envelope kullanımı;;;Set5 Thu
-437;Gap;n;gap;gap usage;gap kullanımı;;;Set5 Thu
-438;Pandemic;adj;pandemic;pandemic usage;pandemic kullanımı;;;Set5 Thu
-439;Pesticide;n;pesticide;pesticide usage;pesticide kullanımı;;;Set5 Thu
-440;Pessimistic;adj;pessimistic;pessimistic usage;pessimistic kullanımı;;;Set5 Thu
-441;Plain;n;plain;plain usage;plain kullanımı;;;Set5 Thu
-442;Average;n;average;average usage;average kullanımı;;;Set5 Fri
-443;Basket;n;basket;basket usage;basket kullanımı;;;Set5 Fri
-444;Bottom;n;bottom;bottom usage;bottom kullanımı;;;Set5 Fri
-445;Confidence;n;confidence;confidence usage;confidence kullanımı;;;Set5 Fri
-446;Ingredient;adj;ingredient;ingredient usage;ingredient kullanımı;;;Set5 Fri
-447;Freedom;n;freedom;freedom usage;freedom kullanımı;;;Set5 Fri
-448;Memory;adj;memory;memory usage;memory kullanımı;;;Set5 Fri
-449;Philosophy (of something);n;philosophy;philosophy usage;philosophy kullanımı;;;Set5 Fri
-450;Topic;adj;topic;topic usage;topic kullanımı;;;Set5 Fri
-451;Quiet;n;quiet;quiet usage;quiet kullanımı;;;Set5 Fri
-452;Pin (Code);n;pin;pin usage;pin kullanımı;;;Set5 Fri
-453;Receipt;n;receipt;receipt usage;receipt kullanımı;;;Set5 Fri
-454;Saucer;n;saucer;saucer usage;saucer kullanımı;;;Set5 Fri
-455;Scenery;n;scenery;scenery usage;scenery kullanımı;;;Set5 Fri
-456;Thumb;n;thumb;thumb usage;thumb kullanımı;;;Set5 Fri
-457;Indoors;n;indoors;indoors usage;indoors kullanımı;;;Set5 Fri
-458;Imagination;n;imagination;imagination usage;imagination kullanımı;;;Set6 Mon
-459;Publish;n;publish;publish usage;publish kullanımı;;;Set6 Mon
-460;Pump;n;pump;pump usage;pump kullanımı;;;Set6 Mon
-461;Relation;n;relation;relation usage;relation kullanımı;;;Set6 Mon
-462;Statement;adj;statement;statement usage;statement kullanımı;;;Set6 Mon
-463;Calculate;v;calculate;calculate usage;calculate kullanımı;;;Set6 Mon
-464;Influence;n;influence;influence usage;influence kullanımı;;;Set6 Mon
-465;Install;n;install;install usage;install kullanımı;;;Set6 Mon
-466;Note;n;note;note usage;note kullanımı;;;Set6 Mon
-467;Produce;n;produce;produce usage;produce kullanımı;;;Set6 Mon
-468;Knock (on the door);n;knock;knock usage;knock kullanımı;;;Set6 Mon
-469;Lower;n;lower;lower usage;lower kullanımı;;;Set6 Mon
-470;Pour;n;pour;pour usage;pour kullanımı;;;Set6 Mon
-471;Quit;n;quit;quit usage;quit kullanımı;;;Set6 Mon
-472;Slip;n;slip;slip usage;slip kullanımı;;;Set6 Mon
-473;Official;adj;official;official usage;official kullanımı;;;Set6 Mon
-474;Race;n;race;race usage;race kullanımı;;;Set6 Mon
-475;Run out of;n;run out of;run out of usage;run out of kullanımı;;;Set6 Mon
-476;Stick;n;stick;stick usage;stick kullanımı;;;Set6 Tue
-477;Translate;v;translate;translate usage;translate kullanımı;;;Set6 Tue
-478;View;n;view;view usage;view kullanımı;;;Set6 Tue
-479;Battery;n;battery;battery usage;battery kullanımı;;;Set6 Tue
-480;Detail;n;detail;detail usage;detail kullanımı;;;Set6 Tue
-481;Serve;n;serve;serve usage;serve kullanımı;;;Set6 Tue
-482;Succeed;n;succeed;succeed usage;succeed kullanımı;;;Set6 Tue
-483;wish;n;wish;wish usage;wish kullanımı;;;Set6 Tue
-484;Charity (organization);n;charity;charity usage;charity kullanımı;;;Set6 Tue
-485;Colleague;n;colleague;colleague usage;colleague kullanımı;;;Set6 Tue
-486;Smell;n;smell;smell usage;smell kullanımı;;;Set6 Tue
-487;Wave;n;wave;wave usage;wave kullanımı;;;Set6 Tue
-488;Ancestor;n;ancestor;ancestor usage;ancestor kullanımı;;;Set6 Tue
-489;Ceremony;n;ceremony;ceremony usage;ceremony kullanımı;;;Set6 Tue
-490;Coin;n;coin;coin usage;coin kullanımı;;;Set6 Tue
-491;Kindness;n;kindness;kindness usage;kindness kullanımı;;;Set6 Tue
-492;Mining;n;mining;mining usage;mining kullanımı;;;Set6 Tue
-493;Stone;n;stone;stone usage;stone kullanımı;;;Set6 Tue
-494;Document;adj;document;document usage;document kullanımı;;;Set6 Wed
-495;Draft;n;draft;draft usage;draft kullanımı;;;Set6 Wed
-496;Function;n;function;function usage;function kullanımı;;;Set6 Wed
-497;Northern;n;northern;northern usage;northern kullanımı;;;Set6 Wed
-498;Eastern;n;eastern;eastern usage;eastern kullanımı;;;Set6 Wed
-499;Western;n;western;western usage;western kullanımı;;;Set6 Wed
-500;Southern;n;southern;southern usage;southern kullanımı;;;Set6 Wed
-501;Rug;n;rug;rug usage;rug kullanımı;;;Set6 Wed
-502;Error;n;error;error usage;error kullanımı;;;Set6 Wed
-503;Ink;n;ink;ink usage;ink kullanımı;;;Set6 Wed
-504;Item;n;item;item usage;item kullanımı;;;Set6 Wed
-505;Lecture;n;lecture;lecture usage;lecture kullanımı;;;Set6 Wed
-506;Bold;n;bold;bold usage;bold kullanımı;;;Set6 Wed
-507;Epidemic;adj;epidemic;epidemic usage;epidemic kullanımı;;;Set6 Wed
-508;Handicap;n;handicap;handicap usage;handicap kullanımı;;;Set6 Wed
-509;Pot;n;pot;pot usage;pot kullanımı;;;Set6 Wed
-510;Rhythm;n;rhythm;rhythm usage;rhythm kullanımı;;;Set6 Wed
-511;Sculpture;n;sculpture;sculpture usage;sculpture kullanımı;;;Set6 Wed
-512;Skin;n;skin;skin usage;skin kullanımı;;;Set6 Thu
-513;Tablet;n;tablet;tablet usage;tablet kullanımı;;;Set6 Thu
-514;Theme;n;theme;theme usage;theme kullanımı;;;Set6 Thu
-515;Artificial;adj;artificial;artificial usage;artificial kullanımı;;;Set6 Thu
-516;Elder;n;elder;elder usage;elder kullanımı;;;Set6 Thu
-517;Assess (performance);n;
-601;worth;n;worth;worth usage;worth kullanımı;;;Set7 Thu
-602;Arrange;n;arrange;arrange usage;arrange kullanımı;;;Set7 Thu
-603;Charge (money);n;charge;charge usage;charge kullanımı;;;Set7 Thu
-604;Confuse;n;confuse;confuse usage;confuse kullanımı;;;Set7 Thu
-605;Fire;n;fire;fire usage;fire kullanımı;;;Set7 Thu
-606;Firm;n;firm;firm usage;firm kullanımı;;;Set7 Thu
-607;Fool;n;fool;fool usage;fool kullanımı;;;Set7 Thu
-608;Harbour;n;harbour;harbour usage;harbour kullanımı;;;Set7 Thu
-609;Impatient/Patient;adj;impatient / patient;impatient example;impatient örnek;;;Set7 Thu
-610;peer;n;peer;peer usage;peer kullanımı;;;Set7 Thu
-611;Remote;n;remote;remote usage;remote kullanımı;;;Set7 Thu
-612;Visual;adj;visual;visual usage;visual kullanımı;;;Set7 Thu
-613;Divide;n;divide;divide usage;divide kullanımı;;;Set7 Thu
-614;Dump;n;dump;dump usage;dump kullanımı;;;Set7 Thu
-615;Dress;n;dress;dress usage;dress kullanımı;;;Set7 Thu
-616;Experiment;adj;experiment;experiment usage;experiment kullanımı;;;Set7 Thu
-617;Director;n;director;director usage;director kullanımı;;;Set7 Fri
-618;Outline;n;outline;outline usage;outline kullanımı;;;Set7 Fri
-619;Print;n;print;print usage;print kullanımı;;;Set7 Fri
-620;Refer;n;refer;refer usage;refer kullanımı;;;Set7 Fri
-621;Aircraft;n;aircraft;aircraft usage;aircraft kullanımı;;;Set7 Fri
-622;Freeze;n;freeze;freeze usage;freeze kullanımı;;;Set7 Fri
-623;Heal;adj;heal;heal usage;heal kullanımı;;;Set7 Fri
-624;Indicate;v;indicate;indicate usage;indicate kullanımı;;;Set7 Fri
-625;Infect;n;infect;infect usage;infect kullanımı;;;Set7 Fri
-626;Infer;n;infer;infer usage;infer kullanımı;;;Set7 Fri
-627;Poster;n;poster;poster usage;poster kullanımı;;;Set7 Fri
-628;Republic;adj;republic;republic usage;republic kullanımı;;;Set7 Fri
-629;Rubbish;n;rubbish;rubbish usage;rubbish kullanımı;;;Set7 Fri
-630;Scissors;n;scissors;scissors usage;scissors kullanımı;;;Set7 Fri
-631;Shadow;n;shadow;shadow usage;shadow kullanımı;;;Set7 Fri
-632;Flood;n;flood;flood usage;flood kullanımı;;;Set7 Fri
-633;Pale;n;pale;pale usage;pale kullanımı;;;Set7 Fri
-634;Bite;n;bite;bite usage;bite kullanımı;;;Set8 Mon
-635;Bow;n;bow;bow usage;bow kullanımı;;;Set8 Mon
-636;Comfort;n;comfort;comfort usage;comfort kullanımı;;;Set8 Mon
-637;Flow;n;flow;flow usage;flow kullanımı;;;Set8 Mon
-638;Lock/Unlock;adj;lock / unlock;lock example;lock örnek;;;Set8 Mon
-639;Trend;n;trend;trend usage;trend kullanımı;;;Set8 Mon
-640;Universe;n;universe;universe usage;universe kullanımı;;;Set8 Mon
-641;Ideal;adj;ideal;ideal usage;ideal kullanımı;;;Set8 Mon
-642;Incredible;adj;incredible;incredible usage;incredible kullanımı;;;Set8 Mon
-643;Downstairs/Upstairs;adj;downstairs / upstairs;downstairs example;downstairs örnek;;;Set8 Mon
-644;Maximum/Minimum;adj;maximum / minimum;maximum example;maximum örnek;;;Set8 Mon
-645;Module;n;module;module usage;module kullanımı;;;Set8 Mon
-646;Pain;n;pain;pain usage;pain kullanımı;;;Set8 Mon
-647;Parental;adj;parental;parental usage;parental kullanımı;;;Set8 Mon
-648;Prince/Princess;adj;prince / princess;prince example;prince örnek;;;Set8 Mon
-649;Scratch;n;scratch;scratch usage;scratch kullanımı;;;Set8 Mon
-650;Scream;n;scream;scream usage;scream kullanımı;;;Set8 Mon
-651;Bin;n;bin;bin usage;bin kullanımı;;;Set8 Mon
-652;Collar;n;collar;collar usage;collar kullanımı;;;Set8 Mon
-653;Duration;n;duration;duration usage;duration kullanımı;;;Set8 Mon
-654;Movement;adj;movement;movement usage;movement kullanımı;;;Set8 Tue
-655;Pronounce;n;pronounce;pronounce usage;pronounce kullanımı;;;Set8 Tue
-656;Revise;v;revise;revise usage;revise kullanımı;;;Set8 Tue
-657;Update;v;update;update usage;update kullanımı;;;Set8 Tue
-658;Canal;adj;canal;canal usage;canal kullanımı;;;Set8 Tue
-659;Achieve;n;achieve;achieve usage;achieve kullanımı;;;Set8 Tue
-660;Admire;n;admire;admire usage;admire kullanımı;;;Set8 Tue
-661;Approve/Disapprove;adj;approve / disapprove;approve example;approve örnek;;;Set8 Tue
-662;Cash;n;cash;cash usage;cash kullanımı;;;Set8 Tue
-663;Category;adj;category;category usage;category kullanımı;;;Set8 Tue
-664;Rule;n;rule;rule usage;rule kullanımı;;;Set8 Tue
-665;Salary;adj;salary;salary usage;salary kullanımı;;;Set8 Tue
-666;Style;n;style;style usage;style kullanımı;;;Set8 Tue
-667;Theory;adj;theory;theory usage;theory kullanımı;;;Set8 Tue
-668;Wage;n;wage;wage usage;wage kullanımı;;;Set8 Tue
-669;Jealous;adj;jealous;jealous usage;jealous kullanımı;;;Set8 Tue
-670;Joy;n;joy;joy usage;joy kullanımı;;;Set8 Tue
-671;Mad;n;mad;mad usage;mad kullanımı;;;Set8 Tue
-672;Priest;n;priest;priest usage;priest kullanımı;;;Set8 Tue
-673;Prize;v;prize;prize usage;prize kullanımı;;;Set8 Tue
-674;Concrete (=cement);n;concrete;concrete usage;concrete kullanımı;;;Set8 Wed
-675;Database;n;database;database usage;database kullanımı;;;Set8 Wed
-676;Equal;adj;equal;equal usage;equal kullanımı;;;Set8 Wed
-677;Exchange-rate;v;exchange-rate;exchange-rate usage;exchange-rate kullanımı;;;Set8 Wed
-678;Gallery;n;gallery;gallery usage;gallery kullanımı;;;Set8 Wed
-679;Combine;n;combine;combine usage;combine kullanımı;;;Set8 Wed
-680;Employ;n;employ;employ usage;employ kullanımı;;;Set8 Wed
-681;Grade (Mark/class);adj;grade (mark / class);grade (mark example;grade (mark örnek;;;Set8 Wed
-682;Panic;adj;panic;panic usage;panic kullanımı;;;Set8 Wed
-683;Promise;v;promise;promise usage;promise kullanımı;;;Set8 Wed
-684;Web;n;web;web usage;web kullanımı;;;Set8 Wed
-685;Actual;adj;actual;actual usage;actual kullanımı;;;Set8 Wed
-686;Ordinary;adj;ordinary;ordinary usage;ordinary kullanımı;;;Set8 Wed
-687;Proper;n;proper;proper usage;proper kullanımı;;;Set8 Wed
-688;Quite;n;quite;quite usage;quite kullanımı;;;Set8 Wed
-689;Royal;adj;royal;royal usage;royal kullanımı;;;Set8 Wed
-690;Slave;n;slave;slave usage;slave kullanımı;;;Set8 Wed
-691;Sleeve;n;sleeve;sleeve usage;sleeve kullanımı;;;Set8 Wed
-692;Suitcase;n;suitcase;suitcase usage;suitcase kullanımı;;;Set8 Wed
-693;Tank (water);n;tank;tank usage;tank kullanımı;;;Set8 Wed
-694;Graph;n;graph;graph usage;graph kullanımı;;;Set8 Thu
-695;Household;n;household;household usage;household kullanımı;;;Set8 Thu
-696;Manner;n;manner;manner usage;manner kullanımı;;;Set8 Thu
-697;Metal;adj;metal;metal usage;metal kullanımı;;;Set8 Thu
-698;Miracle;n;miracle;miracle usage;miracle kullanımı;;;Set8 Thu
-699;Signal;adj;signal;signal usage;signal kullanımı;;;Set8 Thu
-700;Suppose;n;suppose;suppose usage;suppose kullanımı;;;Set8 Thu
-701;Trust;n;trust;trust usage;trust kullanımı;;;Set8 Thu
-702;Budget;n;budget;budget usage;budget kullanımı;;;Set8 Thu
-703;Convenient;adj;convenient;convenient usage;convenient kullanımı;;;Set8 Thu
-704;Rather (than);n;rather;rather usage;rather kullanımı;;;Set8 Thu
-705;Accommodate;v;accommodate;accommodate usage;accommodate kullanımı;;;Set8 Thu
-706;Bother;n;bother;bother usage;bother kullanımı;;;Set8 Thu
-707;Compete (against/with);adj;compete (against / with);compete (against example;compete (against örnek;;;Set8 Thu
-708;costly;adv;costly;costly usage;costly kullanımı;;;Set8 Thu
-709;Thunder;n;thunder;thunder usage;thunder kullanımı;;;Set8 Thu
-710;Tournament;adj;tournament;tournament usage;tournament kullanımı;;;Set8 Thu
-711;Towel;n;towel;towel usage;towel kullanımı;;;Set8 Thu
-712;Constant;adj;constant;constant usage;constant kullanımı;;;Set8 Thu
-713;Eager;n;eager;eager usage;eager kullanımı;;;Set8 Thu
-714;Mud;n;mud;mud usage;mud kullanımı;;;Set8 Fri
-715;Panel (Discussion);n;panel;panel usage;panel kullanımı;;;Set8 Fri
-716;Pride;n;pride;pride usage;pride kullanımı;;;Set8 Fri
-717;Stock (Market);n;stock;stock usage;stock kullanımı;;;Set8 Fri
-718;Tale;n;tale;tale usage;tale kullanımı;;;Set8 Fri
-719;Dishes;n;dishes;dishes usage;dishes kullanımı;;;Set8 Fri
-720;Electricity;n;electricity;electricity usage;electricity kullanımı;;;Set8 Fri
-721;Electronic;adj;electronic;electronic usage;electronic kullanımı;;;Set8 Fri
-722;Expert;n;expert;expert usage;expert kullanımı;;;Set8 Fri
-723;Lane;n;lane;lane usage;lane kullanımı;;;Set8 Fri
-724;Luxury;n;luxury;luxury usage;luxury kullanımı;;;Set8 Fri
-725;Delete;n;delete;delete usage;delete kullanımı;;;Set8 Fri
-726;Imitate;v;imitate;imitate usage;imitate kullanımı;;;Set8 Fri
-727;Kick;n;kick;kick usage;kick kullanımı;;;Set8 Fri
-728;Protest;n;protest;protest usage;protest kullanımı;;;Set8 Fri
-729;React;n;react;react usage;react kullanımı;;;Set8 Fri
-730;Lifetime;n;lifetime;lifetime usage;lifetime kullanımı;;;Set8 Fri
-731;Ridiculous;adj;ridiculous;ridiculous usage;ridiculous kullanımı;;;Set8 Fri
-732;get on/along with;adj;get on / along with;get on example;get on örnek;;;Set8 Fri
-733;get rid of;n;get rid of;get rid of usage;get rid of kullanımı;;;Set8 Fri
-734;Alike;n;alike;alike usage;alike kullanımı;;;Set8 Fri
-Kur 3: 734 kelime, 1 – 734, eksik numara: yok
+1;affect;v;etkilemek;affect sb's health|be badly affected by sth;birinin sağlığını etkilemek|bir şeyden kötü etkilenmek;affect;effect (n): etki;Set1 Mon
+2;effective/ineffective;adj;etkili / etkisiz;an effective way|an ineffective treatment;etkili bir yol|etkisiz bir tedavi;effective|ineffective;effect: etki · effectively: etkili şekilde;Set1 Mon
+3;attach;v;eklemek, iliştirmek, takmak;attach a file|be attached to sb;dosya eklemek|birine bağlı olmak (duygusal);attach;attachment: ek (e-posta) · bağlılık;Set1 Mon
+4;coloured;adj;renkli, boyalı;coloured pencils|brightly coloured;renkli kalemler|canlı renkli;coloured;colourful: rengârenk;Set1 Mon
+5;criticize;v;eleştirmek;criticize sb for sth|be heavily criticized;birini bir şey yüzünden eleştirmek|ağır eleştirilmek;criticize;criticism: eleştiri · critic: eleştirmen;Set1 Mon
+6;define/redefine;v;tanımlamak / yeniden tanımlamak;define a word|redefine success;bir kelimeyi tanımlamak|başarıyı yeniden tanımlamak;define|redefine;definition: tanım;Set1 Mon
+7;current;adj/n;şimdiki, güncel · akıntı, akım;current events|a strong current;güncel olaylar|güçlü akıntı;current;currently: şu anda;Set1 Mon
+8;access;n/v;erişim · erişmek;have access to sth|access the internet;bir şeye erişimi olmak|internete girmek;access;accessible: ulaşılabilir;Set1 Mon
+9;amaze;v;çok şaşırtmak, hayran bırakmak;be amazed at/by sth|never fail to amaze sb;bir şeye çok şaşırmak|birini hep şaşırtmak;amaze;amazing: harika;Set1 Mon
+10;communicate;v;iletişim kurmak;communicate with sb|communicate clearly;biriyle iletişim kurmak|açıkça ifade etmek;communicate;communication: iletişim;Set1 Mon
+11;developmental;adj;gelişimsel, gelişimle ilgili;developmental stages|developmental psychology;gelişim evreleri|gelişim psikolojisi;developmental;develop: geliştirmek;Set1 Mon
+12;poverty;n;yoksulluk;live in poverty|reduce poverty;yoksulluk içinde yaşamak|yoksulluğu azaltmak;poverty;poor: yoksul;Set1 Mon
+13;skill;n;beceri, yetenek;develop a skill|communication skills;bir beceri geliştirmek|iletişim becerileri;skill;skilled/skilful: becerikli;Set1 Mon
+14;speaker;n;konuşmacı · hoparlör;a guest speaker|a native speaker;konuk konuşmacı|anadili olan kişi;speaker;speaker (cihaz): hoparlör;Set1 Mon
+15;symbol;n;sembol, simge;a symbol of peace|a status symbol;barış simgesi|statü göstergesi;symbol;symbolize: simgelemek;Set1 Mon
+16;cage;n;kafes;keep a bird in a cage|a cage of animals;kuşu kafeste tutmak|hayvan kafesi;cage;;Set1 Mon
+17;fever;n;ateş (hastalık);have a fever|a high fever;ateşi olmak|yüksek ateş;fever;feverish: ateşli · heyecanlı;Set1 Mon
+18;garbage;n;çöp;take out the garbage|a garbage can;çöpü çıkarmak|çöp kutusu;garbage;;Set1 Mon
+19;guest;n;misafir, konuk;a special guest|guest room;özel konuk|misafir odası;guest;be my guest: buyur, rica ederim;Set1 Mon
+20;poorly;adv/adj;kötü, yetersiz şekilde · hasta;poorly paid|feel poorly;düşük maaşlı|kendini hasta hissetmek;poorly;;Set1 Mon
+21;dead;adj;ölü;a dead body|dead tired;ceset|çok yorgun;dead;dead end: çıkmaz sokak · death: ölüm;Set1 Tue
+22;entry;n;giriş · kayıt · katılım;no entry|an entry in a diary;girilmez|günlükteki bir not / kayıt;entry;entry (yarışma) başvuru;Set1 Tue
+23;hunt;v/n;avlanmak · aramak · av;hunt for food|job hunting;yiyecek için avlanmak|iş arama;hunt;hunter: avcı;Set1 Tue
+24;measure;v/n;ölçmek · önlem;measure the length|take measures;uzunluğu ölçmek|önlem almak;measure;measurement: ölçüm;Set1 Tue
+25;protection;n;koruma;protection from/against sth|environmental protection;bir şeye karşı koruma|çevre koruma;protection;protect: korumak;Set1 Tue
+26;edit;v;düzenlemek (metin, video);edit a video|edit an essay;video düzenlemek|bir makaleyi düzeltmek;edit;editor: editör · edition: baskı;Set1 Tue
+27;enable;v;olanak sağlamak;enable sb to do sth|enable notifications;birinin bir şey yapmasını sağlamak|bildirimleri açmak;enable;;Set1 Tue
+28;entertain;v;eğlendirmek · ağırlamak;entertain children|entertain guests;çocukları eğlendirmek|misafir ağırlamak;entertain;entertainment: eğlence;Set1 Tue
+29;extend;v;(kolları) uzatmak, germek · uzatmak;extend your arms|extend a deadline;kollarını açmak / uzatmak|son teslim tarihini uzatmak;extend;extension: uzatma · dahili hat;Set1 Tue
+30;familiar/unfamiliar;adj;tanıdık, bildik / yabancı, tanımadık;be familiar with sth|an unfamiliar place;bir şeyi bilmek / aşina olmak|tanımadık bir yer;familiar|unfamiliar;;Set1 Tue
+31;appropriate/inappropriate;adj;uygun / uygunsuz;appropriate for sb/sth|inappropriate behaviour;birine/bir şeye uygun|uygunsuz davranış;appropriate|inappropriate;;Set1 Tue
+32;hardly;adv;neredeyse hiç, zar zor;hardly ever|I can hardly believe it;neredeyse hiç|inanamıyorum bile;hardly;(dikkat: hardly ≠ sıkı çalışarak);Set1 Tue
+33;wide;adj;geniş, enli;a wide range of|wide open;geniş bir yelpaze|ardına kadar açık;wide;width: genişlik · widely: yaygın olarak;Set1 Tue
+34;widespread;adj;yaygın;widespread use|widespread support;yaygın kullanım|geniş destek;widespread;;Set1 Tue
+35;habitat;n;doğal yaşam alanı;a natural habitat|destroy habitats;doğal yaşam alanı|yaşam alanlarını yok etmek;habitat;;Set1 Tue
+36;income;n;gelir;a high income|low-income families;yüksek gelir|düşük gelirli aileler;income;;Set1 Tue
+37;index;n;dizin, indeks · gösterge;an index at the back of a book|a price index;kitabın sonundaki dizin|fiyat endeksi;index;index finger: işaret parmağı;Set1 Tue
+38;issue;n/v;sorun, konu · sayı · yayımlamak;an important issue|deal with an issue;önemli bir konu|bir sorunla ilgilenmek;issue;issue (dergi) sayı;Set1 Tue
+39;sharp;adj;keskin · ani · zeki;a sharp knife|a sharp rise;keskin bıçak|ani artış;sharp;at 3 o'clock sharp: tam saat 3'te;Set1 Wed
+40;survive;v;hayatta kalmak;survive an accident|survive on sth;kazadan sağ kurtulmak|bir şeyle geçinmek;survive;survival: hayatta kalma · survivor: kurtulan;Set1 Wed
+41;trade;n/v;ticaret · ticaret yapmak;international trade|trade with sb;uluslararası ticaret|biriyle ticaret yapmak;trade;trade (meslek) zanaat;Set1 Wed
+42;ability/inability;n;yetenek / yetersizlik, yapamama;the ability to do sth|an inability to concentrate;bir şeyi yapma yeteneği|odaklanamama;ability|inability;able: yapabilen;Set1 Wed
+43;adult;n/adj;yetişkin;adult education|become an adult;yetişkin eğitimi|yetişkin olmak;adult;adulthood: yetişkinlik;Set1 Wed
+44;inform;v;bilgilendirmek, haber vermek;inform sb about/of sth|keep sb informed;birini bir şey hakkında bilgilendirmek|birini haberdar etmek;inform;information: bilgi;Set1 Wed
+45;motivate;v;motive etmek, isteklendirmek;motivate sb to do sth|highly motivated;birini bir şey yapmaya isteklendirmek|çok istekli;motivate;motivation: motivasyon;Set1 Wed
+46;presentation;n;sunum;give a presentation|a presentation on sth;sunum yapmak|bir konu hakkında sunum;presentation;present: sunmak;Set1 Wed
+47;remind;v;hatırlatmak;remind sb to do sth|remind sb of sb/sth;birine bir şey yapmasını hatırlatmak|birine birini/bir şeyi hatırlatmak;remind;reminder: hatırlatma;Set1 Wed
+48;agriculture;n;tarım;modern agriculture|agriculture and industry;modern tarım|tarım ve sanayi;agriculture;agricultural: tarımsal;Set1 Wed
+49;bandage;n;sargı, bandaj;put a bandage on sth|remove a bandage;bir şeyi sarmak|bandajı çıkarmak;bandage;;Set1 Wed
+50;belief;n;inanç;religious beliefs|a strong belief in sth;dini inançlar|bir şeye güçlü inanç;belief;believe: inanmak;Set1 Wed
+51;bully;v/n;zorbalık yapmak · zorba;be bullied at school|a school bully;okulda zorbalığa uğramak|okul zorbası;bully;bullying: zorbalık;Set1 Wed
+52;click;v/n;tıklamak · tık sesi;click on a link|click a button;bir bağlantıya tıklamak|düğmeye basmak;click;it clicked: jeton düştü;Set1 Wed
+53;mortal;adj;ölümlü · ölümcül;mortal beings|a mortal wound;ölümlü varlıklar|ölümcül yara;mortal;immortal: ölümsüz · mortality: ölüm oranı;Set1 Wed
+54;organism;n;organizma, canlı;a living organism|tiny organisms;canlı organizma|minik canlılar;organism;;Set1 Wed
+55;peaceful;adj;barışçıl, huzurlu;a peaceful protest|a peaceful place;barışçıl protesto|huzurlu bir yer;peaceful;peace: barış;Set1 Wed
+56;ray;n;(ışık) ışın;a ray of light|a ray of hope;ışık huzmesi|umut ışığı;ray;X-ray: röntgen;Set1 Wed
+57;chance;n;şans, fırsat · olasılık;have a chance to do sth|by chance;bir şey yapma fırsatı olmak|tesadüfen;chance;take a chance: şansını denemek;Set1 Thu
+58;curious;adj;meraklı;curious about sth|a curious child;bir şeyi merak eden|meraklı çocuk;curious;curiosity: merak · curious (tuhaf);Set1 Thu
+59;diagram;n;diyagram, şema;draw a diagram|as shown in the diagram;şema çizmek|şemada gösterildiği gibi;diagram;;Set1 Thu
+60;giant;adj/n;dev, devasa · dev;a giant wave|a tech giant;dev dalga|teknoloji devi;giant;;Set1 Thu
+61;human;n;insan;human beings|human rights;insanlar|insan hakları;human;humanity: insanlık;Set1 Thu
+62;biology;n;biyoloji (bölümü);the biology department|study biology;biyoloji bölümü|biyoloji okumak;biology;biological: biyolojik;Set1 Thu
+63;conference;n;konferans, toplantı;attend a conference|a press conference;konferansa katılmak|basın toplantısı;conference;;Set1 Thu
+64;context;n;bağlam;in this context|out of context;bu bağlamda|bağlamından koparılmış;context;;Set1 Thu
+65;degree;n;derece · diploma;a university degree|to some degree;üniversite diploması|bir dereceye kadar;degree;degree (sıcaklık) derece;Set1 Thu
+66;device;n;cihaz, alet;an electronic device|mobile devices;elektronik cihaz|mobil cihazlar;device;;Set1 Thu
+67;drown;v;boğulmak;drown in the sea|drown your sorrows;denizde boğulmak|derdini (içkiyle) unutmaya çalışmak;drown;;Set1 Thu
+68;fetch;v;gidip getirmek;fetch sb from sth|fetch a ball;birini bir yerden alıp getirmek|topu getirmek;fetch;;Set1 Thu
+69;gather;v;toplamak · (fikir) bir araya getirmek;gather ideas|gather information;fikir toplamak|bilgi toplamak;gather;gathering: toplantı;Set1 Thu
+70;harm;n/v;zarar · zarar vermek;cause harm to sb|do more harm than good;birine zarar vermek|yararından çok zararı olmak;harm;harmful: zararlı · harmless: zararsız;Set1 Thu
+71;ashamed;adj;utanmış, mahcup;be ashamed of sth|feel ashamed;bir şeyden utanmak|utanç duymak;ashamed;shame: utanç;Set1 Thu
+72;tool;n;araç, alet;a useful tool|tools and equipment;kullanışlı bir araç|alet edevat;tool;;Set1 Thu
+73;weakness;n;zayıflık, zaaf;strengths and weaknesses|a weakness for sth;güçlü ve zayıf yönler|bir şeye zaafı olmak;weakness;weak: zayıf;Set1 Thu
+74;deduce;v;sonuç çıkarmak;deduce from sth|deduce that;bir şeyden sonuç çıkarmak|… sonucuna varmak;deduce;deduction: çıkarım;Set1 Thu
+75;length;n;uzunluk, boy;the length of sth|at length;bir şeyin uzunluğu|uzun uzun;length;lengthen: uzatmak;Set1 Fri
+76;species;n;tür (canlı);endangered species|a species of bird;nesli tükenmekte olan türler|bir kuş türü;species;;Set1 Fri
+77;status;n;statü, durum;social status|marital status;sosyal statü|medeni durum;status;status (sosyal medya) durum mesajı;Set1 Fri
+78;task;n;görev, iş;complete a task|a difficult task;bir görevi tamamlamak|zor bir iş;task;;Set1 Fri
+79;virus;n;virüs;catch a virus|a computer virus;virüs kapmak|bilgisayar virüsü;virus;viral: viral, hızla yayılan;Set1 Fri
+80;district;n;bölge, ilçe;a business district|a school district;iş bölgesi|okul bölgesi;district;;Set1 Fri
+81;level;n;seviye, düzey;a high level of|sea level;yüksek düzeyde|deniz seviyesi;level;;Set1 Fri
+82;nest;n;yuva (kuş);build a nest|leave the nest;yuva yapmak|evden ayrılmak;nest;;Set1 Fri
+83;objective;n/adj;amaç, hedef · nesnel;the main objective|an objective opinion;ana amaç|tarafsız görüş;objective;objectively: tarafsızca;Set1 Fri
+84;port;n;liman;a busy port|port city;işlek liman|liman şehri;port;port (bilgisayar) bağlantı noktası;Set1 Fri
+85;realise;v;fark etmek, anlamak · gerçekleştirmek;realise that|realise your dream;… olduğunu fark etmek|hayalini gerçekleştirmek;realise;;Set1 Fri
+86;yawn;v/n;esnemek · esneme;yawn loudly|stifle a yawn;yüksek sesle esnemek|esnemeyi bastırmak;yawn;;Set1 Fri
+87;absent;adj;yok, devamsız;be absent from school|absent-minded;okula gelmemek|dalgın;absent;absence: yokluk, devamsızlık;Set1 Fri
+88;alarm;n;alarm · endişe;set the alarm|a fire alarm;alarmı kurmak|yangın alarmı;alarm;alarming: endişe verici;Set1 Fri
+89;naughty;adj;yaramaz;a naughty child|naughty behaviour;yaramaz çocuk|yaramaz davranış;naughty;;Set1 Fri
+90;weird;adj;tuhaf, garip;a weird feeling|that's weird;tuhaf bir his|bu garip;weird;;Set1 Fri
+91;fluent;adj;akıcı;fluent in English|speak fluent Turkish;İngilizcede akıcı|akıcı Türkçe konuşmak;fluent;fluency: akıcılık;Set1 Fri
+92;knit;v;örmek;knit a scarf|knit sweaters;atkı örmek|kazak örmek;knit;knitting: örgü · close-knit: sıkı bağlı;Set1 Fri
+93;appear/disappear;v;görünmek, ortaya çıkmak / kaybolmak;appear on TV|disappear without a trace;televizyona çıkmak|iz bırakmadan kaybolmak;appear|disappear;appear (to be): gibi görünmek;Set2 Mon
+94;challenge;n/v;meydan okuma, zorluk · meydan okumak;face a challenge|a big challenge;bir zorlukla karşılaşmak|büyük bir zorluk;challenge;challenging: zorlayıcı;Set2 Mon
+95;contribute;v;(to) katkıda bulunmak;contribute to sth|contribute money;bir şeye katkıda bulunmak|para bağışlamak;contribute;contribution: katkı;Set2 Mon
+96;cover;v/n;örtmek, kaplamak · kapsamak · kapak;cover a topic|be covered in snow;bir konuyu kapsamak|karla kaplı olmak;cover;cover (şarkı) yeniden yorumlama;Set2 Mon
+97;demand;n/v;talep · talep etmek;in demand|meet the demand;rağbette|talebi karşılamak;demand;demanding: zahmetli, talepkâr;Set2 Mon
+98;plastic;n/adj;plastik;plastic bags|made of plastic;plastik poşetler|plastikten yapılmış;plastic;;Set2 Mon
+99;rose;n;gül;a red rose|a bunch of roses;kırmızı gül|bir demet gül;rose;rose: rise'ın geçmiş hali (yükseldi);Set2 Mon
+100;surface;n;yüzey;the surface of the water|on the surface;suyun yüzeyi|görünüşte;surface;;Set2 Mon
+101;tap;n;musluk;tap water|turn on the tap;musluk suyu|musluğu açmak;tap;tap (v): hafifçe vurmak · dokunmak (ekran);Set2 Mon
+102;valley;n;vadi;a deep valley|a river valley;derin bir vadi|nehir vadisi;valley;;Set2 Mon
+103;ocean;n;okyanus;the Atlantic Ocean|ocean waves;Atlas Okyanusu|okyanus dalgaları;ocean;;Set2 Mon
+104;wind;n;rüzgâr;a strong wind|wind power;kuvvetli rüzgâr|rüzgâr enerjisi;wind;wind (v, /waɪnd/): kurmak, dolanmak;Set2 Mon
+105;ugly;adj;çirkin;an ugly building|turn ugly;çirkin bir bina|çirkinleşmek (durum);ugly;;Set2 Mon
+106;breath;n;nefes;take a deep breath|out of breath;derin nefes almak|nefes nefese;breath;breathe (v): nefes almak;Set2 Mon
+107;disgusting;adj;iğrenç;a disgusting smell|absolutely disgusting;iğrenç bir koku|tamamen iğrenç;disgusting;disgust: tiksinti;Set2 Mon
+108;grocery;n;bakkal, market;a grocery store|grocery shopping;bakkal / market|market alışverişi;grocery;groceries: yiyecek alışverişi;Set2 Mon
+109;handkerchief;n;mendil;a cotton handkerchief|use a handkerchief;pamuklu mendil|mendil kullanmak;handkerchief;;Set2 Mon
+110;destroy;v;yok etmek, tahrip etmek;destroy a building|be completely destroyed;bir binayı yıkmak|tamamen yok olmak;destroy;destruction: yıkım;Set2 Tue
+111;industry;n;sanayi, endüstri;the film industry|heavy industry;film endüstrisi|ağır sanayi;industry;industrial: endüstriyel;Set2 Tue
+112;melt;v;erimek;ice melts|melt in your mouth;buz erir|ağızda dağılmak;melt;;Set2 Tue
+113;unpleasant/pleasant;adj;tatsız, hoş olmayan / hoş;an unpleasant smell|a pleasant surprise;kötü bir koku|hoş bir sürpriz;unpleasant|pleasant;pleasure: zevk;Set2 Tue
+114;pull;v;çekmek;pull the door|pull sb's leg;kapıyı çekmek|birine şaka yapmak;pull;pull over: kenara çekmek;Set2 Tue
+115;annual;adj;yıllık;an annual event|annual income;yıllık etkinlik|yıllık gelir;annual;annually: yıllık olarak;Set2 Tue
+116;deep/shallow;adj;derin / sığ;deep water|a shallow river;derin su|sığ bir nehir;deep|shallow;shallow (kişi): yüzeysel;Set2 Tue
+117;global;adj;küresel;global warming|a global problem;küresel ısınma|küresel bir sorun;global;globe: dünya, küre;Set2 Tue
+118;likely/unlikely;adj;muhtemel / pek olası olmayan;be likely to do sth|it's unlikely that;muhtemelen bir şey yapmak|… pek olası değil;likely|unlikely;likelihood: olasılık;Set2 Tue
+119;force;n/v;güç, kuvvet · zorlamak;force sb to do sth|the police force;birini bir şey yapmaya zorlamak|polis teşkilatı;force;by force: zorla;Set2 Tue
+120;adopt;v;evlat edinmek · benimsemek;adopt a child|adopt a new approach;çocuk evlat edinmek|yeni bir yaklaşım benimsemek;adopt;adoption: evlat edinme;Set2 Tue
+121;avoid;v;kaçınmak;avoid doing sth|avoid mistakes;bir şey yapmaktan kaçınmak|hatalardan kaçınmak;avoid;;Set2 Tue
+122;bomb;n/v;bomba · bombalamak;a bomb exploded|bomb an exam;bir bomba patladı|sınavı çok kötü geçmek (argo);bomb;;Set2 Tue
+123;recycle;v;geri dönüştürmek;recycle plastic|recycled paper;plastiği geri dönüştürmek|geri dönüşümlü kâğıt;recycle;recycling: geri dönüşüm;Set2 Tue
+124;stereotype;n;klişe, kalıp yargı;a gender stereotype|break stereotypes;cinsiyet kalıp yargısı|kalıp yargıları yıkmak;stereotype;stereotypical: klişe;Set2 Tue
+125;handwriting;n;el yazısı;neat handwriting|messy handwriting;düzgün el yazısı|dağınık el yazısı;handwriting;;Set2 Tue
+126;inn;n;han, küçük otel;stay at an inn|a country inn;handa kalmak|kır oteli;inn;;Set2 Tue
+127;outbreak;n;salgın, patlak verme;an outbreak of flu|the outbreak of war;grip salgını|savaşın patlak vermesi;outbreak;break out: patlak vermek;Set2 Tue
+128;rise;n/v;artış · yükselmek;a rise in prices|the sun rises;fiyatlarda artış|güneş doğar;rise;give rise to: yol açmak;Set2 Wed
+129;separate;adj/v;ayrı · ayırmak;separate rooms|separate A from B;ayrı odalar|A'yı B'den ayırmak;separate;separation: ayrılık;Set2 Wed
+130;academic;adj;akademik;academic success|an academic year;akademik başarı|öğretim yılı;academic;;Set2 Wed
+131;audience;n;seyirci, dinleyici, izleyici kitlesi;a large audience|target audience;kalabalık izleyici|hedef kitle;audience;;Set2 Wed
+132;basic;adj;temel, basit;basic needs|basic knowledge;temel ihtiyaçlar|temel bilgi;basic;basically: temelde;Set2 Wed
+133;allow;v;izin vermek;allow sb to do sth|be not allowed;birinin bir şey yapmasına izin vermek|yasak olmak;allow;allowance: harçlık;Set2 Wed
+134;argue;v;tartışmak · savunmak;argue with sb|argue that;biriyle tartışmak|… diye savunmak;argue;argument: tartışma · argüman;Set2 Wed
+135;damage;n/v;hasar · zarar vermek;cause damage to sth|be badly damaged;bir şeye hasar vermek|ağır hasar görmek;damage;;Set2 Wed
+136;expect;v;beklemek, ummak;expect sb to do sth|as expected;birinden bir şey yapmasını beklemek|beklendiği gibi;expect;expectation: beklenti;Set2 Wed
+137;supply;n/v;arz, tedarik · sağlamak;supply sb with sth|in short supply;birine bir şey sağlamak|kıt;supply;supplies: malzemeler;Set2 Wed
+138;portrait;n;portre;paint a portrait|a self-portrait;portre yapmak|otoportre;portrait;portrait mode: dikey mod;Set2 Wed
+139;praise;n/v;övgü · övmek;praise sb for sth|high praise;birini bir şey için övmek|büyük övgü;praise;;Set2 Wed
+140;pray;v;dua etmek;pray for sb|pray to God;biri için dua etmek|Tanrı'ya dua etmek;pray;prayer: dua;Set2 Wed
+141;autonomy;n;özerklik, bağımsızlık;learner autonomy|have autonomy;öğrenen özerkliği|özerkliğe sahip olmak;autonomy;autonomous: özerk;Set2 Wed
+142;ceiling;n;tavan;a high ceiling|hit the ceiling;yüksek tavan|tepesi atmak;ceiling;;Set2 Wed
+143;precaution;n;önlem, tedbir;take precautions|as a precaution;önlem almak|tedbir olarak;precaution;;Set2 Wed
+144;resource;n;kaynak (doğal, maddi);natural resources|online resources;doğal kaynaklar|çevrim içi kaynaklar;resource;resourceful: becerikli;Set2 Wed
+145;source;n;kaynak (bilgi), köken;a source of information|a reliable source;bir bilgi kaynağı|güvenilir kaynak;source;;Set2 Wed
+146;cave;n;mağara;a dark cave|cave paintings;karanlık mağara|mağara resimleri;cave;;Set2 Thu
+147;cotton;n;pamuk;cotton shirt|100% cotton;pamuklu gömlek|yüzde yüz pamuk;cotton;;Set2 Thu
+148;forest;n;orman;a tropical forest|forest fire;tropik orman|orman yangını;forest;;Set2 Thu
+149;fuel/gas;n;yakıt / benzin, gaz;fossil fuels|run out of gas;fosil yakıtlar|benzini bitmek;fuel|gas;;Set2 Thu
+150;highway;n;otoyol;a busy highway|drive on the highway;yoğun otoyol|otoyolda araba sürmek;highway;;Set2 Thu
+151;heat;n/v;ısı, sıcaklık · ısıtmak;the heat of the sun|heat up food;güneşin sıcaklığı|yemeği ısıtmak;heat;heater: ısıtıcı;Set2 Thu
+152;leak;v/n;sızmak, akıtmak · sızıntı;a gas leak|leak information;gaz kaçağı|bilgi sızdırmak;leak;;Set2 Thu
+153;provide;v;sağlamak;provide sb with sth|provide support;birine bir şey sağlamak|destek sağlamak;provide;provided that: … şartıyla;Set2 Thu
+154;ship;n/v;gemi · göndermek, kargolamak;a cargo ship|ship products;kargo gemisi|ürünleri göndermek;ship;shipping: kargo;Set2 Thu
+155;method;n;yöntem;a teaching method|a method of payment;öğretim yöntemi|ödeme yöntemi;method;;Set2 Thu
+156;store;n/v;mağaza · depolamak, saklamak;a department store|store data;büyük mağaza|veri saklamak;store;storage: depolama;Set2 Thu
+157;wrap;v;sarmak, paketlemek;wrap a present|wrap up;hediye paketlemek|toparlamak, bitirmek;wrap;wrapper: ambalaj;Set2 Thu
+158;agency;n;ajans, kurum;a travel agency|a government agency;seyahat acentesi|devlet kurumu;agency;agent: ajan, temsilci;Set2 Thu
+159;discount;n;indirim;get a discount|a student discount;indirim almak|öğrenci indirimi;discount;;Set2 Thu
+160;elegant;adj;zarif, şık;an elegant dress|an elegant solution;şık bir elbise|zarif bir çözüm;elegant;elegance: zarafet;Set2 Thu
+161;essential;adj;gerekli, temel, vazgeçilmez;essential for sth|it is essential that;bir şey için çok gerekli|… olması şart;essential;essentials: temel ihtiyaçlar;Set2 Thu
+162;nasty;adj;kötü, iğrenç · kaba;a nasty smell|be nasty to sb;iğrenç bir koku|birine kötü davranmak;nasty;;Set2 Thu
+163;reasonable;adj;makul, mantıklı;a reasonable price|a reasonable explanation;makul fiyat|mantıklı açıklama;reasonable;reason: neden;Set2 Thu
+164;insect;n;böcek;insect bites|a small insect;böcek ısırıkları|küçük bir böcek;insect;;Set2 Fri
+165;nation;n;ulus, millet;the whole nation|developing nations;tüm ulus|gelişmekte olan ülkeler;nation;national: ulusal;Set2 Fri
+166;natural;adj;doğal;natural resources|natural disaster;doğal kaynaklar|doğal afet;natural;naturally: doğal olarak;Set2 Fri
+167;percent;n;yüzde;ten percent|a high percentage;yüzde on|yüksek bir yüzde;percent;;Set2 Fri
+168;planet;n;gezegen;save the planet|planet Earth;gezegeni kurtarmak|Dünya gezegeni;planet;;Set2 Fri
+169;accurate/inaccurate;adj;doğru, kesin / yanlış, hatalı;accurate information|an inaccurate report;doğru bilgi|hatalı rapor;accurate|inaccurate;accuracy: doğruluk;Set2 Fri
+170;alternative;n/adj;seçenek, alternatif;an alternative to sth|have no alternative;bir şeye alternatif|başka seçeneği olmamak;alternative;;Set2 Fri
+171;friendship;n;arkadaşlık, dostluk;a close friendship|form a friendship;yakın dostluk|arkadaşlık kurmak;friendship;;Set2 Fri
+172;hunger;n;açlık;die of hunger|world hunger;açlıktan ölmek|dünyadaki açlık;hunger;hungry: aç;Set2 Fri
+173;certificate;n;sertifika, belge;a birth certificate|get a certificate;doğum belgesi|sertifika almak;certificate;;Set2 Fri
+174;chapter;n;bölüm (kitap);the first chapter|a new chapter in my life;ilk bölüm|hayatımda yeni bir sayfa;chapter;;Set2 Fri
+175;cue;n;ipucu, işaret;a visual cue|take your cue from sb;görsel ipucu|birini örnek almak;cue;;Set2 Fri
+176;solar;adj;güneşe ait, güneş;solar energy|solar panels;güneş enerjisi|güneş panelleri;solar;solar system: güneş sistemi;Set2 Fri
+177;base;n/v;temel, taban · üs · dayandırmak;be based on sth|a military base;bir şeye dayanmak|askerî üs;base;basic: temel;Set2 Fri
+178;reception;n;resepsiyon · karşılama · davet;the hotel reception|a wedding reception;otel resepsiyonu|düğün yemeği / davet;reception;receive: almak;Set2 Fri
+179;drug;n;ilaç · uyuşturucu;take drugs|drug addiction;uyuşturucu kullanmak|uyuşturucu bağımlılığı;drug;drugstore: eczane;Set2 Fri
+180;attempt;n/v;girişim, deneme · denemek;attempt to do sth|make an attempt;bir şey yapmaya çalışmak|bir girişimde bulunmak;attempt;;Set3 Mon
+181;behave;v;davranmak;behave yourself|behave badly;uslu durmak|kötü davranmak;behave;behaviour: davranış;Set3 Mon
+182;benefit;n/v;fayda, yarar · yararlanmak;benefit from sth|the benefits of sth;bir şeyden yararlanmak|bir şeyin faydaları;benefit;beneficial: yararlı;Set3 Mon
+183;builder;n;inşaatçı, yapıcı;a house builder|a team builder;ev inşaatçısı|takım ruhu oluşturan kişi;builder;build: inşa etmek;Set3 Mon
+184;connect;v;bağlamak, bağlanmak;connect to the internet|connect A with B;internete bağlanmak|A ile B'yi ilişkilendirmek;connect;connection: bağlantı;Set3 Mon
+185;essay;n;kompozisyon, deneme;write an essay|an essay on sth;kompozisyon yazmak|bir konu üzerine deneme;essay;;Set3 Mon
+186;height;n;yükseklik, boy;average height|be afraid of heights;ortalama boy|yükseklik korkusu olmak;height;high: yüksek;Set3 Mon
+187;network;n;ağ, şebeke;a social network|a computer network;sosyal ağ|bilgisayar ağı;network;networking: çevre edinme;Set3 Mon
+188;period;n;dönem, süre · (AmE) nokta;a period of time|a trial period;bir süre|deneme süresi;period;period: âdet dönemi;Set3 Mon
+189;quality;n;kalite, nitelik;high quality|quality of life;yüksek kalite|yaşam kalitesi;quality;quality (kişi) özellik;Set3 Mon
+190;suggest;v;önermek · ima etmek;suggest doing sth|suggest that;bir şey yapmayı önermek|… diye önermek / ima etmek;suggest;suggestion: öneri;Set3 Mon
+191;airlines;n;havayolu (şirketi);a budget airline|airline tickets;ucuz havayolu|uçak biletleri;airlines;;Set3 Mon
+192;condition;n;durum, koşul · şart;in good condition|weather conditions;iyi durumda|hava koşulları;condition;on condition that: … şartıyla;Set3 Mon
+193;vowel/consonant;n;ünlü / ünsüz (harf);a long vowel|a silent consonant;uzun ünlü|okunmayan ünsüz;vowel|consonant;;Set3 Mon
+194;distance;n;mesafe, uzaklık;a long distance|in the distance;uzun mesafe|uzakta;distance;distant: uzak;Set3 Mon
+195;lie;v/n;yalan söylemek · uzanmak · yalan;tell a lie|lie down;yalan söylemek|uzanmak;lie;liar: yalancı (lie-lay-lain: uzanmak);Set3 Mon
+196;squeeze;v/n;sıkmak · sıkıştırmak;squeeze a lemon|squeeze into sth;limon sıkmak|bir yere sıkışarak girmek;squeeze;;Set3 Mon
+197;trick;n/v;oyun, hile · numara · kandırmak;play a trick on sb|trick sb into doing sth;birine oyun oynamak|birini kandırıp bir şey yaptırmak;trick;tricky: zor, çetrefilli;Set3 Mon
+198;accent;n;aksan, şive · vurgu;a strong accent|a British accent;belirgin bir aksan|İngiliz aksanı;accent;;Set3 Mon
+199;brilliant;adj;parlak, harika · çok zeki;a brilliant idea|a brilliant student;harika bir fikir|çok zeki öğrenci;brilliant;;Set3 Mon
+200;consider/reconsider;v;düşünmek, göz önüne almak / yeniden düşünmek;consider doing sth|reconsider a decision;bir şey yapmayı düşünmek|bir kararı yeniden düşünmek;consider|reconsider;considerate: düşünceli;Set3 Tue
+201;increase/decrease;v/n;artmak, artış / azalmak, azalış;an increase in sth|decrease by 10%;bir şeyde artış|%10 azalmak;increase|decrease;;Set3 Tue
+202;expand;v;genişlemek, büyümek;expand a business|expand your knowledge;işi büyütmek|bilgini genişletmek;expand;expansion: genişleme;Set3 Tue
+203;notice;v/n;fark etmek · duyuru · ihbar;notice a change|at short notice;bir değişikliği fark etmek|kısa süre önce haber verilerek;notice;noticeable: fark edilir;Set3 Tue
+204;pollution;n;kirlilik;air pollution|reduce pollution;hava kirliliği|kirliliği azaltmak;pollution;pollute: kirletmek;Set3 Tue
+205;rail;n;ray · demiryolu;travel by rail|a rail network;trenle seyahat etmek|demiryolu ağı;rail;railway: demiryolu;Set3 Tue
+206;tax;n;vergi;pay tax|tax-free;vergi ödemek|vergisiz;tax;;Set3 Tue
+207;theatre;n;tiyatro;go to the theatre|a theatre play;tiyatroya gitmek|tiyatro oyunu;theatre;;Set3 Tue
+208;urban/rural;adj;kentsel / kırsal;urban areas|rural life;kentsel bölgeler|kırsal yaşam;urban|rural;;Set3 Tue
+209;violent;adj;şiddet içeren;violent crime|a violent storm;şiddet suçu|şiddetli fırtına;violent;violence: şiddet;Set3 Tue
+210;figure;n/v;rakam · şekil · figür · anlamak;sales figures|figure out;satış rakamları|çözmek, anlamak;figure;public figure: tanınmış kişi;Set3 Tue
+211;goal;n;gol · amaç, hedef;score a goal|achieve a goal;gol atmak|bir hedefe ulaşmak;goal;;Set3 Tue
+212;goods;n;mal, eşya;consumer goods|stolen goods;tüketim malları|çalıntı mallar;goods;;Set3 Tue
+213;layout;n;düzen, yerleşim;the layout of a page|the layout of a house;sayfa düzeni|evin yerleşimi;layout;;Set3 Tue
+214;purpose;n;amaç;the purpose of sth|on purpose;bir şeyin amacı|bilerek, kasten;purpose;;Set3 Tue
+215;chaos;n;kaos, kargaşa;cause chaos|total chaos;kargaşaya yol açmak|tam bir kaos;chaos;chaotic: kaotik;Set3 Tue
+216;civilization/civilisation;n;medeniyet, uygarlık;ancient civilizations|Western civilization;antik uygarlıklar|Batı medeniyeti;civilization|civilisation;;Set3 Tue
+217;courage;n;cesaret;have the courage to do sth|show courage;bir şey yapmaya cesareti olmak|cesaret göstermek;courage;courageous: cesur · encourage: cesaretlendirmek;Set3 Tue
+218;curriculum;n;müfredat;the school curriculum|on the curriculum;okul müfredatı|müfredatta;curriculum;;Set3 Tue
+219;cushion;n;minder, yastık;a soft cushion|sit on a cushion;yumuşak minder|minderde oturmak;cushion;;Set3 Tue
+220;prove;v;kanıtlamak;prove that|prove sb wrong;… olduğunu kanıtlamak|birinin haksız olduğunu kanıtlamak;prove;proof: kanıt;Set3 Wed
+221;require;v;gerektirmek;require sb to do sth|be required for sth;birinden bir şey yapmasını istemek|bir şey için gerekli olmak;require;requirement: gereklilik;Set3 Wed
+222;runner;n;koşucu;a long-distance runner|a fast runner;uzun mesafe koşucusu|hızlı koşucu;runner;runner-up: ikinci;Set3 Wed
+223;set;v;(sofrayı) kurmak · ayarlamak;set the table|set an alarm;sofrayı kurmak|alarm kurmak;set;set a goal: hedef koymak;Set3 Wed
+224;value;n/v;değer · değer vermek;the value of sth|value sb's opinion;bir şeyin değeri|birinin fikrine değer vermek;value;valuable: değerli;Set3 Wed
+225;fair/unfair;adj;adil / adaletsiz;a fair decision|it's unfair;adil bir karar|bu haksızlık;fair|unfair;fair (n): fuar;Set3 Wed
+226;later;adv;daha sonra;see you later|later on;sonra görüşürüz|daha sonra;later;;Set3 Wed
+227;overall;adj/adv;genel, toplam · genel olarak;the overall result|overall, …;genel sonuç|genel olarak, …;overall;;Set3 Wed
+228;apart;adv;ayrı, aralıklı;live apart|apart from;ayrı yaşamak|… dışında, … bir yana;apart;fall apart: dağılmak;Set3 Wed
+229;since;prep/conj;-den beri · çünkü;since 2020|since then;2020'den beri|o zamandan beri;since;;Set3 Wed
+230;section;n;bölüm, kısım;the first section|a section of sth;ilk bölüm|bir şeyin bir kısmı;section;;Set3 Wed
+231;significant/insignificant;adj;önemli, anlamlı / önemsiz;a significant change|an insignificant detail;önemli bir değişiklik|önemsiz bir ayrıntı;significant|insignificant;significance: önem;Set3 Wed
+232;speed;n;hız;at high speed|speed limit;yüksek hızda|hız sınırı;speed;speed up: hızlanmak;Set3 Wed
+233;system;n;sistem;the education system|a system of sth;eğitim sistemi|bir şey sistemi;system;systematic: sistemli;Set3 Wed
+234;transport/transportation;n;ulaşım, taşıma;public transport|means of transportation;toplu taşıma|ulaşım aracı;transport|transportation;;Set3 Wed
+235;deaf;adj;sağır;go deaf|deaf and dumb;sağırlaşmak|sağır ve dilsiz;deaf;turn a deaf ear: duymazdan gelmek;Set3 Wed
+236;deadline;n;son teslim tarihi;meet a deadline|miss a deadline;zamanında teslim etmek|teslim tarihini kaçırmak;deadline;;Set3 Wed
+237;empire;n;imparatorluk;the Ottoman Empire|build an empire;Osmanlı İmparatorluğu|imparatorluk kurmak;empire;;Set3 Wed
+238;enemy;n;düşman;make enemies|a common enemy;düşman kazanmak|ortak düşman;enemy;;Set3 Wed
+239;era;n;çağ, dönem;a new era|the digital era;yeni bir çağ|dijital çağ;era;;Set3 Wed
+240;aggressive;adj;saldırgan;aggressive behaviour|become aggressive;saldırgan davranış|saldırganlaşmak;aggressive;aggression: saldırganlık;Set3 Thu
+241;anger;n;öfke;feel anger|in anger;öfke duymak|öfkeyle;anger;angry: kızgın;Set3 Thu
+242;architecture;n;mimari;modern architecture|study architecture;modern mimari|mimarlık okumak;architecture;architect: mimar;Set3 Thu
+243;baggage;n;bagaj;baggage claim|excess baggage;bagaj alım yeri|fazla bagaj;baggage;emotional baggage: duygusal yük;Set3 Thu
+244;blank;adj/n;boş · boşluk;a blank page|fill in the blanks;boş sayfa|boşlukları doldurmak;blank;my mind went blank: kafam durdu;Set3 Thu
+245;cure;n/v;tedavi, çare · iyileştirmek;a cure for sth|cure a disease;bir şeyin çaresi|bir hastalığı tedavi etmek;cure;;Set3 Thu
+246;deal;phr v;(with) ilgilenmek, başa çıkmak;deal with a problem|a good deal;bir sorunla ilgilenmek|iyi bir anlaşma / pazarlık;deal;a great deal of: çok miktarda;Set3 Thu
+247;obey;v;itaat etmek, uymak;obey the rules|obey orders;kurallara uymak|emirlere uymak;obey;obedient: itaatkâr;Set3 Thu
+248;fail;v;başarısız olmak · (sınavdan) kalmak;fail an exam|fail to do sth;sınavdan kalmak|bir şeyi yapamamak;fail;failure: başarısızlık;Set3 Thu
+249;fix;v;tamir etmek · sabitlemek;fix a problem|fix a date;bir sorunu çözmek|tarih belirlemek;fix;;Set3 Thu
+250;vehicle;n;araç, taşıt;a motor vehicle|electric vehicles;motorlu taşıt|elektrikli araçlar;vehicle;;Set3 Thu
+251;narrow;adj;dar;a narrow street|a narrow escape;dar bir sokak|kıl payı kurtuluş;narrow;narrow down: daraltmak;Set3 Thu
+252;severe;adj;şiddetli, ciddi (ağrı/hastalık);severe pain|a severe illness;şiddetli ağrı|ağır bir hastalık;severe;severe (kişi) sert;Set3 Thu
+253;arrival;n;varış;on arrival|arrival time;varışta|varış saati;arrival;arrive: varmak;Set3 Thu
+254;consume;v;tüketmek;consume energy|consume food;enerji tüketmek|yiyecek tüketmek;consume;consumer: tüketici · consumption: tüketim;Set3 Thu
+255;fee;n;ücret;a tuition fee|an entrance fee;okul ücreti|giriş ücreti;fee;;Set3 Thu
+256;format;n;biçim, format;in digital format|the format of the exam;dijital formatta|sınavın formatı;format;;Set3 Thu
+257;lorry;n;kamyon (BrE);a lorry driver|a heavy lorry;kamyon şoförü|ağır kamyon;lorry;;Set3 Thu
+258;pedestrian;n;yaya;a pedestrian crossing|pedestrian zone;yaya geçidi|yaya bölgesi;pedestrian;;Set3 Thu
+259;principal;n/adj;müdür · ana, başlıca;the school principal|the principal reason;okul müdürü|başlıca neden;principal;;Set3 Thu
+260;liar;n;yalancı;a terrible liar|call sb a liar;berbat bir yalancı|birine yalancı demek;liar;lie: yalan;Set3 Thu
+261;destination;n;varış yeri, hedef;a tourist destination|reach your destination;turistik yer|varış noktasına ulaşmak;destination;;Set3 Fri
+262;economy;n;ekonomi;a strong economy|the global economy;güçlü ekonomi|küresel ekonomi;economy;economical: ekonomik, tasarruflu;Set3 Fri
+263;efficient/inefficient;adj;verimli / verimsiz;an efficient system|energy-efficient;verimli sistem|enerji tasarruflu;efficient|inefficient;efficiency: verimlilik;Set3 Fri
+264;emergency;n;acil durum;in an emergency|emergency exit;acil durumda|acil çıkış;emergency;;Set3 Fri
+265;equipment;n;ekipman, donanım;sports equipment|a piece of equipment;spor malzemesi|bir alet;equipment;;Set3 Fri
+266;focus;v/n;(on) odaklanmak · odak;focus on sth|the focus of attention;bir şeye odaklanmak|ilgi odağı;focus;;Set3 Fri
+267;identify;v;tanımlamak, teşhis etmek, belirlemek;identify the problem|identify with sb;sorunu belirlemek|biriyle özdeşleşmek;identify;identity: kimlik;Set3 Fri
+268;punish;v;cezalandırmak;punish sb for sth|be severely punished;birini bir şey için cezalandırmak|ağır cezalandırılmak;punish;punishment: ceza;Set3 Fri
+269;push;v;itmek;push the door|push sb to do sth;kapıyı itmek|birini bir şey yapmaya zorlamak;push;;Set3 Fri
+270;solution;n;çözüm;find a solution|a solution to sth;çözüm bulmak|bir şeye çözüm;solution;solve: çözmek;Set3 Fri
+271;defend;v;savunmak;defend yourself|defend your rights;kendini savunmak|haklarını savunmak;defend;defence: savunma;Set3 Fri
+272;deliver;v;teslim etmek · (konuşma) yapmak;deliver a package|deliver a speech;paket teslim etmek|konuşma yapmak;deliver;delivery: teslimat;Set3 Fri
+273;forgive;v;affetmek;forgive sb for sth|forgive and forget;birini bir şey için affetmek|affet ve unut;forgive;forgiveness: af;Set3 Fri
+274;insert;v;sokmak, takmak (kart);insert your card|insert a coin;kartını takmak|bozuk para atmak;insert;;Set3 Fri
+275;keep;v;tutmak · saklamak · devam etmek;keep a secret|keep doing sth;sır saklamak|bir şeye devam etmek;keep;keep up with: yetişmek;Set3 Fri
+276;strength;n;güç, kuvvet · güçlü yön;physical strength|strengths and weaknesses;fiziksel güç|güçlü ve zayıf yönler;strength;strong: güçlü;Set3 Fri
+277;site;n;yer, alan · site;a building site|a website;inşaat alanı|web sitesi;site;;Set3 Fri
+278;truck;n;kamyon;a truck driver|a delivery truck;kamyon şoförü|teslimat kamyoneti;truck;;Set3 Fri
+279;undergraduate;n;lisans öğrencisi;an undergraduate student|undergraduate courses;lisans öğrencisi|lisans dersleri;undergraduate;graduate: mezun;Set3 Fri
+280;zone;n;bölge;a time zone|a danger zone;saat dilimi|tehlikeli bölge;zone;;Set3 Fri
+281;prime;adj;asal (sayı) · başlıca;a prime number|prime minister;asal sayı|başbakan;prime;prime time: en çok izlenen saatler;Set3 Fri
+282;underwater;adj/adv;su altı · su altında;underwater photography|swim underwater;su altı fotoğrafçılığı|su altında yüzmek;underwater;;Set3 Fri|Set4 Mon
+283;anti;prep/prefix;karşıtı, -e karşı;anti-war|anti-social;savaş karşıtı|asosyal;anti;;Set3 Fri|Set4 Mon
+284;explore;v;keşfetmek, araştırmak;explore the city|explore an idea;şehri gezip keşfetmek|bir fikri incelemek;explore;explorer: kâşif;Set4 Mon
+285;greet;v;selamlamak, karşılamak;greet sb warmly|greet guests;birini sıcak karşılamak|misafirleri karşılamak;greet;greeting: selamlama;Set4 Mon
+286;highlight;v/n;vurgulamak · öne çıkan an;highlight a problem|the highlight of the day;bir sorunu vurgulamak|günün en güzel anı;highlight;highlighter: fosforlu kalem;Set4 Mon
+287;knowledge;n;bilgi;general knowledge|to my knowledge;genel kültür|bildiğim kadarıyla;knowledge;know: bilmek;Set4 Mon
+288;lack;n/v;eksiklik · yoksun olmak;a lack of sth|lack confidence;bir şeyin eksikliği|özgüvenden yoksun olmak;lack;;Set4 Mon
+289;original;adj;orijinal, ilk · özgün;the original version|an original idea;orijinal versiyon|özgün bir fikir;original;originally: aslında, başta;Set4 Mon
+290;accept;v;kabul etmek;accept an offer|accept responsibility;bir teklifi kabul etmek|sorumluluğu kabul etmek;accept;acceptable: kabul edilebilir;Set4 Mon
+291;advert;n;reklam;a TV advert|put an advert in sth;televizyon reklamı|bir yere ilan vermek;advert;advertise: reklam yapmak;Set4 Mon
+292;attract;v;çekmek, cezbetmek;attract attention|attract tourists;dikkat çekmek|turist çekmek;attract;attractive: çekici;Set4 Mon
+293;belongings;n;eşyalar, kişisel eşyalar;personal belongings|pack your belongings;kişisel eşyalar|eşyalarını toplamak;belongings;belong to: -e ait olmak;Set4 Mon
+294;total;adj/n;toplam · tamamen;a total of|in total;toplam|toplamda;total;totally: tamamen;Set4 Mon
+295;announce;v;duyurmak, ilan etmek;announce a decision|announce that;bir kararı duyurmak|… diye duyurmak;announce;announcement: duyuru;Set4 Mon
+296;bargain;n/v;kelepir, kapış · pazarlık etmek;a real bargain|bargain with sb;tam bir kelepir|biriyle pazarlık etmek;bargain;;Set4 Mon
+297;concentrate;v;(on) yoğunlaşmak, konsantre olmak;concentrate on sth|find it hard to concentrate;bir şeye odaklanmak|konsantre olmakta zorlanmak;concentrate;concentration: konsantrasyon;Set4 Mon
+298;conflict;n;çatışma, anlaşmazlık;a conflict between A and B|avoid conflict;A ile B arasındaki çatışma|çatışmadan kaçınmak;conflict;;Set4 Mon
+299;pregnant;adj;hamile;be pregnant with sb|get pregnant;birine hamile olmak|hamile kalmak;pregnant;pregnancy: hamilelik;Set4 Mon
+300;roof;n;çatı;on the roof|a roof over your head;çatıda|başını sokacak bir yer;roof;;Set4 Mon
+301;root;n;kök;the root of the problem|take root;sorunun kökü|kök salmak;root;;Set4 Mon
+302;frequent;adj;sık, sık sık olan;a frequent visitor|frequent flights;sık gelen ziyaretçi|sık seferler;frequent;frequently: sık sık · frequency: sıklık;Set4 Mon
+303;link;n/v;bağlantı · bağlamak;a link between A and B|click on the link;A ile B arasındaki bağlantı|bağlantıya tıklamak;link;;Set4 Tue
+304;prevent;v;önlemek, engellemek;prevent sb from doing sth|prevent accidents;birinin bir şey yapmasını engellemek|kazaları önlemek;prevent;prevention: önleme;Set4 Tue
+305;receive;v;almak, teslim almak;receive a message|receive an award;mesaj almak|ödül almak;receive;receipt: makbuz;Set4 Tue
+306;refuse;v;reddetmek;refuse to do sth|refuse an offer;bir şey yapmayı reddetmek|bir teklifi reddetmek;refuse;refusal: ret;Set4 Tue
+307;replace;v;yerine koymak, değiştirmek;replace A with B|be replaced by sth;A'yı B ile değiştirmek|bir şeyle yer değiştirmek;replace;replacement: yedek, yerine gelen;Set4 Tue
+308;circle;n;daire, çember;draw a circle|a circle of friends;daire çizmek|arkadaş çevresi;circle;;Set4 Tue
+309;convince;v;ikna etmek;convince sb to do sth|be convinced that;birini bir şey yapmaya ikna etmek|… olduğuna inanmak;convince;convincing: inandırıcı;Set4 Tue
+310;discover;v;keşfetmek, bulmak;discover a new planet|discover that;yeni bir gezegen keşfetmek|… olduğunu fark etmek;discover;discovery: keşif;Set4 Tue
+311;interact;v;(with) etkileşim kurmak;interact with others|interact online;başkalarıyla etkileşim kurmak|çevrim içi etkileşmek;interact;interaction: etkileşim · interactive: etkileşimli;Set4 Tue
+312;interrupt;v;sözünü kesmek, kesintiye uğratmak;interrupt sb|sorry to interrupt;birinin sözünü kesmek|böldüğüm için özür dilerim;interrupt;interruption: kesinti;Set4 Tue
+313;determine;v;belirlemek · karar vermek;determine the cause|be determined to do sth;nedeni belirlemek|bir şeyi yapmaya kararlı olmak;determine;determination: kararlılık;Set4 Tue
+314;disappoint;v;hayal kırıklığına uğratmak;disappoint sb|be disappointed with sth;birini hayal kırıklığına uğratmak|bir şeyden hayal kırıklığına uğramak;disappoint;disappointment: hayal kırıklığı;Set4 Tue
+315;fold;v;katlamak;fold a shirt|fold your arms;gömlek katlamak|kollarını kavuşturmak;fold;folder: klasör;Set4 Tue
+316;hide;v;saklamak, saklanmak;hide from sb|hide sth from sb;birinden saklanmak|bir şeyi birinden saklamak;hide;hide-and-seek: saklambaç;Set4 Tue
+317;suicide;n;intihar;commit suicide|suicide prevention;intihar etmek|intiharı önleme;suicide;;Set4 Tue
+318;tribe;n;kabile;an ancient tribe|tribe members;eski bir kabile|kabile üyeleri;tribe;;Set4 Tue
+319;wheel;n;tekerlek · direksiyon;a steering wheel|behind the wheel;direksiyon|direksiyonda;wheel;;Set4 Tue
+320;respond;v;cevap vermek · tepki vermek;respond to a question|respond quickly;bir soruya cevap vermek|hızla tepki vermek;respond;response: cevap, tepki;Set4 Wed
+321;shake;v;sallamak, titremek;shake hands|shake your head;tokalaşmak|başını iki yana sallamak (hayır);shake;;Set4 Wed
+322;spread;v/n;yaymak, yayılmak · yayılma;spread quickly|the spread of disease;hızla yayılmak|hastalığın yayılması;spread;;Set4 Wed
+323;summary;n;özet;write a summary|in summary;özet yazmak|özetle;summary;summarize: özetlemek;Set4 Wed
+324;tendency;n;eğilim;have a tendency to do sth|a growing tendency;bir şey yapma eğiliminde olmak|artan eğilim;tendency;tend to: -me eğiliminde olmak;Set4 Wed
+325;respect;n/v;saygı · saygı duymak;show respect for sb|earn respect;birine saygı göstermek|saygı kazanmak;respect;respectful: saygılı · in this respect: bu açıdan;Set4 Wed
+326;treat;v/n;davranmak · tedavi etmek · ısmarlamak;treat sb badly|treat a patient;birine kötü davranmak|hastayı tedavi etmek;treat;treatment: tedavi;Set4 Wed
+327;anniversary;n;yıl dönümü;a wedding anniversary|celebrate an anniversary;evlilik yıl dönümü|yıl dönümünü kutlamak;anniversary;;Set4 Wed
+328;attitude;n;tutum, tavır;a positive attitude|attitude towards sth;olumlu tutum|bir şeye karşı tavır;attitude;;Set4 Wed
+329;custom;n;gelenek, âdet;local customs|a strange custom;yerel âdetler|tuhaf bir gelenek;custom;customs: gümrük;Set4 Wed
+330;organisation;n;kuruluş, örgüt · düzen;a charity organisation|good organisation;hayır kurumu|iyi düzen;organisation;organise: düzenlemek;Set4 Wed
+331;shave;v;tıraş olmak;shave your beard|a close shave;sakalını tıraş etmek|kıl payı kurtuluş;shave;;Set4 Wed
+332;study;v/n;çalışmak, okumak · çalışma;study for an exam|a recent study;sınava çalışmak|yeni bir araştırma;study;;Set4 Wed
+333;train;v/n;eğitmek, antrenman yapmak · tren;train for a race|catch a train;yarış için antrenman yapmak|trene yetişmek;train;training: eğitim;Set4 Wed
+334;adolescent;n/adj;ergen;adolescent behaviour|during adolescence;ergen davranışı|ergenlik döneminde;adolescent;;Set4 Wed
+335;cognitive;adj;bilişsel;cognitive skills|cognitive development;bilişsel beceriler|bilişsel gelişim;cognitive;;Set4 Wed
+336;compact;adj;kompakt, küçük ve derli toplu;a compact car|compact design;küçük araba|kompakt tasarım;compact;;Set4 Wed
+337;exhausted;adj;bitkin, çok yorgun;feel exhausted|exhausted from work;bitkin hissetmek|işten yorgun düşmüş;exhausted;exhausting: yorucu;Set4 Wed
+338;tip;n/v;uç · bahşiş · ipucu · bahşiş vermek;leave a tip|useful tips;bahşiş bırakmak|yararlı ipuçları;tip;on the tip of my tongue: dilimin ucunda;Set4 Thu
+339;event;n;olay, etkinlik;a social event|in the event of;sosyal etkinlik|… durumunda;event;;Set4 Thu
+340;generation;n;nesil, kuşak;the younger generation|for generations;genç nesil|nesillerdir;generation;generate: üretmek;Set4 Thu
+341;historic/historical;adj;tarihî, önemli / tarihsel;a historic moment|historical events;tarihî an|tarihsel olaylar;historic|historical;;Set4 Thu
+342;locally;adv;yerel olarak, yakında;locally grown|buy locally;yerel olarak yetiştirilmiş|yerel üreticiden almak;locally;local: yerel;Set4 Thu
+343;dishonest/honest;adj;sahtekâr / dürüst;a dishonest answer|to be honest;dürüst olmayan bir cevap|açıkçası;dishonest|honest;honesty: dürüstlük;Set4 Thu
+344;neighbour;n;komşu;next-door neighbour|a friendly neighbour;yan komşu|cana yakın komşu;neighbour;neighbourhood: mahalle;Set4 Thu
+345;podcast;n;podcast;listen to a podcast|host a podcast;podcast dinlemek|podcast sunmak;podcast;;Set4 Thu
+346;recipe;n;yemek tarifi;follow a recipe|a recipe for disaster;tarifi uygulamak|felakete davetiye;recipe;;Set4 Thu
+347;screen;n;ekran;a computer screen|screen time;bilgisayar ekranı|ekran süresi;screen;screen (v): taramak · göstermek;Set4 Thu
+348;bucket;n;kova;a bucket of water|bucket list;bir kova su|ölmeden yapılacaklar listesi;bucket;;Set4 Thu
+349;cuisine;n;mutfak (yemek kültürü);Turkish cuisine|local cuisine;Türk mutfağı|yerel mutfak;cuisine;;Set4 Thu
+350;god/goddess;n;tanrı / tanrıça;believe in God|a Greek goddess;Tanrı'ya inanmak|Yunan tanrıçası;god|goddess;;Set4 Thu
+351;heaven;n;cennet;go to heaven|heaven on earth;cennete gitmek|yeryüzü cenneti;heaven;;Set4 Thu
+352;hole;n;delik, çukur;dig a hole|a hole in sth;çukur kazmak|bir şeydeki delik;hole;;Set4 Thu
+353;oral;adj;sözlü;an oral exam|oral presentation;sözlü sınav|sözlü sunum;oral;oral (tıp) ağız yoluyla;Set4 Thu
+354;situated;adj;(in/on/by) konumlanmış, bulunan;be situated in the city centre|situated by the sea;şehir merkezinde bulunmak|deniz kenarında;situated;situation: durum;Set4 Thu
+355;backwards;adv;geriye doğru;walk backwards|backwards and forwards;geri geri yürümek|ileri geri;backwards;;Set4 Thu
+356;margin;n;kenar boşluğu · marj, fark;in the margin|by a narrow margin;kenar boşluğunda|kıl payı farkla;margin;;Set4 Fri
+357;occasion;n;vesile, durum, özel gün;on special occasions|on this occasion;özel günlerde|bu vesileyle;occasion;occasionally: ara sıra;Set4 Fri
+358;term;n;terim · dönem;technical terms|in terms of;teknik terimler|… açısından;term;terminology: terminoloji;Set4 Fri
+359;public;adj/n;kamu, halk · halka açık;the general public|public transport;halk|toplu taşıma;public;in public: herkesin önünde;Set4 Fri
+360;obvious;adj;açık, belli;an obvious mistake|it's obvious that;apaçık bir hata|… olduğu açık;obvious;obviously: belli ki;Set4 Fri
+361;sense;n/v;his, duyu · anlam · sezmek;a sense of humour|make sense;mizah anlayışı|mantıklı olmak;sense;sensible: mantıklı · sensitive: hassas;Set4 Fri
+362;shape;n/v;şekil · biçimlendirmek;in good shape|shape the future;formda|geleceği şekillendirmek;shape;;Set4 Fri
+363;incorrect/correct;adj;yanlış / doğru;an incorrect answer|the correct answer;yanlış cevap|doğru cevap;incorrect|correct;correct (v): düzeltmek;Set4 Fri
+364;exact;adj;tam, kesin;the exact time|to be exact;tam saat|tam olarak söylemek gerekirse;exact;exactly: tam olarak;Set4 Fri
+365;softly;adv;yumuşakça, yavaşça;speak softly|softly spoken;yavaşça konuşmak|yumuşak sesli;softly;soft: yumuşak;Set4 Fri
+366;hut;n;kulübe;a wooden hut|a mountain hut;ahşap kulübe|dağ evi;hut;;Set4 Fri
+367;mystery;n;gizem, sır;solve a mystery|it's a mystery;bir gizemi çözmek|bu bir muamma;mystery;mysterious: gizemli;Set4 Fri
+368;pants;n;pantolon (AmE) · külot (BrE);a pair of pants|wear pants;bir pantolon|pantolon giymek;pants;;Set4 Fri
+369;path;n;patika, yol;a narrow path|career path;dar patika|kariyer yolu;path;;Set4 Fri
+370;pill;n;hap;take a pill|sleeping pills;hap almak|uyku hapları;pill;;Set4 Fri
+371;somehow;adv;bir şekilde, nasılsa;somehow manage to do sth|somehow or other;bir şekilde bir şeyi başarmak|öyle ya da böyle;somehow;;Set4 Fri
+372;sex;n;cinsiyet · cinsel ilişki;people of both sexes|sex education;her iki cinsiyetten insanlar|cinsel eğitim;sex;sexual: cinsel;Set4 Fri|Set5 Tue
+373;shortly;adv;birazdan, kısa süre içinde;shortly after sth|I'll be back shortly;bir şeyden kısa süre sonra|birazdan dönerim;shortly;;Set4 Fri|Set5 Tue
+374;addition;n;ekleme, ilave · toplama;in addition to sth|a new addition;bir şeye ek olarak|yeni bir üye / ek;addition;add: eklemek;Set5 Mon
+375;ban;n/v;yasak · yasaklamak;a ban on sth|ban sb from doing sth;bir şeye yasak|birinin bir şey yapmasını yasaklamak;ban;;Set5 Mon
+376;bleed;v;kanamak;bleed heavily|my nose is bleeding;çok kanamak|burnum kanıyor;bleed;blood: kan;Set5 Mon
+377;contain;v;içermek;contain sugar|contain information;şeker içermek|bilgi içermek;contain;container: kap, konteyner;Set5 Mon
+378;flavour;n;tat, aroma;a strong flavour|ice cream flavours;güçlü bir tat|dondurma çeşitleri;flavour;;Set5 Mon
+379;legal/illegal;adj;yasal / yasa dışı;legal age|illegal parking;yasal yaş|kural dışı park;legal|illegal;;Set5 Mon
+380;leisure;n;boş zaman;leisure time|leisure activities;boş zaman|boş zaman etkinlikleri;leisure;;Set5 Mon
+381;nutrient;n;besin maddesi;essential nutrients|rich in nutrients;temel besinler|besin değeri yüksek;nutrient;nutrition: beslenme;Set5 Mon
+382;opportunity;n;fırsat;have the opportunity to do sth|miss an opportunity;bir şey yapma fırsatı olmak|fırsatı kaçırmak;opportunity;;Set5 Mon
+383;pressure;n;baskı;under pressure|put pressure on sb;baskı altında|birine baskı yapmak;pressure;blood pressure: tansiyon;Set5 Mon
+384;mostly;adv;çoğunlukla;mostly used for sth|mostly young people;çoğunlukla bir şey için kullanılan|çoğunlukla gençler;mostly;;Set5 Mon
+385;accuse;v;suçlamak;accuse sb of sth|be accused of stealing;birini bir şeyle suçlamak|hırsızlıkla suçlanmak;accuse;accusation: suçlama;Set5 Mon
+386;act;v/n;davranmak, harekete geçmek · rol yapmak · eylem;act quickly|act in a film;hızla harekete geçmek|bir filmde oynamak;act;action: eylem;Set5 Mon
+387;blame;v/n;suçlamak · suç;blame sb for sth|take the blame;bir şey için birini suçlamak|suçu üstlenmek;blame;;Set5 Mon
+388;cancel;v;iptal etmek;cancel a meeting|cancel an order;toplantıyı iptal etmek|siparişi iptal etmek;cancel;cancellation: iptal;Set5 Mon
+389;underwear;n;iç çamaşırı;clean underwear|thermal underwear;temiz iç çamaşırı|termal iç çamaşırı;underwear;;Set5 Mon
+390;vandal;n;vandal, kamu malına zarar veren;vandals damaged the bus stop|an act of vandalism;vandallar durağa zarar verdi|vandalizm eylemi;vandal;vandalize: tahrip etmek;Set5 Mon
+391;mind;n/v;zihin, akıl · aldırmak;change your mind|never mind;fikrini değiştirmek|boş ver;mind;Do you mind if…?: … sakıncası var mı?;Set5 Mon
+392;involve;v;içermek, kapsamak · dahil etmek;be involved in sth|involve risk;bir şeye karışmak / dahil olmak|risk içermek;involve;involvement: katılım;Set5 Tue
+393;lead;v/n;yönetmek, önderlik etmek · yol açmak;lead to sth|lead a team;bir şeye yol açmak|bir takımı yönetmek;lead;leader: lider;Set5 Tue
+394;limit;n/v;sınır · sınırlamak;speed limit|limit sth to sth;hız sınırı|bir şeyi bir şeyle sınırlamak;limit;limitation: sınırlama;Set5 Tue
+395;manage;v;yönetmek · başarmak, becermek;manage a team|manage to do sth;bir ekibi yönetmek|bir şeyi yapmayı başarmak;manage;manager: yönetici;Set5 Tue
+396;predict;v;tahmin etmek, öngörmek;predict the future|it is predicted that;geleceği tahmin etmek|… tahmin ediliyor;predict;prediction: tahmin;Set5 Tue
+397;irresponsible/responsible;adj;sorumsuz / sorumlu;be responsible for sth|irresponsible behaviour;bir şeyden sorumlu olmak|sorumsuz davranış;irresponsible|responsible;responsibility: sorumluluk;Set5 Tue
+398;series;n;dizi, seri;a TV series|a series of events;televizyon dizisi|bir dizi olay;series;;Set5 Tue
+399;unnecessary/necessary;adj;gereksiz / gerekli;unnecessary details|if necessary;gereksiz ayrıntılar|gerekirse;unnecessary|necessary;necessity: gereklilik;Set5 Tue
+400;doubt;n/v;şüphe · şüphe etmek;no doubt|doubt that;şüphesiz|… olduğundan şüphe etmek;doubt;doubtful: şüpheli;Set5 Tue
+401;fascinate;v;büyülemek, çok ilgisini çekmek;be fascinated by sth|fascinate sb;bir şeye hayran kalmak|birini büyülemek;fascinate;fascinating: büyüleyici;Set5 Tue
+402;depend;v;(on) -e bağlı olmak, güvenmek;depend on sb/sth|it depends;birine/bir şeye bağlı olmak|duruma bağlı;depend;dependent: bağımlı;Set5 Tue
+403;explode;v;patlamak;a bomb exploded|explode with anger;bir bomba patladı|öfkeden patlamak;explode;explosion: patlama;Set5 Tue
+404;poison;n/v;zehir · zehirlemek;food poisoning|poison sb;gıda zehirlenmesi|birini zehirlemek;poison;poisonous: zehirli;Set5 Tue
+405;preferable;adj;tercih edilir, daha iyi;preferable to sth|it is preferable to do sth;bir şeye tercih edilir|bir şey yapmak daha iyidir;preferable;prefer: tercih etmek;Set5 Tue
+406;request;n/v;rica, istek · rica etmek;make a request|request sth from sb;bir ricada bulunmak|birinden bir şey istemek;request;;Set5 Tue
+407;junior;adj/n;alt düzey, genç, kıdemsiz;a junior doctor|junior high school;asistan doktor|ortaokul;junior;senior: kıdemli;Set5 Tue
+408;keen;adj;hevesli, istekli;be keen on sth|be keen to do sth;bir şeye meraklı olmak|bir şey yapmaya hevesli olmak;keen;;Set5 Tue
+409;raise;v/n;kaldırmak · yetiştirmek · toplamak · zam;raise your hand|raise money;elini kaldırmak|para toplamak;raise;raise children: çocuk büyütmek;Set5 Wed
+410;reach;v;ulaşmak, varmak · uzanmak;reach a decision|reach for sth;bir karara varmak|bir şeye uzanmak;reach;out of reach: ulaşılamaz;Set5 Wed
+411;recommend;v;tavsiye etmek;recommend sth to sb|highly recommend;birine bir şeyi tavsiye etmek|şiddetle tavsiye etmek;recommend;recommendation: tavsiye;Set5 Wed
+412;remove;v;kaldırmak, çıkarmak;remove sth from sth|remove a stain;bir şeyi bir yerden kaldırmak|lekeyi çıkarmak;remove;removal: kaldırma;Set5 Wed
+413;report;n/v;rapor · haber vermek, bildirmek;write a report|report a crime;rapor yazmak|bir suçu bildirmek;report;reporter: muhabir;Set5 Wed
+414;loss;n;kayıp;weight loss|a loss of sth;kilo kaybı|bir şeyin kaybı;loss;lose: kaybetmek;Set5 Wed
+415;participate;v;katılmak;participate in sth|actively participate;bir şeye katılmak|etkin şekilde katılmak;participate;participant: katılımcı;Set5 Wed
+416;perform;v;gerçekleştirmek · sahnede oynamak;perform a task|perform on stage;bir görevi yerine getirmek|sahnede performans göstermek;perform;performance: performans;Set5 Wed
+417;persuade;v;ikna etmek;persuade sb to do sth|be persuaded;birini bir şey yapmaya ikna etmek|ikna olmak;persuade;persuasive: ikna edici;Set5 Wed
+418;reduce;v;azaltmak;reduce costs|reduce the risk of sth;maliyeti azaltmak|bir şeyin riskini azaltmak;reduce;reduction: azalma;Set5 Wed
+419;addiction;n;bağımlılık;drug addiction|internet addiction;uyuşturucu bağımlılığı|internet bağımlılığı;addiction;addicted: bağımlı;Set5 Wed
+420;basin;n;lavabo, leğen · havza;wash your hands in the basin|a river basin;ellerini lavaboda yıkamak|nehir havzası;basin;;Set5 Wed
+421;cheek;n;yanak;kiss sb on the cheek|rosy cheeks;birini yanağından öpmek|pembe yanaklar;cheek;cheeky: arsız, şımarık;Set5 Wed
+422;cloud;n;bulut;dark clouds|cloud storage;kara bulutlar|bulut depolama;cloud;cloudy: bulutlu;Set5 Wed
+423;clue;n;ipucu;a clue to sth|have no clue;bir şeye dair ipucu|hiçbir fikri olmamak;clue;;Set5 Wed
+424;optimistic;adj;iyimser;optimistic about sth|remain optimistic;bir şey hakkında iyimser|iyimserliğini korumak;optimistic;optimism: iyimserlik;Set5 Wed
+425;organic;adj;organik;organic food|organic farming;organik gıda|organik tarım;organic;;Set5 Wed
+426;suffer;v;acı çekmek · (from) muzdarip olmak;suffer from a disease|suffer a loss;bir hastalıktan muzdarip olmak|kayba uğramak;suffer;suffering: ıstırap;Set5 Thu
+427;support;v/n;desteklemek · destek;support sb|financial support;birini desteklemek|maddi destek;support;supportive: destekleyici;Set5 Thu
+428;variety;n;çeşitlilik, çeşit;a wide variety of sth|for a variety of reasons;çok çeşitli şeyler|çeşitli nedenlerle;variety;various: çeşitli;Set5 Thu
+429;weigh;v;tartmak · ağırlığında olmak;weigh 60 kilos|weigh up the options;60 kilo gelmek|seçenekleri tartmak;weigh;weight: ağırlık;Set5 Thu
+430;amount;n;miktar;a large amount of sth|amount to sth;büyük miktarda bir şey|bir miktara ulaşmak;amount;;Set5 Thu
+431;register;v/n;kaydolmak · kayıt;register for a course|register a complaint;bir derse kaydolmak|şikâyette bulunmak;register;registration: kayıt;Set5 Thu
+432;sign;n/v;işaret, tabela · imzalamak;a road sign|sign a contract;yol tabelası|sözleşme imzalamak;sign;signature: imza · sign up: kaydolmak;Set5 Thu
+433;emotion;n;duygu;express your emotions|mixed emotions;duygularını ifade etmek|karışık duygular;emotion;emotional: duygusal;Set5 Thu
+434;fat;n/adj;yağ · şişman;low in fat|get fat;az yağlı|şişmanlamak;fat;;Set5 Thu
+435;crop;n;ürün, mahsul, ekin;grow crops|a good crop;ürün yetiştirmek|bol mahsul;crop;crop (v): kırpmak (fotoğraf);Set5 Thu
+436;envelope;n;zarf;seal an envelope|a brown envelope;zarfı kapatmak|kahverengi zarf;envelope;;Set5 Thu
+437;gap;n;boşluk, açık, fark;fill the gap|the gap between rich and poor;boşluğu doldurmak|zengin ve fakir arasındaki uçurum;gap;gap year: ara yıl;Set5 Thu
+438;pandemic;n;pandemi, küresel salgın;during the pandemic|a global pandemic;pandemi sırasında|küresel salgın;pandemic;;Set5 Thu
+439;pesticide;n;tarım ilacı, böcek ilacı;use pesticides|pesticide-free;tarım ilacı kullanmak|ilaçsız;pesticide;;Set5 Thu
+440;pessimistic;adj;kötümser;pessimistic about sth|a pessimistic view;bir şey hakkında kötümser|kötümser bakış;pessimistic;pessimism: kötümserlik;Set5 Thu
+441;plain;adj/n;sade, düz · açık · ova;plain clothes|plain English;sade kıyafet|anlaşılır İngilizce;plain;plain yoghurt: sade yoğurt;Set5 Thu
+442;average;adj/n;ortalama;on average|above average;ortalamada|ortalamanın üstünde;average;;Set5 Fri
+443;basket;n;sepet;a shopping basket|a basket of fruit;alışveriş sepeti|bir sepet meyve;basket;basketball: basketbol;Set5 Fri
+444;bottom;n;dip, alt;at the bottom of sth|from the bottom of my heart;bir şeyin dibinde|kalbimin derinliklerinden;bottom;bottom (vücut) popo;Set5 Fri
+445;confidence;n;özgüven · güven;self-confidence|have confidence in sb;özgüven|birine güvenmek;confidence;confident: kendinden emin;Set5 Fri
+446;ingredient;n;malzeme, bileşen;the main ingredient|fresh ingredients;ana malzeme|taze malzemeler;ingredient;;Set5 Fri
+447;freedom;n;özgürlük;freedom of speech|the freedom to do sth;ifade özgürlüğü|bir şey yapma özgürlüğü;freedom;free: özgür;Set5 Fri
+448;memory;n;hafıza · anı;have a good memory|childhood memories;hafızası iyi olmak|çocukluk anıları;memory;memorize: ezberlemek;Set5 Fri
+449;philosophy;n;felsefe;the philosophy of sth|a philosophy of life;bir şeyin felsefesi|yaşam felsefesi;philosophy;philosopher: filozof;Set5 Fri
+450;topic;n;konu;discuss a topic|change the topic;bir konuyu tartışmak|konuyu değiştirmek;topic;;Set5 Fri
+451;quiet;adj;sessiz, sakin;keep quiet|a quiet place;sessiz olmak|sakin bir yer;quiet;quite (karıştırma): oldukça;Set5 Fri
+452;pin;n;(PIN) şifre · iğne;enter your PIN code|a safety pin;şifreni girmek|çengelli iğne;pin;pin (v): iğneyle tutturmak · sabitlemek;Set5 Fri
+453;receipt;n;fiş, makbuz;keep the receipt|ask for a receipt;fişi saklamak|fiş istemek;receipt;;Set5 Fri
+454;saucer;n;fincan tabağı;a cup and saucer|flying saucer;fincan ve tabağı|uçan daire;saucer;;Set5 Fri
+455;scenery;n;manzara · dekor;beautiful scenery|a change of scenery;güzel manzara|ortam değişikliği;scenery;scene: sahne;Set5 Fri
+456;thumb;n;başparmak;thumbs up|rule of thumb;başparmak yukarı (onay)|genel kural;thumb;;Set5 Fri
+457;indoors;adv;içeride, kapalı alanda;stay indoors|indoor activities;evde kalmak|kapalı alan etkinlikleri;indoors;outdoors: açık havada;Set5 Fri
+458;imagination;n;hayal gücü;use your imagination|a lack of imagination;hayal gücünü kullanmak|hayal gücü eksikliği;imagination;imagine: hayal etmek;Set6 Mon
+459;publish;v;yayımlamak;publish a book|be published online;kitap yayımlamak|çevrim içi yayımlanmak;publish;publisher: yayıncı;Set6 Mon
+460;pump;n/v;pompa · pompalamak;a water pump|pump up a tyre;su pompası|lastiği şişirmek;pump;pumped (argo): heyecanlı;Set6 Mon
+461;relation;n;ilişki, bağ · akraba;the relation between A and B|international relations;A ile B arasındaki ilişki|uluslararası ilişkiler;relation;relative: akraba;Set6 Mon
+462;statement;n;açıklama, beyan · ifade;make a statement|bank statement;açıklama yapmak|banka hesap özeti;statement;state: belirtmek;Set6 Mon
+463;calculate;v;hesaplamak;calculate the cost|calculate that;maliyeti hesaplamak|… diye hesaplamak;calculate;calculator: hesap makinesi;Set6 Mon
+464;influence;n/v;etki · etkilemek;have an influence on sb/sth|influence sb's decision;birine/bir şeye etkisi olmak|birinin kararını etkilemek;influence;influencer: fenomen;Set6 Mon
+465;install;v;kurmak, yüklemek;install an app|install a heater;uygulama yüklemek|ısıtıcı kurmak;install;installation: kurulum;Set6 Mon
+466;note;n/v;not · not almak · fark etmek;take notes|note that;not almak|… olduğuna dikkat et;note;notebook: defter;Set6 Mon
+467;produce;v/n;üretmek · ürün (tarım);produce food|fresh produce;yiyecek üretmek|taze sebze meyve;produce;product: ürün · production: üretim;Set6 Mon
+468;knock;v/n;(kapıyı) çalmak · vurmak;knock on the door|knock sb down;kapıyı çalmak|birine çarpıp yere düşürmek;knock;knock out: nakavt etmek;Set6 Mon
+469;lower;v/adj;indirmek, düşürmek · daha alçak;lower the price|lower your voice;fiyatı düşürmek|sesini alçaltmak;lower;;Set6 Mon
+470;pour;v;dökmek, akıtmak · (yağmur) bardaktan boşanmak;pour water into a glass|it's pouring;bardağa su dökmek|sağanak yağıyor;pour;;Set6 Mon
+471;quit;v;bırakmak, vazgeçmek;quit smoking|quit your job;sigarayı bırakmak|işini bırakmak;quit;;Set6 Mon
+472;slip;v/n;kaymak · kayma · küçük kâğıt;slip on the ice|a slip of paper;buzda kaymak|bir kâğıt parçası;slip;slip of the tongue: dil sürçmesi;Set6 Mon
+473;official;adj/n;resmî · yetkili;an official document|a government official;resmî belge|devlet yetkilisi;official;officially: resmen;Set6 Mon
+474;race;n/v;yarış · ırk · yarışmak;win a race|the human race;yarış kazanmak|insan ırkı;race;racism: ırkçılık;Set6 Mon
+475;run out of;phr v;tükenmek, bitmek;run out of time|run out of money;vakti tükenmek|parası bitmek;run out of;;Set6 Mon
+476;stick;v/n;yapıştırmak · batırmak · çubuk;stick sth on sth|stick to the plan;bir şeyi bir yere yapıştırmak|plana sadık kalmak;stick;sticker: çıkartma;Set6 Tue
+477;translate;v;çevirmek, tercüme etmek;translate sth into English|be translated from Turkish;bir şeyi İngilizceye çevirmek|Türkçeden çevrilmek;translate;translation: çeviri;Set6 Tue
+478;view;n/v;manzara · görüş · görmek, değerlendirmek;a beautiful view|in my view;güzel manzara|bana göre;view;point of view: bakış açısı;Set6 Tue
+479;battery;n;pil, batarya;the battery is low|charge the battery;şarj azaldı|bataryayı şarj etmek;battery;;Set6 Tue
+480;detail;n;ayrıntı;in detail|pay attention to detail;ayrıntılı olarak|ayrıntılara dikkat etmek;detail;detailed: ayrıntılı;Set6 Tue
+481;serve;v;hizmet etmek · servis yapmak;serve food|serve customers;yemek servis etmek|müşterilere hizmet vermek;serve;service: hizmet;Set6 Tue
+482;succeed;v;başarmak, başarılı olmak;succeed in doing sth|succeed in life;bir şeyi başarmak|hayatta başarılı olmak;succeed;success: başarı;Set6 Tue
+483;wish;v/n;dilemek · keşke · dilek;make a wish|I wish I could;dilek tutmak|keşke yapabilsem;wish;best wishes: en iyi dileklerimle;Set6 Tue
+484;charity;n;hayır kurumu · yardım;a charity organisation|raise money for charity;hayır kurumu|hayır için para toplamak;charity;;Set6 Tue
+485;colleague;n;iş arkadaşı, meslektaş;a close colleague|work with colleagues;yakın iş arkadaşı|meslektaşlarla çalışmak;colleague;;Set6 Tue
+486;smell;n/v;koku · kokmak · koklamak;a strong smell|smell good;güçlü bir koku|güzel kokmak;smell;;Set6 Tue
+487;wave;n/v;dalga · el sallamak;wave goodbye|a heat wave;el sallayarak vedalaşmak|sıcak hava dalgası;wave;;Set6 Tue
+488;ancestor;n;ata, cet;our ancestors|a common ancestor;atalarımız|ortak ata;ancestor;;Set6 Tue
+489;ceremony;n;tören;a wedding ceremony|an opening ceremony;düğün töreni|açılış töreni;ceremony;;Set6 Tue
+490;coin;n;madenî para;a gold coin|toss a coin;altın para|yazı tura atmak;coin;;Set6 Tue
+491;kindness;n;nezaket, iyilik;an act of kindness|show kindness to sb;bir iyilik|birine nezaket göstermek;kindness;kind: nazik;Set6 Tue
+492;mining;n;madencilik;coal mining|a mining company;kömür madenciliği|maden şirketi;mining;mine: maden;Set6 Tue
+493;stone;n;taş;a stone wall|kill two birds with one stone;taş duvar|bir taşla iki kuş vurmak;stone;;Set6 Tue
+494;document;n/v;belge · belgelemek;an official document|document sth;resmî belge|bir şeyi belgelemek;document;documentary: belgesel;Set6 Wed
+495;draft;n/v;taslak · taslak hazırlamak;a first draft|draft a letter;ilk taslak|mektup taslağı hazırlamak;draft;;Set6 Wed
+496;function;n/v;işlev · çalışmak;the function of sth|function properly;bir şeyin işlevi|düzgün çalışmak;function;;Set6 Wed
+497;northern;adj;kuzey(e ait);northern Europe|the northern part;Kuzey Avrupa|kuzey kısmı;northern;;Set6 Wed
+498;eastern;adj;doğu(ya ait);eastern Turkey|Eastern culture;Doğu Türkiye|Doğu kültürü;eastern;;Set6 Wed
+499;western;adj;batı(ya ait);western countries|a western;Batı ülkeleri|kovboy filmi;western;;Set6 Wed
+500;southern;adj;güney(e ait);southern Spain|the southern hemisphere;Güney İspanya|güney yarımküre;southern;;Set6 Wed
+501;rug;n;kilim, küçük halı;a Persian rug|pull the rug out from under sb;İran halısı|birinin ayağının altından halıyı çekmek;rug;;Set6 Wed
+502;error;n;hata;make an error|human error;hata yapmak|insan hatası;error;;Set6 Wed
+503;ink;n;mürekkep;in ink|ink cartridge;mürekkeple|mürekkep kartuşu;ink;;Set6 Wed
+504;item;n;madde, öğe, parça;an item on the list|news item;listedeki bir madde|haber;item;;Set6 Wed
+505;lecture;n/v;ders, konferans · ders vermek;give a lecture|attend a lecture;ders/konferans vermek|derse katılmak;lecture;lecturer: öğretim görevlisi;Set6 Wed
+506;bold;adj;cesur, atak · kalın (yazı);a bold decision|in bold;cesur bir karar|kalın harfle;bold;;Set6 Wed
+507;epidemic;n;salgın;a flu epidemic|an epidemic of sth;grip salgını|bir şey salgını;epidemic;;Set6 Wed
+508;handicap;n;engel · dezavantaj;a physical handicap|be a handicap;fiziksel engel|bir dezavantaj olmak;handicap;handicapped: engelli (eski kullanım);Set6 Wed
+509;pot;n;tencere · saksı · çömlek;a pot of tea|a plant pot;bir demlik çay|saksı;pot;;Set6 Wed
+510;rhythm;n;ritim;a sense of rhythm|the rhythm of life;ritim duygusu|hayatın ritmi;rhythm;;Set6 Wed
+511;sculpture;n;heykel;a bronze sculpture|modern sculpture;bronz heykel|modern heykel sanatı;sculpture;sculptor: heykeltıraş;Set6 Wed
+512;skin;n;deri, cilt;dry skin|skin care;kuru cilt|cilt bakımı;skin;;Set6 Thu
+513;tablet;n;tablet · hap;take a tablet|use a tablet;hap almak|tablet kullanmak;tablet;;Set6 Thu
+514;theme;n;tema, konu;the main theme|a theme park;ana tema|eğlence parkı;theme;;Set6 Thu
+515;artificial;adj;yapay;artificial intelligence|artificial flowers;yapay zekâ|yapay çiçekler;artificial;;Set6 Thu
+516;elder;n/adj;yaşça büyük · yaşlı;respect your elders|my elder brother;büyüklerine saygı göstermek|ağabeyim;elder;elderly: yaşlı;Set6 Thu
+517;assess;v;değerlendirmek (performans);assess sb's performance|assess the situation;birinin performansını değerlendirmek|durumu değerlendirmek;assess;assessment: değerlendirme;Set6 Thu
+518;assume;v;varsaymak, sanmak;assume that|let's assume;… olduğunu varsaymak|varsayalım;assume;assumption: varsayım;Set6 Thu
+519;block;n/v;blok · engellemek;a block of flats|block the road;apartman bloğu|yolu kapatmak;block;;Set6 Thu
+520;burst;v/n;patlamak · (into tears) birden ağlamaya başlamak;burst into tears|a burst pipe;gözyaşlarına boğulmak|patlak boru;burst;burst into laughter: kahkahayı basmak;Set6 Thu
+521;button;n;düğme;press a button|sew on a button;düğmeye basmak|düğme dikmek;button;;Set6 Thu
+522;soap;n;sabun;a bar of soap|soap and water;kalıp sabun|sabun ve su;soap;soap opera: pembe dizi;Set6 Thu
+523;symptom;n;belirti;symptoms of a disease|show symptoms;bir hastalığın belirtileri|belirti göstermek;symptom;;Set6 Thu
+524;therapy;n;terapi, tedavi;go to therapy|physical therapy;terapiye gitmek|fizik tedavi;therapy;therapist: terapist;Set6 Thu
+525;tunnel;n;tünel;go through a tunnel|light at the end of the tunnel;tünelden geçmek|tünelin ucundaki ışık;tunnel;;Set6 Thu
+526;van;n;minibüs, kamyonet;a delivery van|drive a van;teslimat kamyoneti|minibüs sürmek;van;;Set6 Thu
+527;unforgettable;adj;unutulmaz;an unforgettable experience|an unforgettable night;unutulmaz bir deneyim|unutulmaz bir gece;unforgettable;;Set6 Thu
+528;seem;v;gibi görünmek;seem to be|it seems that;gibi görünmek|görünüşe göre;seem;;Set6 Thu
+529;medical;adj;tıbbi;medical treatment|medical school;tıbbi tedavi|tıp fakültesi;medical;;Set6 Fri
+530;realistic;adj;gerçekçi;a realistic goal|be realistic;gerçekçi bir hedef|gerçekçi olmak;realistic;reality: gerçeklik;Set6 Fri
+531;invisible;adj;görünmez;invisible to the eye|an invisible man;gözle görülmez|görünmez adam;invisible;;Set6 Fri
+532;sub;n/prefix;alt-, yedek (oyuncu) · sandviç;a sub on the bench|subway;yedek oyuncu|metro (AmE);sub;subtitle: altyazı;Set6 Fri
+533;assign;v;görevlendirmek, vermek, atamak;assign a task to sb|be assigned to a group;birine görev vermek|bir gruba atanmak;assign;assignment: ödev;Set6 Fri
+534;digest;v;sindirmek;digest food|digest information;yiyeceği sindirmek|bilgiyi özümsemek;digest;digestion: sindirim;Set6 Fri
+535;fasten;v;bağlamak, takmak;fasten your seat belt|fasten a button;emniyet kemerini takmak|düğmeyi iliklemek;fasten;;Set6 Fri
+536;find out;phr v;öğrenmek, bulmak;find out the truth|find out about sth;gerçeği öğrenmek|bir şey hakkında bilgi edinmek;find out;;Set6 Fri
+537;float;v;yüzmek (suyun üstünde), süzülmek;float on water|float in the air;suyun üstünde durmak|havada süzülmek;float;;Set6 Fri
+538;inject;v;enjekte etmek, iğne yapmak;inject a drug|inject money into sth;ilaç enjekte etmek|bir şeye para yatırmak;inject;injection: iğne;Set6 Fri
+539;yard;n;avlu, bahçe · yarda;in the back yard|a school yard;arka bahçede|okul bahçesi;yard;;Set6 Fri
+540;digital;adj;dijital;digital devices|the digital age;dijital cihazlar|dijital çağ;digital;;Set6 Fri
+541;facial;adj;yüze ait;facial expression|facial hair;yüz ifadesi|yüz kılları;facial;face: yüz;Set6 Fri
+542;heading;n;başlık;a chapter heading|under the heading;bölüm başlığı|… başlığı altında;heading;;Set6 Fri
+543;precise;adj;kesin, tam, net;precise information|to be precise;kesin bilgi|tam olarak söylemek gerekirse;precise;precisely: tam olarak;Set6 Fri
+544;cattle;n;sığır, büyükbaş hayvan;raise cattle|a herd of cattle;sığır yetiştirmek|sığır sürüsü;cattle;;Set6 Fri|Set7 Mon
+545;hell;n;cehennem;go to hell|a living hell;cehenneme git|yaşayan cehennem;hell;;Set6 Fri|Set7 Mon
+546;comment;n/v;yorum · yorum yapmak;make a comment|comment on sth;yorum yapmak|bir şey hakkında yorumda bulunmak;comment;;Set7 Mon
+547;establish;v;kurmak, oluşturmak;establish a company|establish a relationship;şirket kurmak|ilişki kurmak;establish;establishment: kuruluş;Set7 Mon
+548;favour;n;iyilik · destek;do sb a favour|in favour of sth;birine iyilik yapmak|bir şeyden yana;favour;favourite: en sevilen;Set7 Mon
+549;mention;v;bahsetmek;mention sth to sb|not to mention;birine bir şeyden bahsetmek|… bir yana;mention;;Set7 Mon
+550;profit;n;kâr;make a profit|non-profit;kâr etmek|kâr amacı gütmeyen;profit;profitable: kârlı;Set7 Mon
+551;army;n;ordu;join the army|an army of sth;orduya katılmak|bir ordu dolusu;army;;Set7 Mon
+552;bacteria;n;bakteri;harmful bacteria|kill bacteria;zararlı bakteriler|bakteri öldürmek;bacteria;;Set7 Mon
+553;brand;n;marka;a famous brand|brand new;ünlü bir marka|yepyeni;brand;;Set7 Mon
+554;contract;n/v;sözleşme · daralmak;sign a contract|a two-year contract;sözleşme imzalamak|iki yıllık sözleşme;contract;contract a disease: hastalık kapmak;Set7 Mon
+555;individual;n/adj;birey · bireysel;individual needs|each individual;bireysel ihtiyaçlar|her birey;individual;individually: tek tek;Set7 Mon
+556;joke;n/v;şaka · şaka yapmak;tell a joke|joke about sth;fıkra anlatmak|bir şey hakkında şaka yapmak;joke;;Set7 Mon
+557;package;n;paket;send a package|a holiday package;paket göndermek|tatil paketi;package;;Set7 Mon
+558;postpone;v;ertelemek;postpone a meeting|be postponed until;toplantıyı ertelemek|… e kadar ertelenmek;postpone;;Set7 Mon
+559;recognise;v;tanımak · kabul etmek;recognise sb|recognise the importance of sth;birini tanımak|bir şeyin önemini kabul etmek;recognise;recognition: tanınma;Set7 Mon
+560;reserve;v/n;ayırtmak · yedek;reserve a table|in reserve;masa ayırtmak|yedekte;reserve;reservation: rezervasyon;Set7 Mon
+561;stage;n;aşama, evre · sahne;at this stage|on stage;bu aşamada|sahnede;stage;;Set7 Mon
+562;tissue;n;doku · kâğıt mendil;a box of tissues|body tissue;bir kutu kâğıt mendil|vücut dokusu;tissue;;Set7 Mon
+563;represent;v;temsil etmek;represent sb/sth|represent a country;birini/bir şeyi temsil etmek|bir ülkeyi temsil etmek;represent;representative: temsilci;Set7 Tue
+564;sew;v;dikmek;sew a button on|sew clothes;düğme dikmek|kıyafet dikmek;sew;sewing machine: dikiş makinesi;Set7 Tue
+565;cloth;n;kumaş, bez;a piece of cloth|a cotton cloth;bir parça kumaş|pamuklu bez;cloth;clothes: giysiler;Set7 Tue
+566;community;n;topluluk, toplum;the local community|a community college;yerel halk|topluluk koleji (2 yıllık);community;;Set7 Tue
+567;dust;n/v;toz · tozunu almak;covered in dust|dust the furniture;toz içinde|mobilyaların tozunu almak;dust;dusty: tozlu;Set7 Tue
+568;muscle;n;kas;build muscle|muscle pain;kas yapmak|kas ağrısı;muscle;muscular: kaslı;Set7 Tue
+569;specific;adj;belirli, özel;a specific purpose|be more specific;belirli bir amaç|daha açık konuşmak;specific;specifically: özellikle;Set7 Tue
+570;aid;n/v;yardım · yardım etmek;first aid|humanitarian aid;ilk yardım|insani yardım;aid;hearing aid: işitme cihazı;Set7 Tue
+571;beat;v/n;yenmek · dövmek · vurmak · ritim;beat sb at sth|heart beat;birini bir şeyde yenmek|kalp atışı;beat;;Set7 Tue
+572;score;n/v;puan, skor · sayı yapmak;a high score|score a goal;yüksek puan|gol atmak;score;;Set7 Tue
+573;sink;v/n;batmak · lavabo;the ship sank|kitchen sink;gemi battı|mutfak lavabosu;sink;;Set7 Tue
+574;stuff;n;şey(ler), eşya;my stuff|do stuff;eşyalarım|bir şeyler yapmak;stuff;stuffed: doldurulmuş · tıka basa tok;Set7 Tue
+575;vacuum;n/v;vakum, boşluk · elektrik süpürgesi · süpürmek;vacuum cleaner|vacuum the floor;elektrik süpürgesi|yeri süpürmek;vacuum;in a vacuum: yalıtılmış halde;Set7 Tue
+576;awake;adj/v;uyanık · uyanmak;stay awake|lie awake;uyanık kalmak|yatakta uyanık yatmak;awake;wide awake: tamamen uyanık;Set7 Tue
+577;alien;n/adj;uzaylı · yabancı;an alien invasion|feel alien;uzaylı istilası|yabancı hissetmek;alien;;Set7 Tue
+578;version;n;versiyon, sürüm;the latest version|a new version of sth;en son sürüm|bir şeyin yeni versiyonu;version;;Set7 Tue
+579;awkward;adj;tuhaf, beceriksiz · utandırıcı, rahatsız edici;an awkward silence|feel awkward;garip bir sessizlik|tuhaf hissetmek;awkward;;Set7 Tue
+580;fake;adj/n;sahte;fake news|a fake account;sahte haber|sahte hesap;fake;;Set7 Tue
+581;process;n/v;süreç · işlemek;the learning process|process data;öğrenme süreci|veri işlemek;process;;Set7 Wed
+582;quantity;n;miktar, nicelik;a large quantity of sth|quality and quantity;büyük miktarda bir şey|nitelik ve nicelik;quantity;;Set7 Wed
+583;selfish;adj;bencil;a selfish person|selfish behaviour;bencil biri|bencil davranış;selfish;;Set7 Wed
+584;last;v/adj;sürmek, dayanmak · son, geçen;last for hours|last week;saatlerce sürmek|geçen hafta;last;at last: sonunda;Set7 Wed
+585;recent;adj;son zamanlardaki, yeni;a recent study|in recent years;yeni bir araştırma|son yıllarda;recent;recently: son zamanlarda;Set7 Wed
+586;blow;v/n;üflemek · (rüzgâr) esmek · darbe;blow out the candles|a big blow;mumları üflemek|büyük bir darbe;blow;blow up: havaya uçurmak;Set7 Wed
+587;broadcast;v/n;yayınlamak · yayın;broadcast live|a news broadcast;canlı yayınlamak|haber yayını;broadcast;;Set7 Wed
+588;clone;n/v;klon · kopyalamak;clone an animal|a clone of sb;bir hayvanı klonlamak|birinin kopyası;clone;;Set7 Wed
+589;cough;v/n;öksürmek · öksürük;a bad cough|cough up;kötü bir öksürük|(parayı) zorla vermek;cough;;Set7 Wed
+590;deserve;v;hak etmek;deserve sth|deserve to win;bir şeyi hak etmek|kazanmayı hak etmek;deserve;;Set7 Wed
+591;celebrity;n;ünlü kişi;a famous celebrity|celebrity news;ünlü biri|magazin haberleri;celebrity;;Set7 Wed
+592;cookie;n;kurabiye · çerez (internet);chocolate chip cookies|accept cookies;çikolatalı kurabiye|çerezleri kabul etmek;cookie;;Set7 Wed
+593;dollar;n;dolar;a dollar bill|millions of dollars;bir dolarlık banknot|milyonlarca dolar;dollar;;Set7 Wed
+594;drought;n;kuraklık;a severe drought|suffer from drought;şiddetli kuraklık|kuraklıktan etkilenmek;drought;;Set7 Wed
+595;enthusiasm;n;coşku, heves;with great enthusiasm|enthusiasm for sth;büyük bir hevesle|bir şeye karşı heves;enthusiasm;enthusiastic: hevesli;Set7 Wed
+596;loose;adj;gevşek, bol;loose clothes|come loose;bol kıyafet|gevşemek;loose;lose (karıştırma): kaybetmek;Set7 Wed
+597;old-fashioned;adj;demode, eski moda;old-fashioned clothes|old-fashioned ideas;eski moda kıyafet|eski kafalı fikirler;old-fashioned;;Set7 Wed
+598;worldwide;adj/adv;dünya çapında;worldwide fame|sell worldwide;dünya çapında ün|tüm dünyada satmak;worldwide;;Set7 Thu
+599;worth;adj/n;değer · değerinde;be worth it|worth doing;buna değmek|yapmaya değer;worth;worthless: değersiz;Set7 Thu
+600;arrange;v;düzenlemek, ayarlamak;arrange a meeting|arrange for sb to do sth;toplantı ayarlamak|birinin bir şey yapmasını ayarlamak;arrange;arrangement: düzenleme;Set7 Thu
+601;charge;n/v;ücret · ücret almak · şarj etmek;free of charge|charge a fee;ücretsiz|ücret almak;charge;in charge of: -den sorumlu;Set7 Thu
+602;confuse;v;kafasını karıştırmak;confuse A with B|be confused about sth;A'yı B ile karıştırmak|bir konuda kafası karışık olmak;confuse;confusion: karışıklık;Set7 Thu
+603;fire;n/v;ateş, yangın · kovmak · ateş etmek;catch fire|be fired;alev almak|işten kovulmak;fire;fire alarm: yangın alarmı;Set7 Thu
+604;firm;n/adj;firma · sıkı, sağlam;a law firm|a firm decision;hukuk firması|kesin karar;firm;;Set7 Thu
+605;fool;n/v;aptal · kandırmak;make a fool of yourself|fool sb;kendini rezil etmek|birini kandırmak;fool;foolish: aptalca;Set7 Thu
+606;harbour;n;liman;in the harbour|a fishing harbour;limanda|balıkçı limanı;harbour;;Set7 Thu
+607;impatient/patient;adj/n;sabırsız / sabırlı · hasta;be patient with sb|get impatient;birine karşı sabırlı olmak|sabırsızlanmak;impatient|patient;patience: sabır;Set7 Thu
+608;peer;n;akran, yaşıt;peer pressure|peer review;akran baskısı|meslektaş değerlendirmesi;peer;;Set7 Thu
+609;remote;adj/n;uzak, ıssız · uzaktan kumanda;a remote village|remote work;uzak bir köy|uzaktan çalışma;remote;remote control: kumanda;Set7 Thu
+610;visual;adj;görsel;visual aids|visual learner;görsel araçlar|görsel öğrenen;visual;;Set7 Thu
+611;divide;v;bölmek;divide A into B|divide by two;A'yı B'ye bölmek|ikiye bölmek;divide;division: bölme, bölüm;Set7 Thu
+612;dump;v/n;atmak, boşaltmak · çöplük · terk etmek;dump rubbish|dump sb;çöp dökmek|sevgilisini terk etmek;dump;;Set7 Thu
+613;dress;v/n;giyinmek · elbise;get dressed|dress up;giyinmek|süslenmek, kostüm giymek;dress;dress code: kıyafet kuralı;Set7 Thu
+614;experiment;n/v;deney · deney yapmak;carry out an experiment|experiment with sth;deney yapmak|bir şeyi denemek;experiment;;Set7 Thu
+615;director;n;yönetmen · müdür;a film director|managing director;film yönetmeni|genel müdür;director;direct: yönetmek;Set7 Fri
+616;outline;n/v;taslak, ana hatlar · ana hatlarıyla anlatmak;outline a plan|an essay outline;bir planı ana hatlarıyla anlatmak|kompozisyon taslağı;outline;;Set7 Fri
+617;print;v/n;basmak, yazdırmak · baskı;print a document|in print;belge yazdırmak|basılı;print;printer: yazıcı;Set7 Fri
+618;refer;v;(to) atıfta bulunmak, bahsetmek · yönlendirmek;refer to sth|refer sb to a specialist;bir şeye değinmek|birini uzmana yönlendirmek;refer;reference: kaynak, referans;Set7 Fri
+619;aircraft;n;uçak, hava taşıtı;military aircraft|an aircraft carrier;askerî uçak|uçak gemisi;aircraft;;Set7 Fri
+620;freeze;v;donmak, dondurmak;freeze to death|freeze food;donarak ölmek|yiyecek dondurmak;freeze;freezer: dondurucu;Set7 Fri
+621;heal;v;iyileşmek, iyileştirmek;heal quickly|time heals;çabuk iyileşmek|zaman iyileştirir;heal;;Set7 Fri
+622;indicate;v;göstermek, belirtmek;indicate that|indicate a problem;… olduğunu göstermek|bir soruna işaret etmek;indicate;indicator: gösterge;Set7 Fri
+623;infect;v;bulaştırmak, enfekte etmek;be infected with sth|infect sb;bir şey bulaşmak|birine bulaştırmak;infect;infection: enfeksiyon;Set7 Fri
+624;infer;v;çıkarım yapmak, sonuç çıkarmak;infer sth from sth|infer meaning;bir şeyden sonuç çıkarmak|anlam çıkarmak;infer;inference: çıkarım;Set7 Fri
+625;poster;n;afiş, poster;put up a poster|a film poster;afiş asmak|film afişi;poster;;Set7 Fri
+626;republic;n;cumhuriyet;the Republic of Turkey|a republic;Türkiye Cumhuriyeti|bir cumhuriyet;republic;;Set7 Fri
+627;rubbish;n;çöp · saçmalık;throw rubbish away|talk rubbish;çöpü atmak|saçmalamak;rubbish;;Set7 Fri
+628;scissors;n;makas;a pair of scissors|cut with scissors;bir makas|makasla kesmek;scissors;;Set7 Fri
+629;shadow;n;gölge;cast a shadow|in the shadows;gölge düşürmek|gölgelerde;shadow;;Set7 Fri
+630;flood;n/v;sel · su basmak;a flash flood|be flooded with sth;ani sel|bir şeyle dolup taşmak;flood;;Set7 Fri|Set8 Mon
+631;pale;adj;solgun, soluk;look pale|pale blue;solgun görünmek|açık mavi;pale;;Set7 Fri|Set8 Mon
+632;bite;v/n;ısırmak · ısırık;bite your nails|a mosquito bite;tırnak yemek|sivrisinek ısırığı;bite;a bite to eat: bir şeyler atıştırmak;Set8 Mon
+633;bow;v/n;eğilmek (selam) · yay · fiyonk;bow to sb|bow and arrow;birine eğilerek selam vermek|ok ve yay;bow;;Set8 Mon
+634;comfort;n/v;rahatlık, konfor · teselli etmek;in comfort|comfort sb;rahat bir şekilde|birini teselli etmek;comfort;comfortable: rahat;Set8 Mon
+635;flow;n/v;akış · akmak;the flow of information|go with the flow;bilgi akışı|akışına bırakmak;flow;;Set8 Mon
+636;lock/unlock;v;kilitlemek / kilidini açmak;lock the door|unlock your phone;kapıyı kilitlemek|telefonunun kilidini açmak;lock|unlock;lock (n): kilit;Set8 Mon
+637;trend;n;eğilim, trend;a new trend|follow the trend;yeni bir trend|trendi takip etmek;trend;trendy: moda;Set8 Mon
+638;universe;n;evren;the origin of the universe|in the universe;evrenin kökeni|evrende;universe;universal: evrensel;Set8 Mon
+639;ideal;adj/n;ideal, mükemmel;the ideal place|an ideal solution;ideal yer|ideal çözüm;ideal;ideally: ideal olarak;Set8 Mon
+640;incredible;adj;inanılmaz;an incredible story|incredibly fast;inanılmaz bir hikâye|inanılmaz hızlı;incredible;;Set8 Mon
+641;downstairs/upstairs;adv;alt katta / üst katta;go downstairs|live upstairs;aşağı inmek|üst katta oturmak;downstairs|upstairs;;Set8 Mon
+642;maximum/minimum;adj/n;azami / asgari;a maximum of|minimum wage;en fazla|asgari ücret;maximum|minimum;;Set8 Mon
+643;module;n;modül, ünite;a course module|complete a module;ders modülü|bir modülü bitirmek;module;;Set8 Mon
+644;pain;n;acı, ağrı;feel pain|back pain;acı hissetmek|sırt ağrısı;pain;painful: acılı · a pain in the neck: baş belası;Set8 Mon
+645;parental;adj;ebeveyne ait;parental control|parental support;ebeveyn denetimi|aile desteği;parental;parent: ebeveyn;Set8 Mon
+646;prince/princess;n;prens / prenses;a fairy-tale princess|the prince of Wales;masal prensesi|Galler prensi;prince|princess;;Set8 Mon
+647;scratch;v/n;kaşımak, çizmek · çizik;scratch your head|from scratch;başını kaşımak|sıfırdan;scratch;;Set8 Mon
+648;scream;v/n;çığlık atmak · çığlık;scream for help|scream in fear;yardım için çığlık atmak|korkuyla çığlık atmak;scream;;Set8 Mon
+649;bin;n;çöp kutusu;put it in the bin|a recycling bin;çöpe atmak|geri dönüşüm kutusu;bin;;Set8 Mon
+650;collar;n;yaka · tasma;a shirt collar|a dog collar;gömlek yakası|köpek tasması;collar;white-collar: beyaz yakalı;Set8 Mon
+651;duration;n;süre;for the duration of sth|short duration;bir şey boyunca|kısa süre;duration;;Set8 Mon
+652;movement;n;hareket;a sudden movement|a political movement;ani bir hareket|siyasi hareket;movement;move: hareket etmek;Set8 Tue
+653;pronounce;v;telaffuz etmek;pronounce a word|difficult to pronounce;bir kelimeyi telaffuz etmek|telaffuzu zor;pronounce;pronunciation: telaffuz;Set8 Tue
+654;revise;v;tekrar etmek (ders) · gözden geçirmek;revise for an exam|revise a plan;sınava tekrar yapmak|planı gözden geçirmek;revise;revision: tekrar;Set8 Tue
+655;update;v/n;güncellemek · güncelleme;update your profile|a software update;profilini güncellemek|yazılım güncellemesi;update;up to date: güncel;Set8 Tue
+656;canal;n;kanal (su yolu);the Suez Canal|a canal boat;Süveyş Kanalı|kanal teknesi;canal;channel: (TV) kanal;Set8 Tue
+657;achieve;v;başarmak, elde etmek;achieve a goal|achieve success;bir hedefe ulaşmak|başarı elde etmek;achieve;achievement: başarı;Set8 Tue
+658;admire;v;hayran olmak, takdir etmek;admire sb for sth|admire the view;birine bir şey için hayran olmak|manzarayı seyre dalmak;admire;admiration: hayranlık;Set8 Tue
+659;approve/disapprove;v;onaylamak / onaylamamak;approve of sth|disapprove of sb's behaviour;bir şeyi uygun bulmak|birinin davranışını onaylamamak;approve|disapprove;approval: onay;Set8 Tue
+660;cash;n;nakit;pay in cash|cash machine;nakit ödemek|bankamatik;cash;;Set8 Tue
+661;category;n;kategori;fall into a category|a different category;bir kategoriye girmek|farklı bir kategori;category;;Set8 Tue
+662;rule;n/v;kural · yönetmek;follow the rules|break the rules;kurallara uymak|kuralları çiğnemek;rule;as a rule: genellikle;Set8 Tue
+663;salary;n;maaş;a high salary|a monthly salary;yüksek maaş|aylık maaş;salary;;Set8 Tue
+664;style;n;tarz, üslup;a style of writing|in style;yazı tarzı|şık bir şekilde;style;stylish: şık;Set8 Tue
+665;theory;n;teori, kuram;in theory|a theory about sth;teoride|bir şey hakkında teori;theory;theoretical: teorik;Set8 Tue
+666;wage;n;ücret (haftalık/saatlik);minimum wage|low wages;asgari ücret|düşük ücretler;wage;;Set8 Tue
+667;jealous;adj;kıskanç;be jealous of sb|get jealous;birini kıskanmak|kıskanmak;jealous;jealousy: kıskançlık;Set8 Tue
+668;joy;n;neşe, sevinç;jump for joy|tears of joy;sevinçten zıplamak|sevinç gözyaşları;joy;joyful: neşeli;Set8 Tue
+669;mad;adj;deli · çok kızgın;go mad|be mad at sb;delirmek|birine çok kızgın olmak;mad;be mad about sth: bir şeye bayılmak;Set8 Tue
+670;priest;n;rahip, papaz;a Catholic priest|become a priest;Katolik rahip|rahip olmak;priest;;Set8 Tue
+671;prize;n;ödül;win a prize|first prize;ödül kazanmak|birincilik ödülü;prize;;Set8 Tue
+672;concrete;n/adj;beton · somut;made of concrete|a concrete example;betondan yapılmış|somut bir örnek;concrete;;Set8 Wed
+673;database;n;veritabanı;a customer database|search a database;müşteri veritabanı|veritabanında arama yapmak;database;;Set8 Wed
+674;equal;adj;eşit;equal rights|be equal to sth;eşit haklar|bir şeye eşit olmak;equal;equality: eşitlik;Set8 Wed
+675;exchange-rate;n;döviz kuru;the exchange rate|a fixed exchange rate;döviz kuru|sabit kur;exchange-rate;;Set8 Wed
+676;gallery;n;galeri;an art gallery|a photo gallery;sanat galerisi|fotoğraf galerisi;gallery;;Set8 Wed
+677;combine;v;birleştirmek;combine A with B|combined with sth;A'yı B ile birleştirmek|bir şeyle birlikte;combine;combination: kombinasyon;Set8 Wed
+678;employ;v;istihdam etmek, işe almak;employ staff|be employed by sth;personel çalıştırmak|bir yerde çalışmak;employ;employee: çalışan · employer: işveren;Set8 Wed
+679;grade;n;not · sınıf;get good grades|in the third grade;iyi notlar almak|üçüncü sınıfta;grade;grade (v): not vermek;Set8 Wed
+680;panic;n/v;panik · paniğe kapılmak;don't panic|in a panic;panik yapma|panik içinde;panic;;Set8 Wed
+681;promise;v/n;söz vermek · söz;keep a promise|promise to do sth;sözünü tutmak|bir şey yapmaya söz vermek;promise;promising: umut vadeden;Set8 Wed
+682;web;n;ağ · internet;the World Wide Web|a spider's web;internet|örümcek ağı;web;website: web sitesi;Set8 Wed
+683;actual;adj;gerçek, asıl;the actual cost|in actual fact;gerçek maliyet|aslında;actual;actually: aslında;Set8 Wed
+684;ordinary;adj;sıradan, olağan;ordinary people|out of the ordinary;sıradan insanlar|sıra dışı;ordinary;;Set8 Wed
+685;proper;adj;uygun, doğru düzgün;a proper meal|the proper way;doğru düzgün bir yemek|doğru yol;proper;properly: düzgünce;Set8 Wed
+686;quite;adv;oldukça · tamamen;quite good|not quite;oldukça iyi|tam olarak değil;quite;quiet (karıştırma): sessiz;Set8 Wed
+687;royal;adj;kraliyete ait;the royal family|royal palace;kraliyet ailesi|kraliyet sarayı;royal;;Set8 Wed
+688;slave;n;köle;a slave trade|work like a slave;köle ticareti|köle gibi çalışmak;slave;slavery: kölelik;Set8 Wed
+689;sleeve;n;kol (giysi);short sleeves|roll up your sleeves;kısa kollu|kolları sıvamak;sleeve;;Set8 Wed
+690;suitcase;n;bavul;pack a suitcase|carry a suitcase;bavul hazırlamak|bavul taşımak;suitcase;;Set8 Wed
+691;tank;n;tank, depo;a water tank|a fuel tank;su deposu|yakıt deposu;tank;tank (askerî) tank;Set8 Wed
+692;graph;n;grafik;a line graph|draw a graph;çizgi grafiği|grafik çizmek;graph;;Set8 Thu
+693;household;n/adj;hane, ev halkı · evle ilgili;household chores|household items;ev işleri|ev eşyaları;household;;Set8 Thu
+694;manner;n;tavır · tarz, yol;in a friendly manner|good manners;samimi bir tavırla|görgü kuralları;manner;;Set8 Thu
+695;metal;n;metal;made of metal|heavy metal;metalden yapılmış|ağır metal;metal;;Set8 Thu
+696;miracle;n;mucize;a miracle cure|it's a miracle;mucizevi tedavi|bu bir mucize;miracle;miraculous: mucizevi;Set8 Thu
+697;signal;n/v;sinyal, işaret · işaret vermek;a weak signal|signal to sb;zayıf sinyal|birine işaret etmek;signal;;Set8 Thu
+698;suppose;v;varsaymak, sanmak;I suppose so|be supposed to do sth;sanırım öyle|bir şey yapması gerekmek;suppose;;Set8 Thu
+699;trust;n/v;güven · güvenmek;trust sb|build trust;birine güvenmek|güven inşa etmek;trust;trustworthy: güvenilir;Set8 Thu
+700;budget;n;bütçe;on a budget|a tight budget;kısıtlı bütçeyle|dar bütçe;budget;;Set8 Thu
+701;convenient;adj;uygun, elverişli;a convenient time|convenient for sb;uygun bir zaman|birine uygun;convenient;convenience: kolaylık;Set8 Thu
+702;rather;adv;(than) yerine · oldukça;rather than|I'd rather stay;… yerine|kalmayı tercih ederim;rather;;Set8 Thu
+703;accommodate;v;barındırmak, yer sağlamak;accommodate guests|accommodate sb's needs;misafirleri ağırlamak|birinin ihtiyaçlarını karşılamak;accommodate;accommodation: konaklama;Set8 Thu
+704;bother;v;rahatsız etmek · zahmet etmek;sorry to bother you|don't bother;rahatsız ettiğim için özür dilerim|zahmet etme;bother;;Set8 Thu
+705;compete;v;yarışmak, rekabet etmek;compete against/with sb|compete for sth;biriyle yarışmak|bir şey için rekabet etmek;compete;competition: rekabet, yarışma;Set8 Thu
+706;costly;adj;pahalı, masraflı;a costly mistake|costly repairs;pahalıya patlayan hata|masraflı tamirat;costly;;Set8 Thu
+707;thunder;n;gök gürültüsü;thunder and lightning|a clap of thunder;gök gürültüsü ve şimşek|gök gürlemesi;thunder;;Set8 Thu
+708;tournament;n;turnuva;a tennis tournament|win a tournament;tenis turnuvası|turnuva kazanmak;tournament;;Set8 Thu
+709;towel;n;havlu;a bath towel|throw in the towel;banyo havlusu|pes etmek;towel;;Set8 Thu
+710;constant;adj;sürekli, sabit;constant noise|constant pain;sürekli gürültü|sürekli ağrı;constant;constantly: sürekli olarak;Set8 Thu
+711;eager;adj;istekli, hevesli;be eager to do sth|eager to learn;bir şey yapmaya hevesli olmak|öğrenmeye istekli;eager;;Set8 Thu
+712;mud;n;çamur;covered in mud|stuck in the mud;çamura bulanmış|çamura saplanmış;mud;muddy: çamurlu;Set8 Fri
+713;panel;n;panel · (tartışma) paneli · pano;a panel discussion|solar panels;panel tartışması|güneş panelleri;panel;;Set8 Fri
+714;pride;n;gurur;take pride in sth|national pride;bir şeyle gurur duymak|ulusal gurur;pride;proud: gururlu;Set8 Fri
+715;stock;n;stok · borsa;the stock market|out of stock;borsa|stokta yok;stock;;Set8 Fri
+716;tale;n;masal, hikâye;a fairy tale|tell tales;masal|dedikodu yapmak / ispiyonlamak;tale;;Set8 Fri
+717;dishes;n;bulaşık · tabak çanak;do the dishes|wash the dishes;bulaşık yıkamak|bulaşıkları yıkamak;dishes;dish: yemek (türü);Set8 Fri
+718;electricity;n;elektrik;save electricity|electricity bill;elektrik tasarrufu yapmak|elektrik faturası;electricity;electric: elektrikli;Set8 Fri
+719;electronic;adj;elektronik;electronic devices|electronic music;elektronik cihazlar|elektronik müzik;electronic;;Set8 Fri
+720;expert;n/adj;uzman;an expert on/in sth|expert advice;bir konuda uzman|uzman tavsiyesi;expert;expertise: uzmanlık;Set8 Fri
+721;lane;n;şerit · dar yol;a country lane|the fast lane;dar köy yolu|sol şerit (hızlı şerit);lane;;Set8 Fri
+722;luxury;n;lüks;a luxury hotel|live in luxury;lüks otel|lüks içinde yaşamak;luxury;luxurious: lüks;Set8 Fri
+723;delete;v;silmek;delete a file|delete your account;dosya silmek|hesabını silmek;delete;;Set8 Fri
+724;imitate;v;taklit etmek;imitate sb|imitate sb's voice;birini taklit etmek|birinin sesini taklit etmek;imitate;imitation: taklit;Set8 Fri
+725;kick;v/n;tekmelemek · tekme;kick a ball|kick off;topa vurmak|başlamak;kick;get a kick out of sth: bir şeyden zevk almak;Set8 Fri
+726;protest;n/v;protesto · protesto etmek;a peaceful protest|protest against sth;barışçıl protesto|bir şeyi protesto etmek;protest;;Set8 Fri
+727;react;v;tepki vermek;react to sth|react quickly;bir şeye tepki vermek|hızla tepki vermek;react;reaction: tepki;Set8 Fri
+728;lifetime;n;ömür, hayat boyu;once in a lifetime|a lifetime achievement;hayatta bir kez|ömür boyu başarı;lifetime;;Set8 Fri
+729;ridiculous;adj;saçma, gülünç;a ridiculous idea|look ridiculous;saçma bir fikir|gülünç görünmek;ridiculous;;Set8 Fri
+730;get on/along with;phr v;biriyle iyi geçinmek · devam etmek;get on with sb|get along well;biriyle iyi geçinmek|iyi anlaşmak;get on with|get along with;get on with sth: bir işe devam etmek;Set8 Fri
+731;get rid of;phr;kurtulmak, başından atmak;get rid of sth|get rid of a habit;bir şeyden kurtulmak|bir alışkanlıktan kurtulmak;get rid of;;Set8 Fri
+732;alike;adj/adv;benzer · aynı şekilde;look alike|young and old alike;birbirine benzemek|genç yaşlı herkes;alike;;Set8 Fri

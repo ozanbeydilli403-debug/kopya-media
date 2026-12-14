@@ -530,13 +530,13 @@
     ]
    ],
    "quiz": {
-    "kelime": "scarce",
+    "kelime": "haste",
     "secenekler": [
-     "kıt",
-     "korkmuş",
-     "dağınık"
+     "öfke",
+     "acele",
+     "yavaşlık"
     ],
-    "dogru": 0
+    "dogru": 1
    },
    "video": "video/k5r1.mp4",
    "kapak": "img/cat/k5r1.jpg",

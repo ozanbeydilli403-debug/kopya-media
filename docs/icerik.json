@@ -452,13 +452,13 @@
     ]
    ],
    "quiz": {
-    "kelime": "faint",
+    "kelime": "wipe",
     "secenekler": [
-     "bayılmak",
-     "ağlamak",
-     "uyumak"
+     "yıkamak",
+     "boyamak",
+     "silmek"
     ],
-    "dogru": 0
+    "dogru": 2
    },
    "video": "video/k4r1.mp4",
    "kapak": "img/cat/k4r1.jpg",

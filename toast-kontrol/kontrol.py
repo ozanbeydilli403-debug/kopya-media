@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Toast Truck senaryo kontrolü — kelime işini makine yapar, Claude'a kısa özet kalır.
+"""Senaryo kontrolü (Toast Truck, KOPYA, tüm kurlar) — kelime işini makine yapar, Claude'a kısa özet kalır.
 
 Kullanım:
   python kontrol.py senaryo.txt --kur 5 --hedef boost,treat,hire [--eski rumor,shade] [--wl KLASOR] [--en]
@@ -7,7 +7,7 @@ Kullanım:
   --kur    Hangi kurun wordlist'i hedef sayılsın (1-5).
   --hedef  Bölümün hedef kelimeleri (wordlist'teki yazımıyla, virgülle).
   --eski   Önceki bölümlerden tekrar edilmesi beklenen kelimeler (opsiyonel).
-  --wl     *-kur-detailed-wordlist.md dosyalarının olduğu klasör (varsayılan: script klasörü ve alt klasörleri).
+  --wl     wordlist klasörü: k<kur>_tum.csv (yoksa eski *-kur-detailed-wordlist.md) (varsayılan: script klasörü ve alt klasörleri).
   --en     Türkçe harf (çğıöşü) içeren satırları yok say (altyazı satırlarını eler).
   --cefr   CEFR CSV (kelime,seviye). Verilmezse script'in yanındaki cefr.csv kullanılır.
            cefr.csv kaynağı: CEFR-J Wordlist 1.5 (A1–B2) + Octanove C1/C2 (CC BY-SA 4.0),
@@ -68,12 +68,52 @@ def split_heads(word):
     return [p.strip().lower() for p in word.split("/") if p.strip()]
 
 
-def load_wordlists(folder):
-    """{kur: [ {word, heads, forms, collocs} ]}"""
-    files = glob.glob(os.path.join(folder, "**", "*-kur-detailed-wordlist.md"), recursive=True)
+def expand_colloc(c):
+    """'take|catch the tube' -> ['take the tube', 'catch the tube'] (| = kelime alternatifi)."""
+    out = [""]
+    for tok in c.split():
+        alts = [x for x in tok.split("|") if x] or [tok]
+        out = [(o + " " + a).strip() for o in out for a in alts][:32]
+    return out
+
+
+def load_csv_wordlists(folder):
+    """k<kur>_tum.csv (no;kelime;tür;türkçe;collocation;collocation türkçe;form;diğer anlamlar;hafta)."""
     data = {}
+    for f in sorted(glob.glob(os.path.join(folder, "**", "k[0-9]_*.csv"), recursive=True)):
+        kur = int(re.match(r"k(\d)", os.path.basename(f)).group(1))
+        rows = data.setdefault(kur, [])
+        for cells in csv.reader(open(f, encoding="utf-8-sig"), delimiter=";"):
+            if len(cells) < 2 or not cells[0].strip().isdigit():
+                continue
+            cells += [""] * (9 - len(cells))
+            word = cells[1].strip()
+            heads = split_heads(word)
+            fset = set()
+            for h in heads:
+                for part in h.split():
+                    fset |= variants(part)
+            for fm in cells[6].split("|"):
+                fm = fm.strip().lower()
+                if fm and len(fm.split()) == 1:
+                    fset |= variants(fm)
+            col = cells[4].strip()
+            collocs = []
+            if col and not col.lower().endswith(" usage"):   # "X usage" = doldurulmamış şablon
+                for c in re.split(r"\s*[•,]\s*", col):
+                    collocs += expand_colloc(c)
+            rows.append({"word": word, "heads": heads, "forms": fset, "collocs": collocs})
+    return data
+
+
+def load_wordlists(folder):
+    """{kur: [ {word, heads, forms, collocs} ]} — önce k*_tum.csv, yoksa eski *-kur-detailed-wordlist.md."""
+    data = load_csv_wordlists(folder)
+    files = glob.glob(os.path.join(folder, "**", "*-kur-detailed-wordlist.md"), recursive=True)
     for f in files:
         kur = int(re.match(r"(\d)", os.path.basename(f)).group(1))
+        if kur in data:
+            continue
         rows = []
         for line in open(f, encoding="utf-8"):
             cells = [c.strip() for c in line.strip().strip("|").split("|")]

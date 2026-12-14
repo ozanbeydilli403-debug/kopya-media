@@ -491,11 +491,11 @@
     ]
    ],
    "quiz": {
-    "kelime": "seldom",
+    "kelime": "greed",
     "secenekler": [
-     "nadiren",
-     "sık sık",
-     "asla"
+     "açgözlülük",
+     "cömertlik",
+     "tembellik"
     ],
     "dogru": 0
    },

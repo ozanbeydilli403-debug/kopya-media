@@ -374,13 +374,13 @@
     ]
    ],
    "quiz": {
-    "kelime": "postpone",
+    "kelime": "fetch",
     "secenekler": [
-     "ertelemek",
-     "iptal etmek",
-     "hazırlamak"
+     "satın almak",
+     "gidip getirmek",
+     "dökmek"
     ],
-    "dogru": 0
+    "dogru": 1
    },
    "video": "video/k3r1.mp4",
    "kapak": "img/cat/k3r1.jpg",

@@ -296,11 +296,11 @@
     ]
    ],
    "quiz": {
-    "kelime": "lend",
+    "kelime": "wallet",
     "secenekler": [
-     "ödünç vermek",
-     "satmak",
-     "kaybetmek"
+     "cüzdan",
+     "çanta",
+     "anahtar"
     ],
     "dogru": 0
    },

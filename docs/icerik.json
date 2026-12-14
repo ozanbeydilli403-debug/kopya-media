@@ -257,13 +257,13 @@
     ]
    ],
    "quiz": {
-    "kelime": "niece",
+    "kelime": "elbow",
     "secenekler": [
-     "kız yeğen",
-     "teyze",
-     "torun"
+     "omuz",
+     "dirsek",
+     "diz"
     ],
-    "dogru": 0
+    "dogru": 1
    },
    "video": "video/k1r2.mp4",
    "kapak": "img/cat/k1r2.jpg",

@@ -1,7 +1,7 @@
 <header class="top"><div class="wrap">
   <a class="logo" href="#kur-5">Prep Çocuğu</a>
   <div class="kurs" id="kurs" aria-label="Kur seç"></div>
-  <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#film">Filmler</a><a href="#dizi" id="navdizi">Dizi</a><a href="#liste">Liste</a></nav>
+  <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#gramer">Grammar</a><a href="#film">Filmler</a><a href="#dizi" id="navdizi">Dizi</a><a href="#liste">Liste</a></nav>
 </div></header>
 
 <div class="cd" id="cd"></div>
@@ -50,6 +50,12 @@
     <button class="btn y" id="qstart">Quiz'i başlat</button>
   </div>
   <div class="qbox" id="qbox" hidden></div>
+</div></section>
+
+<section class="gram" id="gramer"><div class="wrap">
+  <h2>Grammar</h2>
+  <p class="lead" id="glead">Bu kurun grammar konuları. Konuya dokun: kısa Türkçe özet, örnek cümle ve 5 soruluk mini test.</p>
+  <div id="glist"></div>
 </div></section>
 
 <section class="films" id="film"><div class="wrap">
@@ -134,6 +140,27 @@ function renderSeasons(){
     return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
       return `<div class="ec">${b.kapak?`<img src="${esc(b.kapak)}" alt="${code} ${esc(b.ad)} kapağı" loading="lazy" width="300" height="400">`:`<div class="blank">${code}</div>`}<div><b>${esc(b.ad)}</b><span class="nm">${code}</span><small>Kelime ${b.kelime[0]}–${b.kelime[1]}</small></div><div class="eb">${b.video?`<button data-play="${esc(b.id)}">▶ İzle</button>`:`<a href="${esc(b.instagram||IG)}">Instagram'da izle</a>`}${b.bolum?`<button data-ep="${esc(b.id)}">Kartlar →</button>`:''}</div></div>`}).join('')}</div>`}).join('');
 }
+let GR=null;
+function renderGram(){
+  const L=GR&&GR[kur];if(!L){$('glist').innerHTML=GR?'':'<p class="hint">Yükleniyor…</p>';return}
+  $('glead').textContent=`${kur}. kurun grammar konuları (${L.length}). Konuya dokun: kısa Türkçe özet, örnek cümleler ve 5 soruluk mini test.`;
+  $('glist').innerHTML=L.map((t,i)=>`<details class="gt" data-g="${i}"><summary>${esc(t.baslik)}</summary><div class="gb"><p>${esc(t.ozet)}</p><ul class="gx">${t.ornek.map(o=>`<li>${esc(o)} <button class="sp" data-say="${esc(o)}" aria-label="Okunuşu">🔊</button></li>`).join('')}</ul><div class="gq"></div></div></details>`).join('');
+}
+function gTest(box,t){
+  let i=0,r=0;const S=t.sorular;
+  const show=()=>{
+    if(i>=S.length){box.innerHTML=`<p class="gs"><b>${r}/${S.length}</b> ${r==S.length?'Harika, bu konu tamam!':r>=3?'İyi, yanlışlara bir daha bak.':'Özeti bir daha oku, sonra tekrar dene.'}</p><button class="btn o gr">Tekrar çöz</button>`;box.querySelector('.gr').onclick=()=>{i=0;r=0;show()};return}
+    const q=S[i],o=q.s.map((x,j)=>({x,ok:j==0})).sort(()=>Math.random()-.5);
+    box.innerHTML=`<p class="gn">Soru ${i+1}/${S.length}</p><p class="gc">${esc(q.c).replace('___','<u>&nbsp;?&nbsp;</u>')}</p><div class="go">${o.map((x,j)=>`<button data-j="${j}">${esc(x.x)}</button>`).join('')}</div><p class="ga" hidden></p>`;
+    box.querySelectorAll('.go button').forEach(b=>b.onclick=()=>{
+      const x=o[+b.dataset.j];box.querySelectorAll('.go button').forEach((y,j)=>{y.disabled=true;if(o[j].ok)y.classList.add('ok')});
+      if(x.ok)r++;else b.classList.add('no');
+      const a=box.querySelector('.ga');a.hidden=false;a.innerHTML=`${x.ok?'✓ Doğru.':'✗ Doğrusu: <b>'+esc(q.s[0])+'</b>.'} ${esc(q.a)} <button class="btn y gnx">${i+1<S.length?'Sonraki':'Sonucu gör'}</button>`;
+      a.querySelector('.gnx').onclick=()=>{i++;show()}});
+  };show();
+}
+$('glist').addEventListener('toggle',e=>{const d=e.target;if(d.open&&GR&&!d.dataset.t){d.dataset.t=1;gTest(d.querySelector('.gq'),GR[kur][+d.dataset.g])}},true);
+fetch('gramer.json').then(r=>r.json()).then(d=>{GR=d;if(kur)renderGram()}).catch(()=>{$('glist').innerHTML='<p class="hint">Grammar konuları yüklenemedi, sayfayı yenile.</p>'});
 function setKur(k){
   kur=k;const [name,code,cefr]=KURS[k];
   document.querySelectorAll('#kurs a').forEach(a=>a.dataset.k==k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
@@ -142,7 +169,7 @@ function setKur(k){
   const img=$('himg'),f1=IC.filmler.find(f=>f.kur==k&&live(f));
   if(k==5){img.src='img/sahne.jpg';img.alt="KOPYA dizisinden bir sahne: altyazıda 'deserted' kelimesinin altında Türkçe anlamı ISSIZ";$('hcap').innerHTML='Altyazıda <b>deserted</b> → ıssız. Kelime 138\'in bölümdeki hâli.'}
   else{img.src=f1?f1.kapak:'img/takip.jpg';img.alt=`${k}. kur kısa filminin kapağı`;$('hcap').innerHTML=''}
-  renderFilms();renderSeasons();
+  renderFilms();renderSeasons();renderGram();
   $('count').textContent='Liste yükleniyor…';$('tb').innerHTML='';$('chipsets').innerHTML='';$('front').innerHTML='<span>Yükleniyor…</span>';$('qbox').hidden=true;
   load(k).then(d=>{if(kur!=k)return;W=d;build()}).catch(()=>{$('count').textContent='Liste yüklenemedi, sayfayı yenile.'});
 }

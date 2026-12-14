@@ -202,3 +202,25 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .qlink p{margin:0 0 8px;font-size:14px;color:#dfe2ff}
 .qlink div{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .qlink code{flex:1 1 200px;font-size:13px;color:var(--yellow);overflow-wrap:anywhere;user-select:all}
+
+.gram{background:var(--bg)}
+#glist{display:grid;gap:12px;max-width:760px}
+.gt{background:var(--card);border:2px solid var(--line);border-radius:18px;overflow:hidden}
+.gt[open]{border-color:var(--yellow)}
+.gt summary{cursor:pointer;padding:16px 20px;font:800 18px "Baloo 2",Nunito,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.gt summary::-webkit-details-marker{display:none}
+.gt summary::after{content:"+";color:var(--yellow);font-size:24px;line-height:1}
+.gt[open] summary::after{content:"–"}
+.gb{padding:0 20px 20px}
+.gb>p{margin:0 0 10px}
+.gx{margin:0 0 16px;padding-left:20px;font-style:italic}
+.gq{background:#171a3d;color:#fff;border-radius:16px;padding:16px}
+.gn{margin:0;color:var(--yellow);font-weight:800;font-size:14px}
+.gc{font-size:18px;font-weight:700;margin:6px 0 12px}
+.go{display:grid;gap:8px}
+.go button{min-height:48px;border-radius:14px;border:2px solid #3a3f93;background:#232766;color:#fff;font:800 16px Nunito,sans-serif;cursor:pointer;text-align:left;padding:8px 14px}
+.go button.ok{background:var(--yellow);color:#171a3d;border-color:var(--yellow)}
+.go button.no{background:#3a3f93;border-color:#9fb0ff;text-decoration:line-through}
+.ga{margin:12px 0 0}.ga .btn{display:flex;margin-top:10px;min-height:42px}
+.gs{font-size:18px;margin:0 0 10px}.gs b{color:var(--yellow);font-size:24px}
+.gq .btn.o{color:#fff}

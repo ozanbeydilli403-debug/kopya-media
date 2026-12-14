@@ -100,7 +100,7 @@ def load_csv_wordlists(folder):
             col = cells[4].strip()
             collocs = []
             if col and not col.lower().endswith(" usage"):   # "X usage" = doldurulmamış şablon
-                for c in re.split(r"\s*[•,]\s*", col):
+                for c in re.split(r"\s*[•,|]\s*", col):   # | = ayrı collocation
                     collocs += expand_colloc(c)
             rows.append({"word": word, "heads": heads, "forms": fset, "collocs": collocs})
     return data
@@ -162,6 +162,8 @@ def main():
     a = ap.parse_args()
 
     lines = open(a.senaryo, encoding="utf-8").read().splitlines()
+    # "İBAN: ..." gibi konuşan etiketi Türkçe harf içerse de İngilizce repliği eleme: etiketi at, sonra bak
+    lines = [re.sub(r"^\s*[^\s:]{1,20}( [^\s:]{1,20})?:\s*", "", l) for l in lines]
     if a.en:
         lines = [l for l in lines if not TR.search(l)]
     text = "\n".join(lines)

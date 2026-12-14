@@ -35,7 +35,8 @@ for cells in csv.reader(open(src, encoding="utf-8-sig"), delimiter=";"):
     no = int(cells[0]); word, tr, col, ctr, other, week = (cells[i].strip() for i in (1, 3, 4, 5, 7, 8))
     if not tr or tr.lower() == word.lower() or col.lower().endswith(" usage"):
         bos.append(no)
-    W[no] = (word.lower(), tr, col.replace("|", "/"), ctr)
+    # tekrar kartı tek collocation gösterir: ilkini al (diğerleri CSV'de kalır, kontrol.py hepsini okur)
+    W[no] = (word if word.isupper() else word.lower(), tr, col.split("|")[0].strip(), ctr.split("|")[0].strip())
     if other:
         M[no] = other
     m = re.match(r"(Set\s*(\d+)|PFC)", week, re.I)

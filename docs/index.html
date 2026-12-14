@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prep Çocuğu</title>
 <meta name="description" content="Prep Çocuğu: Bilkent Prep öğrencileri için 5 kurun (Elementary'den Pre-Faculty'ye) wordlist'ini tekrar ettiren site. Üstteki sekmelerle kur seçiliyor; her kurda çevrilebilir tekrar kartları, kısa CAT filmleri, aranabilir tam kelime listesi (Türkçe, kalıplar, diğer hâller) ve 5. kurda KOPYA dizisinin bölümleri var. Karlı gece temalı, sarı-lacivert bir öğrenci sitesi.">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#171a3d">
+<link rel="icon" href="img/ikon-192.png">
+<link rel="apple-touch-icon" href="img/ikon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
@@ -194,13 +198,26 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .pl video{display:block;width:100%;max-height:78vh;background:#000}
 .pl b{display:block;color:#fff;padding:10px 14px;font:800 18px "Baloo 2"}
 .pl .x{position:absolute;top:8px;right:8px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(23,26,61,.85);color:#fff;font-size:20px;cursor:pointer}
+
+.stage{display:block;max-width:560px}
+.pick{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:4px}
+.pick button{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--soft);background:none;color:var(--ink);font:800 15px Nunito,sans-serif;cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#171a3d}
+.pick button small{font-weight:700;opacity:.75;margin-inline-start:4px}
+#dsel{min-height:44px;border-radius:999px;border:2px solid var(--soft);background:var(--bg);color:var(--ink);font:800 15px Nunito,sans-serif;padding:0 14px;flex:1 1 200px;max-width:320px}
+.cw{position:relative;max-width:520px}
+.say{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:rgba(247,210,62,.2);font-size:20px;cursor:pointer}
+.hint{color:var(--soft);font-size:14px;margin:12px 0 0;max-width:520px}
+.lnk{background:none;border:0;padding:0;color:var(--soft);text-decoration:underline;font:inherit;cursor:pointer}
+.sp{background:none;border:0;cursor:pointer;font-size:16px;padding:2px 4px;vertical-align:middle;min-width:32px;min-height:32px}
+.qw2 .sp{font-size:22px}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#kur-5">Prep Çocuğu</a>
   <div class="kurs" id="kurs" aria-label="Kur seç"></div>
-  <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#film">Kısa filmler</a><a href="#dizi" id="navdizi">KOPYA</a><a href="#liste">Tam liste</a></nav>
+  <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#film">Filmler</a><a href="#dizi" id="navdizi">Dizi</a><a href="#liste">Liste</a></nav>
 </div></header>
 
 <div class="cd" id="cd"></div>
@@ -214,7 +231,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
       <p id="hp"></p>
       <div class="acts">
         <a class="btn y" href="#kart">Kartlarla tekrar et</a>
-        <a class="btn o" href="#quiz">Kendini test et</a>
+        <a class="btn o" href="#quiz">Quiz çöz</a>
       </div>
     </div>
     <figure class="phone"><img id="himg" src="img/sahne.jpg" alt="" width="540" height="780"><figcaption id="hcap"></figcaption></figure>
@@ -223,31 +240,21 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 <section class="deck" id="kart"><div class="wrap">
   <h2>Tekrar kartları</h2>
-  <p class="lead" id="klead"></p>
-  <div id="chipsets"></div>
+  <div class="pick" id="chipsets"></div>
   <div class="stage">
-    <div>
+    <div class="cardcol">
       <div class="bar"><i id="bar"></i></div>
       <div class="meta"><span id="pos"></span><span id="score"></span></div>
-      <button class="flip" id="flip" aria-label="Kartı çevir">
+      <div class="cw"><button class="flip" id="flip" aria-label="Kartı çevir">
         <div class="in"><div class="face f1" id="front"></div><div class="face f2" id="back"></div></div>
-      </button>
+      </button><button class="say" id="say" aria-label="Okunuşunu dinle">🔊</button></div>
       <div class="ctl">
         <button class="btn o" id="again">↻ Tekrar et</button>
         <button class="btn y" id="know">✓ Biliyorum</button>
       </div>
       <div class="done" id="done"></div>
+      <p class="hint">Karta dokun, çevir. "Tekrar et" dediklerin <b>Bilmediklerim</b>'e kaydedilir. <button class="lnk" id="reset">İlerlemeyi sıfırla</button></p>
     </div>
-    <aside class="side">
-      <h3>Nasıl kullanılır?</h3>
-      <ol>
-        <li>Önce kelimeye bak, anlamını aklından söyle.</li>
-        <li>Karta dokun, arkasında Türkçesi, kalıplar ve diğer hâlleri var.</li>
-        <li>Bildiysen <b>Biliyorum</b>, bilmediysen <b>Tekrar et</b>. Tekrar ettiğin kelimeler <b>Bilmediklerim</b> destesine girer, bu telefonda kayıtlı kalır.</li>
-      </ol>
-      <p class="lead" style="margin:14px 0 0;font-size:15px">Bilgisayardaysan: boşluk tuşu çevirir, → biliyorum, ← tekrar et.</p>
-      <button class="btn o sm" id="reset" style="margin-top:12px">Bu kurdaki ilerlememi sıfırla</button>
-    </aside>
   </div>
 </div></section>
 
@@ -268,8 +275,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 </div></section>
 
 <section class="ep" id="dizi"><div class="wrap">
-  <h2>KOPYA dizisi</h2>
-  <p class="lead">Pre-Faculty wordlist'i sırayla ilerliyor. Her bölüm bir sonraki kelime aralığını alıyor, bölümleri sırayla izlersen listeyi baştan sona tekrar etmiş olursun.</p>
+  <h2 id="dtitle">KOPYA dizisi</h2>
+  <p class="lead" id="dlead"></p>
   <div id="seasons"></div>
 </div></section>
 
@@ -334,9 +341,12 @@ function renderFilms(){
 }
 function renderSeasons(){
   const B=IC.bolumler.filter(b=>b.kur==kur&&live(b));
-  $('dizi').hidden=$('navdizi').hidden=!B.length;
+  const LK=(IC.diziler||[]).filter(d=>d.kur==kur);
+  $('dizi').hidden=$('navdizi').hidden=!B.length&&!LK.length;
+  const nm=B.length?B[0].dizi:LK.length?LK[0].ad:'';$('dtitle').textContent=`${nm} dizisi`;
+  $('dlead').textContent=B.length?`${KURS[kur][0]} wordlist'i sırayla ilerliyor. Bölümleri sırayla izlersen listeyi baştan sona tekrar etmiş olursun.`:(LK[0]?.aciklama||'');
   const ss=[...new Set(B.map(b=>b.sezon))].sort((a,b)=>b-a);
-  $('seasons').innerHTML=ss.map(s=>{const L=B.filter(b=>b.sezon==s);const lo=Math.min(...L.map(b=>b.kelime[0])),hi=Math.max(...L.map(b=>b.kelime[1]));
+  $('seasons').innerHTML=LK.map(d=>`<div class="row"><div class="ec">${d.kapak?`<img src="${esc(d.kapak)}" alt="${esc(d.ad)} kapağı" width="300" height="400">`:`<div class="blank">${esc(d.ad)}</div>`}<div><b>${esc(d.ad)}</b><span class="nm">${esc(d.alt||'')}</span></div><div class="eb"><a class="go" href="${esc(d.link||IG)}">Instagram'da izle</a></div></div></div>`).join('')+ss.map(s=>{const L=B.filter(b=>b.sezon==s);const lo=Math.min(...L.map(b=>b.kelime[0])),hi=Math.max(...L.map(b=>b.kelime[1]));
     return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
       return `<div class="ec">${b.kapak?`<img src="${esc(b.kapak)}" alt="${code} ${esc(b.ad)} kapağı" loading="lazy" width="300" height="400">`:`<div class="blank">${code}</div>`}<div><b>${esc(b.ad)}</b><span class="nm">${code}</span><small>Kelime ${b.kelime[0]}–${b.kelime[1]}</small></div><div class="eb">${b.video?`<button data-play="${esc(b.id)}">▶ İzle</button>`:`<a href="${esc(b.instagram||IG)}">Instagram'da izle</a>`}${b.bolum?`<button data-ep="${esc(b.id)}">Kartlar →</button>`:''}</div></div>`}).join('')}</div>`}).join('');
 }
@@ -359,9 +369,9 @@ function build(keep){
   decks=[{n:'Bilmediklerim',sub:B.size,bad:1,ws:[...B].map(n=>by.get(n)).filter(Boolean)},{n:'En zor 50',sub:'',hard:1,ws:hard}]
     .concat(eps.map(b=>({n:`S${b.sezon} B${b.bolum}`,sub:`${b.kelime[0]}–${b.kelime[1]}`,ep:b.id,ws:W.filter(w=>w[0]>=b.kelime[0]&&w[0]<=b.kelime[1])})))
     .concat(groups.map(g=>{const ws=W.filter(w=>w[7]==g);return {n:g,sub:`${ws.filter(w=>G.has(w[0])).length}/${ws.length}`,ws}}));
-  const chip=(d,i)=>`<button data-d="${i}" aria-pressed="false"${d.bad&&!d.ws.length?' disabled':''}>${esc(d.n)}${d.sub!==''?`<small>${esc(d.sub)}</small>`:''}</button>`;
-  $('chipsets').innerHTML=`<div class="chips">${decks.map((d,i)=>d.bad||d.hard?chip(d,i):'').join('')}</div>`+(eps.length?`<div class="chipl">KOPYA bölümleri</div><div class="chips">${decks.map((d,i)=>d.ep?chip(d,i):'').join('')}</div>`:'')+`<div class="chipl">${groups[0].startsWith('Unit')?'Üniteler':'Setler'} <span>(bildiğin / toplam)</span></div><div class="chips">${decks.map((d,i)=>d.bad||d.hard||d.ep?'':chip(d,i)).join('')}</div>`;
-  $('klead').textContent=`Bir deste seç, karta dokunup çevir.${eps.length?' KOPYA bölüm kartlarının arkasında dizideki cümle de var.':''} "En zor 50" bu kurun en ileri seviye kelimeleri.`;
+  const lab=d=>esc(d.n)+(d.ep||d.hard||d.bad?'':` (${d.sub})`);
+  $('chipsets').innerHTML=`<button data-d="0" aria-pressed="false" class="qc">Bilmediklerim <small>${B.size}</small></button><button data-d="1" aria-pressed="false" class="qc">En zor 50</button><select id="dsel" aria-label="Deste seç">${eps.length?`<optgroup label="${esc(eps[0].dizi)} bölümleri">${decks.map((d,i)=>d.ep?`<option value="${i}">${lab(d)}</option>`:'').join('')}</optgroup>`:''}<optgroup label="${groups[0].startsWith('Unit')?'Üniteler':'Setler'} (bildiğin/toplam)">${decks.map((d,i)=>d.bad||d.hard||d.ep?'':`<option value="${i}">${lab(d)}</option>`).join('')}</optgroup></select>`;
+  $('dsel').onchange=e=>start(+e.target.value);
   $('llead').textContent=`${KURS[kur][0]} wordlist'inin tamamı: ${W.length} kelime. Türkçesi, sınavda çıkan kalıplar ve kelimenin diğer hâlleri.`;
   $('grp').innerHTML=`<option value="">Hepsi (${W.length})</option>`+groups.map(g=>`<option>${esc(g)}</option>`).join('');
   $('qsrc').innerHTML=decks.map((d,i)=>d.ws.length>=4?`<option value="${i}">${esc(d.n)}${d.bad?` (${d.ws.length})`:''}</option>`:'').join('')+`<option value="all">Bütün liste (${W.length})</option>`;
@@ -370,7 +380,7 @@ function build(keep){
 function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
 function start(i){
   di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();total=q.length;known=0;deck.classList.remove('fin');
-  document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));
+  document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1?i:'';
   show();
 }
 function show(){
@@ -384,10 +394,39 @@ function show(){
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(sn?`<div class="sn"><small>${orn?'ÖRNEK CÜMLE':'BÖLÜMDE'}</small>"${hl(sn,sf||w)}"</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'');
 }
 function next(ok){if(!q.length)return;const c=q.shift();mark(c[0],ok);if(ok)known++;else q.splice(Math.min(3,q.length),0,c);show();refreshChips()}
-function refreshChips(){const B=bad(),G=good();document.querySelectorAll('#chipsets button').forEach(b=>{const d=decks[b.dataset.d];if(!d)return;const s=b.querySelector('small');
-  if(d.bad){if(s)s.textContent=B.size;b.disabled=!B.size&&di!=b.dataset.d}else if(!d.ep&&!d.hard&&s)s.textContent=`${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length}`})}
+function refreshChips(){const B=bad(),G=good();const s=document.querySelector('#chipsets small');if(s)s.textContent=B.size;
+  document.querySelectorAll('#dsel option').forEach(o=>{const d=decks[o.value];if(d&&!d.ep)o.textContent=`${d.n} (${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length})`})}
 $('reset').onclick=()=>{store.set('pc_bilmedik_'+kur,[]);store.set('pc_bildi_'+kur,[]);build(true);start(di)};
 
+// paylaşılabilir sonuç görseli (Story 1080x1920)
+async function shareResult(Z){
+  const btn=$('qshare');btn.disabled=true;btn.textContent='Hazırlanıyor…';
+  try{await Promise.all(['800 200px "Baloo 2"','800 60px "Baloo 2"','700 40px Nunito','800 40px Nunito'].map(f=>document.fonts.load(f)))}catch(e){}
+  const c=document.createElement('canvas');c.width=1080;c.height=1920;const x=c.getContext('2d');
+  const g=x.createLinearGradient(0,0,0,1920);g.addColorStop(0,'#171a3d');g.addColorStop(.7,'#2b2f7a');g.addColorStop(1,'#3a3f93');x.fillStyle=g;x.fillRect(0,0,1080,1920);
+  x.fillStyle='rgba(255,255,255,.5)';for(let i=0;i<140;i++){x.beginPath();x.arc((i*397)%1080,(i*733)%1920,2+(i%3),0,7);x.fill()}
+  x.textAlign='center';const Y='#f7d23e';
+  x.fillStyle=Y;x.font='800 64px "Baloo 2",sans-serif';x.fillText('Prep Çocuğu',540,260);
+  x.fillStyle='#dfe2ff';x.font='700 42px Nunito,sans-serif';x.fillText(`${kur}. Kur · ${KURS[kur][0]} kelime quizi`,540,340);
+  x.fillStyle='#171a3d';x.strokeStyle=Y;x.lineWidth=10;x.beginPath();x.roundRect(140,460,800,640,60);x.fill();x.stroke();
+  x.fillStyle=Y;x.font='800 260px "Baloo 2",sans-serif';x.fillText(`${Z.right}/${Z.qs.length}`,540,830);
+  x.fillStyle='#fff';x.font='800 50px Nunito,sans-serif';x.fillText(Z.right==Z.qs.length?'Hepsi doğru! 🔥':Z.right>=7?'Gayet iyi! 💪':'Tekrar zamanı 📚',540,960);
+  x.fillStyle='#9fb0ff';x.font='700 38px Nunito,sans-serif';x.fillText(Z.src||'',540,1040);
+  x.fillStyle='#fff';x.font='800 56px Nunito,sans-serif';x.fillText('Sen kaç yaparsın?',540,1300);
+  x.fillStyle=Y;x.beginPath();x.roundRect(190,1380,700,120,60);x.fill();x.fillStyle='#171a3d';x.font='800 48px Nunito,sans-serif';x.fillText('@bilkoprep_cocugu',540,1458);
+  x.fillStyle='#dfe2ff';x.font='700 34px Nunito,sans-serif';x.fillText(location.host+location.pathname.replace(/index\.html$/,''),540,1580);
+  x.fillStyle='#b9bde8';x.font='700 28px Nunito,sans-serif';x.fillText('Bilkent Prep · wordlist dizileri',540,1800);
+  const blob=await new Promise(r=>c.toBlob(r,'image/png'));const file=new File([blob],'prep-cocugu-quiz.png',{type:'image/png'});
+  btn.disabled=false;btn.textContent='📸 Sonucu paylaş';
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:`Prep Çocuğu ${kur}. kur quizinde ${Z.right}/${Z.qs.length} yaptım!`});return}}catch(e){if(e.name=='AbortError')return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='prep-cocugu-quiz.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+// sesli okunuş
+const synth=window.speechSynthesis;let VO=null;
+function pickVoice(){if(!synth)return;const v=synth.getVoices();VO=v.find(x=>/en-GB/i.test(x.lang)&&/female|natural|google/i.test(x.name))||v.find(x=>/en-GB/i.test(x.lang))||v.find(x=>/^en/i.test(x.lang))||null}
+if(synth){pickVoice();synth.onvoiceschanged=pickVoice}else $('say').hidden=true;
+function speak(t){if(!synth)return;synth.cancel();const u=new SpeechSynthesisUtterance(t.split('/')[0].replace(/\(.*?\)/g,'').trim());u.lang=VO?.lang||'en-GB';if(VO)u.voice=VO;u.rate=.9;synth.speak(u)}
+$('say').onclick=()=>{if(q[0])speak(q[0][1])};
 // quiz
 let QZ=null;
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -396,14 +435,14 @@ $('qstart').onclick=()=>{
   const v=$('qsrc').value,pool=v=='all'?W:decks[+v].ws;if(pool.length<4)return;
   const qs=shuf(pool.slice()).slice(0,10).map(w=>{const same=W.filter(x=>x!==w&&x[2]==w[2]&&first(x[3])!=first(w[3]));const others=shuf((same.length>=3?same:W.filter(x=>x!==w)).slice()).slice(0,3);
     return {w,opts:shuf([w,...others].map(x=>({t:first(x[3]),ok:x===w})))}});
-  QZ={qs,i:0,right:0,wrong:[]};$('qbox').hidden=false;qShow();$('qbox').scrollIntoView({behavior:'smooth',block:'nearest'});
+  QZ={qs,i:0,right:0,wrong:[],src:$('qsrc').selectedOptions[0]?.textContent||''};$('qbox').hidden=false;qShow();$('qbox').scrollIntoView({behavior:'smooth',block:'nearest'});
 };
 function qShow(){
   const Z=QZ;if(Z.i>=Z.qs.length){
-    $('qbox').innerHTML=`<div class="qres"><b>${Z.right} / ${Z.qs.length}</b><p>${Z.right==Z.qs.length?'Hepsi doğru, helal!':Z.right>=7?'Gayet iyi, birkaç kelime kaldı.':'Biraz daha tekrar lazım.'}</p>${Z.wrong.length?`<p class="qw">Yanlışların Bilmediklerim destesine eklendi:</p><ul>${Z.wrong.map(w=>`<li><b>${esc(w[1])}</b> ${esc(w[3])}</li>`).join('')}</ul>`:''}<div class="acts"><button class="btn y" id="qagain">Yeni quiz</button>${Z.wrong.length?`<button class="btn o" id="qbad">Bilmediklerimi çalış</button>`:''}</div></div>`;
-    $('qagain').onclick=()=>$('qstart').click();if($('qbad'))$('qbad').onclick=()=>{start(0);$('kart').scrollIntoView({behavior:'smooth'})};return}
+    $('qbox').innerHTML=`<div class="qres"><b>${Z.right} / ${Z.qs.length}</b><p>${Z.right==Z.qs.length?'Hepsi doğru, helal!':Z.right>=7?'Gayet iyi, birkaç kelime kaldı.':'Biraz daha tekrar lazım.'}</p>${Z.wrong.length?`<p class="qw">Yanlışların Bilmediklerim destesine eklendi:</p><ul>${Z.wrong.map(w=>`<li><b>${esc(w[1])}</b> ${esc(w[3])}</li>`).join('')}</ul>`:''}<div class="acts"><button class="btn y" id="qshare">📸 Sonucu paylaş</button><button class="btn o" id="qagain">Yeni quiz</button>${Z.wrong.length?`<button class="btn o" id="qbad">Bilmediklerimi çalış</button>`:''}</div></div>`;
+    $('qagain').onclick=()=>$('qstart').click();$('qshare').onclick=()=>shareResult(Z);if($('qbad'))$('qbad').onclick=()=>{start(0);$('kart').scrollIntoView({behavior:'smooth'})};return}
   const {w,opts}=Z.qs[Z.i];
-  $('qbox').innerHTML=`<div class="qh"><span>Soru ${Z.i+1} / ${Z.qs.length}</span><span>${Z.right} doğru</span></div><div class="qw2"><b>${esc(w[1])}</b><em>${esc(w[2])}</em><p>ne demek?</p></div><div class="opts">${opts.map((o,i)=>`<button data-o="${i}">${esc(o.t)}</button>`).join('')}</div>`;
+  $('qbox').innerHTML=`<div class="qh"><span>Soru ${Z.i+1} / ${Z.qs.length}</span><span>${Z.right} doğru</span></div><div class="qw2"><b>${esc(w[1])} <button class="sp" data-say="${esc(w[1])}" aria-label="Okunuşu">🔊</button></b><em>${esc(w[2])}</em><p>ne demek?</p></div><div class="opts">${opts.map((o,i)=>`<button data-o="${i}">${esc(o.t)}</button>`).join('')}</div>`;
   document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
     const o=opts[+b.dataset.o];document.querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(opts[i].ok)x.classList.add('ok')});
     if(o.ok){Z.right++;mark(w[0],true)}else{b.classList.add('no');Z.wrong.push(w);mark(w[0],false)}
@@ -415,7 +454,7 @@ function renderList(){
   const t=fold($('q').value.trim()),g=$('grp').value;
   const L=W.filter(w=>(!g||w[7]==g)&&(!t||fold(w[1]+' '+w[3]+' '+w[5].join(' ')+' '+w[4].flat().join(' ')).includes(t)));
   $('count').textContent=`${L.length} kelime`;
-  $('tb').innerHTML=L.slice(0,shown).map(([n,w,pos,tr,col,forms,ot,gg,h])=>`<tr><td class="n">${n}</td><td class="w"><b>${esc(w)}</b><small>${esc(pos)}</small></td><td data-l="Türkçe">${esc(tr)}</td><td data-l="Kalıplar">${col.map(([e,x])=>`<span class="c"><b>${esc(e)}</b> <i>${esc(x)}</i></span>`).join('')}</td><td data-l="Diğer hâlleri">${esc(forms.join(', '))}${ot?`<br><i style="color:var(--soft)">${esc(ot)}</i>`:''}</td><td class="s" data-l="Set">${esc(h)}</td></tr>`).join('');
+  $('tb').innerHTML=L.slice(0,shown).map(([n,w,pos,tr,col,forms,ot,gg,h])=>`<tr><td class="n">${n}</td><td class="w"><b>${esc(w)}</b> <button class="sp" data-say="${esc(w)}" aria-label="${esc(w)} okunuşu">🔊</button><small>${esc(pos)}</small></td><td data-l="Türkçe">${esc(tr)}</td><td data-l="Kalıplar">${col.map(([e,x])=>`<span class="c"><b>${esc(e)}</b> <i>${esc(x)}</i></span>`).join('')}</td><td data-l="Diğer hâlleri">${esc(forms.join(', '))}${ot?`<br><i style="color:var(--soft)">${esc(ot)}</i>`:''}</td><td class="s" data-l="Set">${esc(h)}</td></tr>`).join('');
   $('more').hidden=L.length<=shown;
 }
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{shown=50;renderList()},150)});
@@ -424,12 +463,14 @@ $('more').onclick=()=>{shown+=100;renderList()};
 flip.addEventListener('click',()=>flip.classList.toggle('on'));
 $('know').onclick=()=>next(true);$('again').onclick=()=>next(false);
 document.addEventListener('click',e=>{
+  const sy=e.target.closest('[data-say]');if(sy){speak(sy.dataset.say);return}
   const p=e.target.closest('[data-play]');if(p){const b=IC.bolumler.find(x=>x.id==p.dataset.play);if(b)player(b.video,(b.bolum?`S${b.sezon} B${b.bolum} · `:'')+b.ad);return}
   const ep=e.target.closest('[data-ep]');if(ep){const i=decks.findIndex(d=>d.ep==ep.dataset.ep);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}return}
   const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
 document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
 function route(){const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
 addEventListener('hashchange',route);
+if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 fetch('icerik.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{IC=d}).catch(()=>{}).finally(()=>{countdown();route()});
 }
 </script>

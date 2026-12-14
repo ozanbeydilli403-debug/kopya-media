@@ -1,0 +1,236 @@
+<header class="top"><div class="wrap">
+  <a class="logo" href="#kur-5">Prep Çocuğu</a>
+  <div class="kurs" id="kurs" aria-label="Kur seç"></div>
+  <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#film">Kısa filmler</a><a href="#dizi" id="navdizi">KOPYA</a><a href="#liste">Tam liste</a></nav>
+</div></header>
+
+<div class="cd" id="cd"></div>
+
+<section class="hero">
+  <div class="snow"></div>
+  <div class="wrap">
+    <div>
+      <div class="tags"><span id="htag"></span><span>Bilkent Prep</span><span>Yapay zekâ dizisi</span></div>
+      <h1>Wordlist'i <span>dizi izleyerek</span> tekrar et.</h1>
+      <p id="hp"></p>
+      <div class="acts">
+        <a class="btn y" href="#kart">Kartlarla tekrar et</a>
+        <a class="btn o" href="#quiz">Kendini test et</a>
+      </div>
+    </div>
+    <figure class="phone"><img id="himg" src="img/sahne.jpg" alt="" width="540" height="780"><figcaption id="hcap"></figcaption></figure>
+  </div>
+</section>
+
+<section class="deck" id="kart"><div class="wrap">
+  <h2>Tekrar kartları</h2>
+  <p class="lead" id="klead"></p>
+  <div id="chipsets"></div>
+  <div class="stage">
+    <div>
+      <div class="bar"><i id="bar"></i></div>
+      <div class="meta"><span id="pos"></span><span id="score"></span></div>
+      <button class="flip" id="flip" aria-label="Kartı çevir">
+        <div class="in"><div class="face f1" id="front"></div><div class="face f2" id="back"></div></div>
+      </button>
+      <div class="ctl">
+        <button class="btn o" id="again">↻ Tekrar et</button>
+        <button class="btn y" id="know">✓ Biliyorum</button>
+      </div>
+      <div class="done" id="done"></div>
+    </div>
+    <aside class="side">
+      <h3>Nasıl kullanılır?</h3>
+      <ol>
+        <li>Önce kelimeye bak, anlamını aklından söyle.</li>
+        <li>Karta dokun, arkasında Türkçesi, kalıplar ve diğer hâlleri var.</li>
+        <li>Bildiysen <b>Biliyorum</b>, bilmediysen <b>Tekrar et</b>. Tekrar ettiğin kelimeler <b>Bilmediklerim</b> destesine girer, bu telefonda kayıtlı kalır.</li>
+      </ol>
+      <p class="lead" style="margin:14px 0 0;font-size:15px">Bilgisayardaysan: boşluk tuşu çevirir, → biliyorum, ← tekrar et.</p>
+      <button class="btn o sm" id="reset" style="margin-top:12px">Bu kurdaki ilerlememi sıfırla</button>
+    </aside>
+  </div>
+</div></section>
+
+<section class="quiz" id="quiz"><div class="wrap">
+  <h2>Quiz</h2>
+  <p class="lead">10 soru: İngilizce kelimeye en uygun Türkçe anlamı seç. Yanlış yaptıkların Bilmediklerim destesine eklenir.</p>
+  <div class="qbar">
+    <select id="qsrc" aria-label="Quiz hangi kelimelerden"></select>
+    <button class="btn y" id="qstart">Quiz'i başlat</button>
+  </div>
+  <div class="qbox" id="qbox" hidden></div>
+</div></section>
+
+<section class="films" id="film"><div class="wrap">
+  <h2>Kısa filmler</h2>
+  <p class="lead">CAT'ten önce her kur için 1 dakikalık filmler. Her filmde 5 kelime, sonunda mini quiz var.</p>
+  <div class="reels" id="reels"></div>
+</div></section>
+
+<section class="ep" id="dizi"><div class="wrap">
+  <h2>KOPYA dizisi</h2>
+  <p class="lead">Pre-Faculty wordlist'i sırayla ilerliyor. Her bölüm bir sonraki kelime aralığını alıyor, bölümleri sırayla izlersen listeyi baştan sona tekrar etmiş olursun.</p>
+  <div id="seasons"></div>
+</div></section>
+
+<section class="list" id="liste"><div class="wrap">
+  <h2>Tam liste</h2>
+  <p class="lead" id="llead"></p>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Kelime ya da Türkçesi ara…" aria-label="Listede ara">
+    <select id="grp" aria-label="Set ya da ünite seç"></select>
+  </div>
+  <div class="count" id="count">Liste yükleniyor…</div>
+  <table><thead><tr><th>No</th><th>Kelime</th><th>Türkçe</th><th>Kalıplar</th><th>Diğer hâlleri</th><th>Set</th></tr></thead><tbody id="tb"></tbody></table>
+  <button class="btn o more" id="more" hidden>Daha fazla göster</button>
+</div></section>
+
+<section class="follow" id="takip"><div class="wrap">
+  <img src="img/takip.jpg" alt="Prep Çocuğu Instagram gönderisi: karakterler kampüste, Takip Et yazısı" width="300" height="380">
+  <div>
+    <h2>Yeni bölümler Instagram'da.</h2>
+    <p>Her kur için wordlist dizileri. Takip et, yeni bölüm çıkınca kaçırma. Çıkan her bölüm ve film buraya da kendiliğinden eklenir.</p>
+    <a class="btn" href="https://www.instagram.com/bilkoprep_cocugu/">@bilkoprep_cocugu</a>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 Prep Çocuğu</span>
+  <span>Bağımsız bir öğrenci projesidir, Bilkent Üniversitesi'nin resmi sayfası değildir.</span>
+</div></footer>
+
+<dialog id="player"><div class="pl"><button class="x" id="pclose" aria-label="Kapat">✕</button><video id="pvid" controls playsinline></video><b id="ptitle"></b></div></dialog>
+
+<script>
+{
+const IG='https://www.instagram.com/bilkoprep_cocugu/';
+const KURS={5:['Pre-Faculty','PREFAC','B2'],4:['Upper-Intermediate','UPP','B1+'],3:['Intermediate','INT','B1'],2:['Pre-Intermediate','PIN','A2'],1:['Elementary','ELM','A1–A2']};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const cache={};let IC={bolumler:[],filmler:[],sinavlar:[]},kur=0,W=[],decks=[],di=0,q=[],total=0,known=0,shown=50;
+const deck=document.querySelector('.deck'),flip=$('flip');
+const live=x=>!x.yayin||Date.parse(x.yayin)<=Date.now();
+const bad=()=>new Set(store.get('pc_bilmedik_'+kur,[])),good=()=>new Set(store.get('pc_bildi_'+kur,[]));
+function mark(n,ok){const b=bad(),g=good();if(ok){b.delete(n);g.add(n)}else{b.add(n);g.delete(n)}store.set('pc_bilmedik_'+kur,[...b]);store.set('pc_bildi_'+kur,[...g])}
+
+$('kurs').innerHTML=[5,4,3,2,1].map(k=>`<a href="#kur-${k}" data-k="${k}">${k}<small>${KURS[k][1]}</small></a>`).join('');
+
+function countdown(){
+  const t=new Date();const today=Date.UTC(t.getFullYear(),t.getMonth(),t.getDate());
+  const up=(IC.sinavlar||[]).map(s=>{const [y,m,d]=s.tarih.split('-').map(Number);return {...s,gun:Math.round((Date.UTC(y,m-1,d)-today)/864e5)}}).filter(s=>s.gun>=0);
+  $('cd').hidden=!up.length;
+  $('cd').innerHTML=`<div class="wrap">${up.map(s=>`<div class="ci"><b>${s.gun==0?'BUGÜN':s.gun==1?'YARIN':s.gun+' gün'}</b><span>${esc(s.ad)} · ${esc(s.icerik)} · ${new Date(s.tarih+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'})}</span></div>`).join('')}<button class="btn y sm" id="cdgo">En zor 50 kelimeyi çalış →</button></div>`;
+  const g=$('cdgo');if(g)g.onclick=()=>{const i=decks.findIndex(d=>d.hard);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}};
+}
+function load(k){if(!cache[k])cache[k]=fetch(`data/k${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()});return cache[k]}
+function player(src,title){$('pvid').src=src;$('ptitle').textContent=title;$('player').showModal();$('pvid').play().catch(()=>{})}
+$('pclose').onclick=()=>$('player').close();$('player').addEventListener('close',()=>{$('pvid').pause();$('pvid').removeAttribute('src');$('pvid').load()});
+
+function renderFilms(){
+  const F=IC.filmler.filter(f=>f.kur==kur&&live(f));
+  $('film').hidden=!F.length;
+  $('reels').innerHTML=F.map((f,i)=>`<div class="reel"><video controls playsinline preload="none" poster="${esc(f.kapak)}" src="${esc(f.video)}" aria-label="${esc(f.baslik)} kısa filmi"></video><div class="t"><h3>${esc(f.baslik)}</h3><p>Film ${i+1} · ${kur}. Kur</p><div class="wl">${f.kelimeler.map(([w,t])=>`<span>${esc(w)} <i>${esc(t)}</i></span>`).join('')}</div></div></div>`).join('');
+}
+function renderSeasons(){
+  const B=IC.bolumler.filter(b=>b.kur==kur&&live(b));
+  $('dizi').hidden=$('navdizi').hidden=!B.length;
+  const ss=[...new Set(B.map(b=>b.sezon))].sort((a,b)=>b-a);
+  $('seasons').innerHTML=ss.map(s=>{const L=B.filter(b=>b.sezon==s);const lo=Math.min(...L.map(b=>b.kelime[0])),hi=Math.max(...L.map(b=>b.kelime[1]));
+    return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
+      return `<div class="ec">${b.kapak?`<img src="${esc(b.kapak)}" alt="${code} ${esc(b.ad)} kapağı" loading="lazy" width="300" height="400">`:`<div class="blank">${code}</div>`}<div><b>${esc(b.ad)}</b><span class="nm">${code}</span><small>Kelime ${b.kelime[0]}–${b.kelime[1]}</small></div><div class="eb">${b.video?`<button data-play="${esc(b.id)}">▶ İzle</button>`:`<a href="${esc(b.instagram||IG)}">Instagram'da izle</a>`}${b.bolum?`<button data-ep="${esc(b.id)}">Kartlar →</button>`:''}</div></div>`}).join('')}</div>`}).join('');
+}
+function setKur(k){
+  kur=k;const [name,code,cefr]=KURS[k];
+  document.querySelectorAll('#kurs a').forEach(a=>a.dataset.k==k?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('htag').textContent=`${code} · ${k}. Kur · ${cefr}`;
+  $('hp').textContent=`${name} (${k}. kur) wordlist'i: kartlarla tekrar et, quiz çöz, kısa filmleri izle, tam listede kelimenin bütün hâllerine bak.`;
+  const img=$('himg'),f1=IC.filmler.find(f=>f.kur==k&&live(f));
+  if(k==5){img.src='img/sahne.jpg';img.alt="KOPYA dizisinden bir sahne: altyazıda 'deserted' kelimesinin altında Türkçe anlamı ISSIZ";$('hcap').innerHTML='Altyazıda <b>deserted</b> → ıssız. Kelime 138\'in bölümdeki hâli.'}
+  else{img.src=f1?f1.kapak:'img/takip.jpg';img.alt=`${k}. kur kısa filminin kapağı`;$('hcap').innerHTML=''}
+  renderFilms();renderSeasons();
+  $('count').textContent='Liste yükleniyor…';$('tb').innerHTML='';$('chipsets').innerHTML='';$('front').innerHTML='<span>Yükleniyor…</span>';$('qbox').hidden=true;
+  load(k).then(d=>{if(kur!=k)return;W=d;build()}).catch(()=>{$('count').textContent='Liste yüklenemedi, sayfayı yenile.'});
+}
+function build(keep){
+  const groups=[...new Set(W.map(w=>w[7]))],B=bad(),G=good(),by=new Map(W.map(w=>[w[0],w]));
+  const hard=W.map((w,i)=>[w,i]).sort((a,b)=>b[0][12]-a[0][12]||a[1]-b[1]).slice(0,50).map(x=>x[0]).sort((a,b)=>a[0]-b[0]);
+  const eps=IC.bolumler.filter(b=>b.kur==kur&&b.bolum&&live(b)).sort((a,b)=>a.kelime[0]-b.kelime[0]);
+  decks=[{n:'Bilmediklerim',sub:B.size,bad:1,ws:[...B].map(n=>by.get(n)).filter(Boolean)},{n:'En zor 50',sub:'',hard:1,ws:hard}]
+    .concat(eps.map(b=>({n:`S${b.sezon} B${b.bolum}`,sub:`${b.kelime[0]}–${b.kelime[1]}`,ep:b.id,ws:W.filter(w=>w[0]>=b.kelime[0]&&w[0]<=b.kelime[1])})))
+    .concat(groups.map(g=>{const ws=W.filter(w=>w[7]==g);return {n:g,sub:`${ws.filter(w=>G.has(w[0])).length}/${ws.length}`,ws}}));
+  const chip=(d,i)=>`<button data-d="${i}" aria-pressed="false"${d.bad&&!d.ws.length?' disabled':''}>${esc(d.n)}${d.sub!==''?`<small>${esc(d.sub)}</small>`:''}</button>`;
+  $('chipsets').innerHTML=`<div class="chips">${decks.map((d,i)=>d.bad||d.hard?chip(d,i):'').join('')}</div>`+(eps.length?`<div class="chipl">KOPYA bölümleri</div><div class="chips">${decks.map((d,i)=>d.ep?chip(d,i):'').join('')}</div>`:'')+`<div class="chipl">${groups[0].startsWith('Unit')?'Üniteler':'Setler'} <span>(bildiğin / toplam)</span></div><div class="chips">${decks.map((d,i)=>d.bad||d.hard||d.ep?'':chip(d,i)).join('')}</div>`;
+  $('klead').textContent=`Bir deste seç, karta dokunup çevir.${eps.length?' KOPYA bölüm kartlarının arkasında dizideki cümle de var.':''} "En zor 50" bu kurun en ileri seviye kelimeleri.`;
+  $('llead').textContent=`${KURS[kur][0]} wordlist'inin tamamı: ${W.length} kelime. Türkçesi, sınavda çıkan kalıplar ve kelimenin diğer hâlleri.`;
+  $('grp').innerHTML=`<option value="">Hepsi (${W.length})</option>`+groups.map(g=>`<option>${esc(g)}</option>`).join('');
+  $('qsrc').innerHTML=decks.map((d,i)=>d.ws.length>=4?`<option value="${i}">${esc(d.n)}${d.bad?` (${d.ws.length})`:''}</option>`:'').join('')+`<option value="all">Bütün liste (${W.length})</option>`;
+  if(!keep){$('q').value='';shown=50;renderList();start(eps.length?decks.findIndex(d=>d.ep==eps[eps.length-1].id):2+eps.length)}
+}
+function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
+function start(i){
+  di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();total=q.length;known=0;deck.classList.remove('fin');
+  document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));
+  show();
+}
+function show(){
+  $('bar').style.width=(total?known/total*100:0)+'%';$('score').textContent=`${known} / ${total} biliyorum`;
+  if(!q.length){deck.classList.add('fin');const nx=decks[di+1]&&!decks[di].bad&&!decks[di].hard?decks[di+1]:null;
+    $('done').innerHTML=total?`<b>Bitti!</b><p>${esc(decks[di].n)} destesini geçtin.</p>${nx?`<button class="btn y" id="next">Sıradaki: ${esc(nx.n)} →</button>`:''}<button class="btn o" id="re" style="color:#fff">Baştan başla</button>`:`<b>Boş!</b><p>Bu destede kart yok. Tekrar et dediğin kelimeler buraya gelir.</p>`;
+    if(nx)$('next').onclick=()=>start(di+1);if($('re'))$('re').onclick=()=>start(di);return}
+  const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn]=q[0];
+  flip.classList.remove('on');$('pos').textContent=`Kalan ${q.length} kart`;
+  $('front').innerHTML=`<small>KELİME ${n} · ${esc(decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
+  $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(sn?`<div class="sn"><small>${orn?'ÖRNEK CÜMLE':'BÖLÜMDE'}</small>"${hl(sn,sf||w)}"</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'');
+}
+function next(ok){if(!q.length)return;const c=q.shift();mark(c[0],ok);if(ok)known++;else q.splice(Math.min(3,q.length),0,c);show();refreshChips()}
+function refreshChips(){const B=bad(),G=good();document.querySelectorAll('#chipsets button').forEach(b=>{const d=decks[b.dataset.d];if(!d)return;const s=b.querySelector('small');
+  if(d.bad){if(s)s.textContent=B.size;b.disabled=!B.size&&di!=b.dataset.d}else if(!d.ep&&!d.hard&&s)s.textContent=`${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length}`})}
+$('reset').onclick=()=>{store.set('pc_bilmedik_'+kur,[]);store.set('pc_bildi_'+kur,[]);build(true);start(di)};
+
+// quiz
+let QZ=null;
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const first=t=>t.split(' · ')[0];
+$('qstart').onclick=()=>{
+  const v=$('qsrc').value,pool=v=='all'?W:decks[+v].ws;if(pool.length<4)return;
+  const qs=shuf(pool.slice()).slice(0,10).map(w=>{const same=W.filter(x=>x!==w&&x[2]==w[2]&&first(x[3])!=first(w[3]));const others=shuf((same.length>=3?same:W.filter(x=>x!==w)).slice()).slice(0,3);
+    return {w,opts:shuf([w,...others].map(x=>({t:first(x[3]),ok:x===w})))}});
+  QZ={qs,i:0,right:0,wrong:[]};$('qbox').hidden=false;qShow();$('qbox').scrollIntoView({behavior:'smooth',block:'nearest'});
+};
+function qShow(){
+  const Z=QZ;if(Z.i>=Z.qs.length){
+    $('qbox').innerHTML=`<div class="qres"><b>${Z.right} / ${Z.qs.length}</b><p>${Z.right==Z.qs.length?'Hepsi doğru, helal!':Z.right>=7?'Gayet iyi, birkaç kelime kaldı.':'Biraz daha tekrar lazım.'}</p>${Z.wrong.length?`<p class="qw">Yanlışların Bilmediklerim destesine eklendi:</p><ul>${Z.wrong.map(w=>`<li><b>${esc(w[1])}</b> ${esc(w[3])}</li>`).join('')}</ul>`:''}<div class="acts"><button class="btn y" id="qagain">Yeni quiz</button>${Z.wrong.length?`<button class="btn o" id="qbad">Bilmediklerimi çalış</button>`:''}</div></div>`;
+    $('qagain').onclick=()=>$('qstart').click();if($('qbad'))$('qbad').onclick=()=>{start(0);$('kart').scrollIntoView({behavior:'smooth'})};return}
+  const {w,opts}=Z.qs[Z.i];
+  $('qbox').innerHTML=`<div class="qh"><span>Soru ${Z.i+1} / ${Z.qs.length}</span><span>${Z.right} doğru</span></div><div class="qw2"><b>${esc(w[1])}</b><em>${esc(w[2])}</em><p>ne demek?</p></div><div class="opts">${opts.map((o,i)=>`<button data-o="${i}">${esc(o.t)}</button>`).join('')}</div>`;
+  document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+    const o=opts[+b.dataset.o];document.querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(opts[i].ok)x.classList.add('ok')});
+    if(o.ok){Z.right++;mark(w[0],true)}else{b.classList.add('no');Z.wrong.push(w);mark(w[0],false)}
+    refreshChips();setTimeout(()=>{Z.i++;qShow()},o.ok?700:1600)});
+}
+
+const fold=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ı/g,'i');
+function renderList(){
+  const t=fold($('q').value.trim()),g=$('grp').value;
+  const L=W.filter(w=>(!g||w[7]==g)&&(!t||fold(w[1]+' '+w[3]+' '+w[5].join(' ')+' '+w[4].flat().join(' ')).includes(t)));
+  $('count').textContent=`${L.length} kelime`;
+  $('tb').innerHTML=L.slice(0,shown).map(([n,w,pos,tr,col,forms,ot,gg,h])=>`<tr><td class="n">${n}</td><td class="w"><b>${esc(w)}</b><small>${esc(pos)}</small></td><td data-l="Türkçe">${esc(tr)}</td><td data-l="Kalıplar">${col.map(([e,x])=>`<span class="c"><b>${esc(e)}</b> <i>${esc(x)}</i></span>`).join('')}</td><td data-l="Diğer hâlleri">${esc(forms.join(', '))}${ot?`<br><i style="color:var(--soft)">${esc(ot)}</i>`:''}</td><td class="s" data-l="Set">${esc(h)}</td></tr>`).join('');
+  $('more').hidden=L.length<=shown;
+}
+let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{shown=50;renderList()},150)});
+$('grp').addEventListener('change',()=>{shown=50;renderList()});
+$('more').onclick=()=>{shown+=100;renderList()};
+flip.addEventListener('click',()=>flip.classList.toggle('on'));
+$('know').onclick=()=>next(true);$('again').onclick=()=>next(false);
+document.addEventListener('click',e=>{
+  const p=e.target.closest('[data-play]');if(p){const b=IC.bolumler.find(x=>x.id==p.dataset.play);if(b)player(b.video,(b.bolum?`S${b.sezon} B${b.bolum} · `:'')+b.ad);return}
+  const ep=e.target.closest('[data-ep]');if(ep){const i=decks.findIndex(d=>d.ep==ep.dataset.ep);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}return}
+  const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
+document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
+function route(){const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
+addEventListener('hashchange',route);
+fetch('icerik.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{IC=d}).catch(()=>{}).finally(()=>{countdown();route()});
+}
+</script>

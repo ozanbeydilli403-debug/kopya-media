@@ -1,0 +1,585 @@
+{
+ "_not": "Yeni içerik: listeye bir satır ekle, video/kapak dosyasını docs/ altına koy. 'yayin' (UTC) saati gelince sitede kendiliğinden görünür. Ayrıntı: docs/ICERIK-EKLEME.md",
+ "sinavlar": [
+  {
+   "ad": "CAT 1. kısım",
+   "icerik": "Listening & Reading",
+   "tarih": "2026-12-16"
+  },
+  {
+   "ad": "CAT 2. kısım",
+   "icerik": "Vocabulary, Grammar & Reading",
+   "tarih": "2026-12-23"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "s1b1",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 1,
+   "bolum": 1,
+   "ad": "Bölüm 1",
+   "kelime": [
+    1,
+    19
+   ],
+   "video": null,
+   "kapak": null,
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-10T12:00:00Z"
+  },
+  {
+   "id": "s1b2",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 1,
+   "bolum": 2,
+   "ad": "Rumor",
+   "kelime": [
+    20,
+    38
+   ],
+   "video": null,
+   "kapak": "img/bolum/s1b2.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-11T10:32:00Z"
+  },
+  {
+   "id": "s1b3",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 1,
+   "bolum": 3,
+   "ad": "Procedure",
+   "kelime": [
+    39,
+    56
+   ],
+   "video": "video/s1b3.mp4",
+   "kapak": "img/bolum/s1b3.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-11T17:30:00Z"
+  },
+  {
+   "id": "s1b4",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 1,
+   "bolum": 4,
+   "ad": "Replica",
+   "kelime": [
+    57,
+    75
+   ],
+   "video": "video/s1b4.mp4",
+   "kapak": "img/bolum/s1b4.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-11T20:00:00Z"
+  },
+  {
+   "id": "s1b5",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 1,
+   "bolum": 5,
+   "ad": "Blink",
+   "kelime": [
+    76,
+    94
+   ],
+   "video": null,
+   "kapak": "img/bolum/s1b5.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-12T10:00:00Z"
+  },
+  {
+   "id": "s2fragman",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 0,
+   "ad": "Kime güveneceksin?",
+   "kelime": [
+    95,
+    188
+   ],
+   "video": "video/s2fragman.mp4",
+   "kapak": "img/bolum/s2fragman.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-12T11:00:00Z"
+  },
+  {
+   "id": "s2b1",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 1,
+   "ad": "Two Kağans",
+   "kelime": [
+    95,
+    113
+   ],
+   "video": "video/s2b1.mp4",
+   "kapak": "img/bolum/s2b1.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-12T15:00:00Z"
+  },
+  {
+   "id": "s2b2",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 2,
+   "ad": "Genius",
+   "kelime": [
+    114,
+    131
+   ],
+   "video": "video/s2b2.mp4",
+   "kapak": "img/bolum/s2b2.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-12T19:00:00Z"
+  },
+  {
+   "id": "s2b3",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 3,
+   "ad": "Zeynep",
+   "kelime": [
+    132,
+    150
+   ],
+   "video": "video/s2b3.mp4",
+   "kapak": "img/bolum/s2b3.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-13T07:00:00Z"
+  },
+  {
+   "id": "s2b4",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 4,
+   "ad": "Azra",
+   "kelime": [
+    151,
+    169
+   ],
+   "video": "video/s2b4.mp4",
+   "kapak": "img/bolum/s2b4.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-13T11:00:00Z"
+  },
+  {
+   "id": "s2b5",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 2,
+   "bolum": 5,
+   "ad": "Don't trust Ozan",
+   "kelime": [
+    170,
+    188
+   ],
+   "video": "video/s2b5.mp4",
+   "kapak": "img/bolum/s2b5.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-13T15:00:00Z"
+  }
+ ],
+ "filmler": [
+  {
+   "id": "k1r1",
+   "kur": 1,
+   "baslik": "Piknikte rezalet",
+   "kelimeler": [
+    [
+     "chew",
+     "çiğnemek"
+    ],
+    [
+     "boil",
+     "haşlamak"
+    ],
+    [
+     "tidy",
+     "derli toplu"
+    ],
+    [
+     "crowded",
+     "kalabalık"
+    ],
+    [
+     "polite",
+     "kibar"
+    ]
+   ],
+   "quiz": {
+    "kelime": "polite",
+    "secenekler": [
+     "kibar",
+     "polis",
+     "kızgın"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k1r1.mp4",
+   "kapak": "img/cat/k1r1.jpg",
+   "yayin": "2026-12-14T11:00:00Z"
+  },
+  {
+   "id": "k1r2",
+   "kur": 1,
+   "baslik": "Büyükanneden zarf",
+   "kelimeler": [
+    [
+     "widow",
+     "dul kadın"
+    ],
+    [
+     "niece",
+     "kız yeğen"
+    ],
+    [
+     "envelope",
+     "zarf"
+    ],
+    [
+     "wrist",
+     "bilek"
+    ],
+    [
+     "cupboard",
+     "dolap"
+    ]
+   ],
+   "quiz": {
+    "kelime": "niece",
+    "secenekler": [
+     "kız yeğen",
+     "teyze",
+     "torun"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k1r2.mp4",
+   "kapak": "img/cat/k1r2.jpg",
+   "yayin": "2026-12-14T11:46:40Z"
+  },
+  {
+   "id": "k2r1",
+   "kur": 2,
+   "baslik": "Ceketim yırtıldı",
+   "kelimeler": [
+    [
+     "afford",
+     "parası yetmek"
+    ],
+    [
+     "mend",
+     "dikmek, tamir etmek"
+    ],
+    [
+     "lend",
+     "ödünç vermek"
+    ],
+    [
+     "borrow",
+     "ödünç almak"
+    ],
+    [
+     "generous",
+     "cömert"
+    ]
+   ],
+   "quiz": {
+    "kelime": "lend",
+    "secenekler": [
+     "ödünç vermek",
+     "satmak",
+     "kaybetmek"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k2r1.mp4",
+   "kapak": "img/cat/k2r1.jpg",
+   "yayin": "2026-12-14T12:33:20Z"
+  },
+  {
+   "id": "k2r2",
+   "kur": 2,
+   "baslik": "Saçım yeşil oldu",
+   "kelimeler": [
+    [
+     "swollen",
+     "şişmiş"
+    ],
+    [
+     "dye",
+     "boyamak"
+    ],
+    [
+     "ankle",
+     "ayak bileği"
+    ],
+    [
+     "annoy",
+     "sinir etmek"
+    ],
+    [
+     "shy",
+     "utangaç"
+    ]
+   ],
+   "quiz": {
+    "kelime": "swollen",
+    "secenekler": [
+     "şişmiş",
+     "kırık",
+     "soğuk"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k2r2.mp4",
+   "kapak": "img/cat/k2r2.jpg",
+   "yayin": "2026-12-14T13:20:00Z"
+  },
+  {
+   "id": "k3r1",
+   "kur": 3,
+   "baslik": "Film gecesi yine ertelendi",
+   "kelimeler": [
+    [
+     "postpone",
+     "ertelemek"
+    ],
+    [
+     "bargain",
+     "kelepir"
+    ],
+    [
+     "drought",
+     "kuraklık"
+    ],
+    [
+     "receipt",
+     "fiş"
+    ],
+    [
+     "squeeze",
+     "sıkmak"
+    ]
+   ],
+   "quiz": {
+    "kelime": "postpone",
+    "secenekler": [
+     "ertelemek",
+     "iptal etmek",
+     "hazırlamak"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k3r1.mp4",
+   "kapak": "img/cat/k3r1.jpg",
+   "yayin": "2026-12-14T14:06:40Z"
+  },
+  {
+   "id": "k3r2",
+   "kur": 3,
+   "baslik": "Esneme salgını",
+   "kelimeler": [
+    [
+     "yawn",
+     "esnemek"
+    ],
+    [
+     "eager",
+     "hevesli"
+    ],
+    [
+     "scratch",
+     "kaşımak"
+    ],
+    [
+     "bother",
+     "rahatsız etmek"
+    ],
+    [
+     "pour",
+     "dökmek"
+    ]
+   ],
+   "quiz": {
+    "kelime": "eager",
+    "secenekler": [
+     "hevesli",
+     "kızgın",
+     "aç"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k3r2.mp4",
+   "kapak": "img/cat/k3r2.jpg",
+   "yayin": "2026-12-14T14:53:20Z"
+  },
+  {
+   "id": "k4r1",
+   "kur": 4,
+   "baslik": "Bayılmak üzereyim",
+   "kelimeler": [
+    [
+     "faint",
+     "bayılmak"
+    ],
+    [
+     "boast",
+     "övünmek"
+    ],
+    [
+     "thorough",
+     "titiz, kapsamlı"
+    ],
+    [
+     "swallow",
+     "yutmak"
+    ],
+    [
+     "rotten",
+     "çürük"
+    ]
+   ],
+   "quiz": {
+    "kelime": "faint",
+    "secenekler": [
+     "bayılmak",
+     "ağlamak",
+     "uyumak"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k4r1.mp4",
+   "kapak": "img/cat/k4r1.jpg",
+   "yayin": "2026-12-14T15:40:00Z"
+  },
+  {
+   "id": "k4r2",
+   "kur": 4,
+   "baslik": "Bana 200 lira borçlusun",
+   "kelimeler": [
+    [
+     "owe",
+     "borçlu olmak"
+    ],
+    [
+     "seldom",
+     "nadiren"
+    ],
+    [
+     "beg",
+     "yalvarmak"
+    ],
+    [
+     "hesitate",
+     "tereddüt etmek"
+    ],
+    [
+     "quarrel",
+     "kavga"
+    ]
+   ],
+   "quiz": {
+    "kelime": "seldom",
+    "secenekler": [
+     "nadiren",
+     "sık sık",
+     "asla"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k4r2.mp4",
+   "kapak": "img/cat/k4r2.jpg",
+   "yayin": "2026-12-14T16:26:40Z"
+  },
+  {
+   "id": "k5r1",
+   "kur": 5,
+   "baslik": "Bilkent'te son kahve",
+   "kelimeler": [
+    [
+     "scarce",
+     "kıt"
+    ],
+    [
+     "reluctant",
+     "isteksiz"
+    ],
+    [
+     "hinder",
+     "engellemek"
+    ],
+    [
+     "tempt",
+     "cezbetmek"
+    ],
+    [
+     "refrain",
+     "kaçınmak"
+    ]
+   ],
+   "quiz": {
+    "kelime": "scarce",
+    "secenekler": [
+     "kıt",
+     "korkmuş",
+     "dağınık"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k5r1.mp4",
+   "kapak": "img/cat/k5r1.jpg",
+   "yayin": "2026-12-14T17:13:20Z"
+  },
+  {
+   "id": "k5r2",
+   "kur": 5,
+   "baslik": "10 dakikada 47 mesaj",
+   "kelimeler": [
+    [
+     "nuisance",
+     "baş belası"
+    ],
+    [
+     "presumably",
+     "muhtemelen"
+    ],
+    [
+     "reckon",
+     "sanmak"
+    ],
+    [
+     "idle",
+     "boş, aylak"
+    ],
+    [
+     "modest",
+     "alçakgönüllü"
+    ]
+   ],
+   "quiz": {
+    "kelime": "nuisance",
+    "secenekler": [
+     "baş belası",
+     "hemşire",
+     "haber"
+    ],
+    "dogru": 0
+   },
+   "video": "video/k5r2.mp4",
+   "kapak": "img/cat/k5r2.jpg",
+   "yayin": "2026-12-14T18:00:00Z"
+  }
+ ]
+}

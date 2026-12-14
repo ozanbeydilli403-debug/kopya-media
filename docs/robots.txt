@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ozanbeydilli403-debug.github.io/kopya-media/sitemap.xml

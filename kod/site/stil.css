@@ -198,3 +198,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .lnk{background:none;border:0;padding:0;color:var(--soft);text-decoration:underline;font:inherit;cursor:pointer}
 .sp{background:none;border:0;cursor:pointer;font-size:16px;padding:2px 4px;vertical-align:middle;min-width:32px;min-height:32px}
 .qw2 .sp{font-size:22px}
+.qlink{background:#232766;border-radius:16px;padding:12px 14px;margin:6px 0 14px;text-align:left}
+.qlink p{margin:0 0 8px;font-size:14px;color:#dfe2ff}
+.qlink div{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qlink code{flex:1 1 200px;font-size:13px;color:var(--yellow);overflow-wrap:anywhere;user-select:all}

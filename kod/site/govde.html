@@ -159,6 +159,7 @@ function build(keep){
   $('llead').textContent=`${KURS[kur][0]} wordlist'inin tamamı: ${W.length} kelime. Türkçesi, sınavda çıkan kalıplar ve kelimenin diğer hâlleri.`;
   $('grp').innerHTML=`<option value="">Hepsi (${W.length})</option>`+groups.map(g=>`<option>${esc(g)}</option>`).join('');
   $('qsrc').innerHTML=decks.map((d,i)=>d.ws.length>=4?`<option value="${i}">${esc(d.n)}${d.bad?` (${d.ws.length})`:''}</option>`:'').join('')+`<option value="all">Bütün liste (${W.length})</option>`;
+  if(PQ&&PQ.k==kur){const s=PQ.s;PQ=null;setTimeout(()=>openQuiz(s),0)}
   if(!keep){$('q').value='';shown=50;renderList();start(eps.length?decks.findIndex(d=>d.ep==eps[eps.length-1].id):2+eps.length)}
 }
 function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
@@ -198,11 +199,11 @@ async function shareResult(Z){
   x.fillStyle='#9fb0ff';x.font='700 38px Nunito,sans-serif';x.fillText(Z.src||'',540,1040);
   x.fillStyle='#fff';x.font='800 56px Nunito,sans-serif';x.fillText('Sen kaç yaparsın?',540,1300);
   x.fillStyle=Y;x.beginPath();x.roundRect(190,1380,700,120,60);x.fill();x.fillStyle='#171a3d';x.font='800 48px Nunito,sans-serif';x.fillText('@bilkoprep_cocugu',540,1458);
-  x.fillStyle='#dfe2ff';x.font='700 34px Nunito,sans-serif';x.fillText(location.host+location.pathname.replace(/index\.html$/,''),540,1580);
+  x.fillStyle='#dfe2ff';x.font='700 34px Nunito,sans-serif';x.fillText('Bu quizi çöz: hikâyedeki linke dokun 👆',540,1580);
   x.fillStyle='#b9bde8';x.font='700 28px Nunito,sans-serif';x.fillText('Bilkent Prep · wordlist dizileri',540,1800);
-  const blob=await new Promise(r=>c.toBlob(r,'image/png'));const file=new File([blob],'prep-cocugu-quiz.png',{type:'image/png'});
+  const blob=await new Promise(r=>c.toBlob(r,'image/png'));try{await navigator.clipboard.writeText(qlink())}catch(e){}const file=new File([blob],'prep-cocugu-quiz.png',{type:'image/png'});
   btn.disabled=false;btn.textContent='📸 Sonucu paylaş';
-  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:`Prep Çocuğu ${kur}. kur quizinde ${Z.right}/${Z.qs.length} yaptım!`});return}}catch(e){if(e.name=='AbortError')return}
+  try{if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],text:`Prep Çocuğu ${kur}. kur quizinde ${Z.right}/${Z.qs.length} yaptım! Sen de çöz: ${qlink()}`});$('qcopy').textContent='Link kopyalandı ✓';return}}catch(e){if(e.name=='AbortError')return}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='prep-cocugu-quiz.png';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
 }
 // sesli okunuş
@@ -212,7 +213,10 @@ if(synth){pickVoice();synth.onvoiceschanged=pickVoice}else $('say').hidden=true;
 function speak(t){if(!synth)return;synth.cancel();const u=new SpeechSynthesisUtterance(t.split('/')[0].replace(/\(.*?\)/g,'').trim());u.lang=VO?.lang||'en-GB';if(VO)u.voice=VO;u.rate=.9;synth.speak(u)}
 $('say').onclick=()=>{if(q[0])speak(q[0][1])};
 // quiz
-let QZ=null;
+let QZ=null,PQ=null;
+const slug=s=>String(s).toLocaleLowerCase('tr').replace(/ı/g,'i').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const qlink=()=>{const v=$('qsrc').value;return location.origin+location.pathname+'#quiz-'+kur+'-'+(v=='all'?'hepsi':slug(decks[+v].n))};
+function openQuiz(s){const i=s=='hepsi'?'all':String(decks.findIndex(d=>!d.bad&&slug(d.n)==s));if(i!='-1'&&[...$('qsrc').options].some(o=>o.value==i))$('qsrc').value=i;$('qstart').click();setTimeout(()=>$('quiz').scrollIntoView({block:'start'}),50)}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const first=t=>t.split(' · ')[0];
 $('qstart').onclick=()=>{
@@ -223,8 +227,8 @@ $('qstart').onclick=()=>{
 };
 function qShow(){
   const Z=QZ;if(Z.i>=Z.qs.length){
-    $('qbox').innerHTML=`<div class="qres"><b>${Z.right} / ${Z.qs.length}</b><p>${Z.right==Z.qs.length?'Hepsi doğru, helal!':Z.right>=7?'Gayet iyi, birkaç kelime kaldı.':'Biraz daha tekrar lazım.'}</p>${Z.wrong.length?`<p class="qw">Yanlışların Bilmediklerim destesine eklendi:</p><ul>${Z.wrong.map(w=>`<li><b>${esc(w[1])}</b> ${esc(w[3])}</li>`).join('')}</ul>`:''}<div class="acts"><button class="btn y" id="qshare">📸 Sonucu paylaş</button><button class="btn o" id="qagain">Yeni quiz</button>${Z.wrong.length?`<button class="btn o" id="qbad">Bilmediklerimi çalış</button>`:''}</div></div>`;
-    $('qagain').onclick=()=>$('qstart').click();$('qshare').onclick=()=>shareResult(Z);if($('qbad'))$('qbad').onclick=()=>{start(0);$('kart').scrollIntoView({behavior:'smooth'})};return}
+    $('qbox').innerHTML=`<div class="qres"><b>${Z.right} / ${Z.qs.length}</b><p>${Z.right==Z.qs.length?'Hepsi doğru, helal!':Z.right>=7?'Gayet iyi, birkaç kelime kaldı.':'Biraz daha tekrar lazım.'}</p>${Z.wrong.length?`<p class="qw">Yanlışların Bilmediklerim destesine eklendi:</p><ul>${Z.wrong.map(w=>`<li><b>${esc(w[1])}</b> ${esc(w[3])}</li>`).join('')}</ul>`:''}<div class="qlink"><p>Story'de görenler dokunup aynı quizi çözsün: paylaşırken <b>Bağlantı</b> çıkartmasını ekle ve bu linki yapıştır.</p><div><code id="ql">${esc(qlink())}</code><button class="btn y sm" id="qcopy">Linki kopyala</button></div></div><div class="acts"><button class="btn y" id="qshare">📸 Sonucu paylaş</button><button class="btn o" id="qagain">Yeni quiz</button>${Z.wrong.length?`<button class="btn o" id="qbad">Bilmediklerimi çalış</button>`:''}</div></div>`;
+    $('qagain').onclick=()=>$('qstart').click();$('qshare').onclick=()=>shareResult(Z);$('qcopy').onclick=async()=>{try{await navigator.clipboard.writeText(qlink());$('qcopy').textContent='Kopyalandı ✓'}catch(e){const r=document.createRange();r.selectNodeContents($('ql'));getSelection().removeAllRanges();getSelection().addRange(r)}};if($('qbad'))$('qbad').onclick=()=>{start(0);$('kart').scrollIntoView({behavior:'smooth'})};return}
   const {w,opts}=Z.qs[Z.i];
   $('qbox').innerHTML=`<div class="qh"><span>Soru ${Z.i+1} / ${Z.qs.length}</span><span>${Z.right} doğru</span></div><div class="qw2"><b>${esc(w[1])} <button class="sp" data-say="${esc(w[1])}" aria-label="Okunuşu">🔊</button></b><em>${esc(w[2])}</em><p>ne demek?</p></div><div class="opts">${opts.map((o,i)=>`<button data-o="${i}">${esc(o.t)}</button>`).join('')}</div>`;
   document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
@@ -252,7 +256,8 @@ document.addEventListener('click',e=>{
   const ep=e.target.closest('[data-ep]');if(ep){const i=decks.findIndex(d=>d.ep==ep.dataset.ep);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}return}
   const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
 document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
-function route(){const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
+function route(){const z=location.hash.match(/^#quiz-([1-5])-([a-z0-9-]+)$/);if(z){const k=+z[1];if(k!=kur){PQ={k,s:z[2]};store.set('pc_kur',k);setKur(k)}else if(W.length)openQuiz(z[2]);else PQ={k,s:z[2]};return}
+  const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
 addEventListener('hashchange',route);
 if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 fetch('icerik.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{IC=d}).catch(()=>{}).finally(()=>{countdown();route()});

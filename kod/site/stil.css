@@ -224,3 +224,10 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 .ga{margin:12px 0 0}.ga .btn{display:flex;margin-top:10px;min-height:42px}
 .gs{font-size:18px;margin:0 0 10px}.gs b{color:var(--yellow);font-size:24px}
 .gq .btn.o{color:#fff}
+
+.fq{margin-top:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fq p{margin:0;width:100%;font-size:15px}
+.fq button{min-height:40px;padding:0 14px;border-radius:999px;border:2px solid #3a3f93;background:#232766;color:#fff;font:800 15px Nunito,sans-serif;cursor:pointer}
+.fq button.ok{background:var(--yellow);color:#171a3d;border-color:var(--yellow)}
+.fq button.no{text-decoration:line-through;border-color:#9fb0ff}
+.fq .fr{margin-top:4px}

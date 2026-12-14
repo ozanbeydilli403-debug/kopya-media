@@ -127,7 +127,7 @@ $('pclose').onclick=()=>$('player').close();$('player').addEventListener('close'
 function renderFilms(){
   const F=IC.filmler.filter(f=>f.kur==kur&&live(f));
   $('film').hidden=!F.length;
-  $('reels').innerHTML=F.map((f,i)=>`<div class="reel"><video controls playsinline preload="none" poster="${esc(f.kapak)}" src="${esc(f.video)}" aria-label="${esc(f.baslik)} kısa filmi"></video><div class="t"><h3>${esc(f.baslik)}</h3><p>Film ${i+1} · ${kur}. Kur</p><div class="wl">${f.kelimeler.map(([w,t])=>`<span>${esc(w)} <i>${esc(t)}</i></span>`).join('')}</div></div></div>`).join('');
+  $('reels').innerHTML=F.map((f,i)=>`<div class="reel"><video controls playsinline preload="none" poster="${esc(f.kapak)}" src="${esc(f.video)}" aria-label="${esc(f.baslik)} kısa filmi"></video><div class="t"><h3>${esc(f.baslik)}</h3><p>Film ${i+1} · ${kur}. Kur</p><div class="wl">${f.kelimeler.map(([w,t])=>`<span>${esc(w)} <i>${esc(t)}</i></span>`).join('')}</div>${f.quiz?`<div class="fq" data-fq="${esc(f.id)}"><p>Filmdeki soru: <b>${esc(f.quiz.kelime)}</b> ne demek?</p>${f.quiz.secenekler.map((s,j)=>`<button data-j="${j}">${esc(s)}</button>`).join('')}</div>`:''}</div></div>`).join('');
 }
 function renderSeasons(){
   const B=IC.bolumler.filter(b=>b.kur==kur&&live(b));
@@ -281,6 +281,7 @@ document.addEventListener('click',e=>{
   const sy=e.target.closest('[data-say]');if(sy){speak(sy.dataset.say);return}
   const p=e.target.closest('[data-play]');if(p){const b=IC.bolumler.find(x=>x.id==p.dataset.play);if(b)player(b.video,(b.bolum?`S${b.sezon} B${b.bolum} · `:'')+b.ad);return}
   const ep=e.target.closest('[data-ep]');if(ep){const i=decks.findIndex(d=>d.ep==ep.dataset.ep);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}return}
+  const fq=e.target.closest('.fq button');if(fq){const box=fq.parentElement,f=IC.filmler.find(x=>x.id==box.dataset.fq);if(!f||box.dataset.done)return;box.dataset.done=1;const ok=+fq.dataset.j==f.quiz.dogru;box.querySelectorAll('button').forEach((b,j)=>{b.disabled=true;if(j==f.quiz.dogru)b.classList.add('ok')});if(!ok)fq.classList.add('no');box.insertAdjacentHTML('beforeend',`<p class="fr">${ok?'✓ Doğru!':'✗ Doğrusu: <b>'+esc(f.quiz.secenekler[f.quiz.dogru])+'</b>'}</p>`);return}
   const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
 document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
 function route(){const z=location.hash.match(/^#quiz-([1-5])-([a-z0-9-]+)$/);if(z){const k=+z[1];if(k!=kur){PQ={k,s:z[2]};store.set('pc_kur',k);setKur(k)}else if(W.length)openQuiz(z[2]);else PQ={k,s:z[2]};return}

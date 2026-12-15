@@ -70,6 +70,11 @@ section{padding:64px 0}
 .f2 ul{margin:0;padding:0;list-style:none;font-size:15px;line-height:1.4}
 .f2 li{margin:4px 0}.f2 li b{display:block}
 .f2 .ot{font-size:14px;opacity:.85;margin:0}
+.f2 .en{font-size:14px;font-style:italic;margin:-6px 0 0;opacity:.85}
+.sn .st{display:block;font-weight:600;color:#c9cdf5;font-size:13px;margin-top:6px}
+.sn .sp{font-size:12px;padding:0 4px}
+.f2 .ip{font-size:14px;background:rgba(23,26,61,.09);border-radius:10px;padding:6px 10px;margin:0}
+.flip.tall,.done.tall{aspect-ratio:4/5.7}
 .ctl{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:520px;margin-top:16px}
 .ctl .btn.o{color:var(--ink)}
 .side{background:var(--card);border-radius:22px;padding:24px}

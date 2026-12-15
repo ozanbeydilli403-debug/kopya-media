@@ -127,7 +127,9 @@ function countdown(){
   $('cd').innerHTML=`<div class="wrap">${up.map(s=>`<div class="ci"><b>${s.gun==0?'BUGÜN':s.gun==1?'YARIN':s.gun+' gün'}</b><span>${esc(s.ad)} · ${esc(s.icerik)} · ${new Date(s.tarih+'T12:00').toLocaleDateString('tr-TR',{day:'numeric',month:'long',weekday:'long'})}</span></div>`).join('')}<button class="btn y sm" id="cdgo">En zor 50 kelimeyi çalış →</button></div>`;
   const g=$('cdgo');if(g)g.onclick=()=>{const i=decks.findIndex(d=>d.hard);if(i>=0){start(i);$('kart').scrollIntoView({behavior:'smooth'})}};
 }
-function load(k){if(!cache[k])cache[k]=fetch(`data/k${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()});return cache[k]}
+function load(k){if(!cache[k])cache[k]=Promise.all([fetch(`data/k${k}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}),k==4?fetch('data/k4zor.json').then(r=>r.ok?r.json():null).catch(()=>null):null]).then(([d,z])=>{d.zor=z;return d});return cache[k]}
+// Kur 4 en zorlar: Ozan'ın bilmediği 180 kelime, anlam sırasıyla (kod/site/k4_zorlar.json)
+let ZG=new Map(),PZ=location.hash=='#kur-4-zor';
 function player(src,title){$('pvid').src=src;$('ptitle').textContent=title;$('player').showModal();$('pvid').play().catch(()=>{})}
 $('pclose').onclick=()=>$('player').close();$('player').addEventListener('close',()=>{$('pvid').pause();$('pvid').removeAttribute('src');$('pvid').load()});
 
@@ -221,30 +223,32 @@ function build(keep){
   decks=[{n:'Bilmediklerim',sub:B.size,bad:1,ws:[...B].map(n=>by.get(n)).filter(Boolean)},{n:'En zor 50',sub:'',hard:1,ws:hard}]
     .concat(eps.map(b=>({n:`S${b.sezon} B${b.bolum}`,sub:`${b.kelime[0]}–${b.kelime[1]}`,ep:b.id,ws:W.filter(w=>w[0]>=b.kelime[0]&&w[0]<=b.kelime[1])})))
     .concat(groups.map(g=>{const ws=W.filter(w=>w[7]==g);return {n:g,sub:`${ws.filter(w=>G.has(w[0])).length}/${ws.length}`,ws}}));
+  if(W.zor){ZG=new Map(W.zor.sira);decks.push({n:W.zor.ad,sub:'',zor:1,ws:W.zor.sira.map(([n])=>by.get(n)).filter(Boolean)})}
+  const zi=decks.findIndex(d=>d.zor);
   const lab=d=>esc(d.n)+(d.ep||d.hard||d.bad?'':` (${d.sub})`);
-  $('chipsets').innerHTML=`<button data-d="0" aria-pressed="false" class="qc">Bilmediklerim <small>${B.size}</small></button><button data-d="1" aria-pressed="false" class="qc">En zor 50</button><select id="dsel" aria-label="Deste seç">${eps.length?`<optgroup label="${esc(eps[0].dizi)} bölümleri">${decks.map((d,i)=>d.ep?`<option value="${i}">${lab(d)}</option>`:'').join('')}</optgroup>`:''}<optgroup label="${groups[0].startsWith('Unit')?'Üniteler':'Setler'} (bildiğin/toplam)">${decks.map((d,i)=>d.bad||d.hard||d.ep?'':`<option value="${i}">${lab(d)}</option>`).join('')}</optgroup></select>`;
+  $('chipsets').innerHTML=`<button data-d="0" aria-pressed="false" class="qc">Bilmediklerim <small>${B.size}</small></button><button data-d="1" aria-pressed="false" class="qc">En zor 50</button>${zi>=0?`<button data-d="${zi}" aria-pressed="false" class="qc">🔥 ${esc(decks[zi].n)} <small>${decks[zi].ws.length}</small></button>`:''}<select id="dsel" aria-label="Deste seç">${eps.length?`<optgroup label="${esc(eps[0].dizi)} bölümleri">${decks.map((d,i)=>d.ep?`<option value="${i}">${lab(d)}</option>`:'').join('')}</optgroup>`:''}<optgroup label="${groups[0].startsWith('Unit')?'Üniteler':'Setler'} (bildiğin/toplam)">${decks.map((d,i)=>d.bad||d.hard||d.ep||d.zor?'':`<option value="${i}">${lab(d)}</option>`).join('')}</optgroup></select>`;
   $('dsel').onchange=e=>start(+e.target.value);
   $('llead').textContent=`${KURS[kur][0]} wordlist'inin tamamı: ${W.length} kelime. Türkçesi, sınavda çıkan kalıplar ve kelimenin diğer hâlleri.`;
   $('grp').innerHTML=`<option value="">Hepsi (${W.length})</option>`+groups.map(g=>`<option>${esc(g)}</option>`).join('');
   $('qsrc').innerHTML=decks.map((d,i)=>d.ws.length>=4?`<option value="${i}">${esc(d.n)}${d.bad?` (${d.ws.length})`:''}</option>`:'').join('')+`<option value="all">Bütün liste (${W.length})</option>`;
   if(PQ&&PQ.k==kur){const s=PQ.s;PQ=null;setTimeout(()=>openQuiz(s),0)}
-  if(!keep){$('q').value='';shown=50;renderList();start(eps.length?decks.findIndex(d=>d.ep==eps[eps.length-1].id):2+eps.length)}
+  if(!keep){$('q').value='';shown=50;renderList();if(PZ&&zi>=0){PZ=false;start(zi);setTimeout(()=>deck.scrollIntoView({block:'start'}),50)}else start(eps.length?decks.findIndex(d=>d.ep==eps[eps.length-1].id):2+eps.length)}
 }
 function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
 function start(i){
   di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();MISS.clear();total=q.length;known=0;deck.classList.remove('fin');
-  document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1?i:'';
+  document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1&&!decks[i].zor?i:'';flip.classList.toggle('tall',!!decks[i].zor);$('done').classList.toggle('tall',!!decks[i].zor);
   show();
 }
 function show(){
   $('bar').style.width=(total?known/total*100:0)+'%';$('score').textContent=`${known} / ${total} biliyorum`;
-  if(!q.length){deck.classList.add('fin');const nx=decks[di+1]&&!decks[di].bad&&!decks[di].hard?decks[di+1]:null;
+  if(!q.length){deck.classList.add('fin');const nx=decks[di+1]&&!decks[di].bad&&!decks[di].hard&&!decks[di].zor?decks[di+1]:null;
     $('done').innerHTML=total?`<b>Bitti!</b><p>${esc(decks[di].n)} destesini geçtin.</p>${nx?`<button class="btn y" id="next">Sıradaki: ${esc(nx.n)} →</button>`:''}<button class="btn o" id="re" style="color:#fff">Baştan başla</button>`:`<b>Boş!</b><p>Bu destede kart yok. Tekrar et dediğin kelimeler buraya gelir.</p>`;
     if(nx)$('next').onclick=()=>start(di+1);if($('re'))$('re').onclick=()=>start(di);return}
-  const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn]=q[0];
+  const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn,lv,en,st,ip]=q[0],zd=decks[di].zor;
   flip.classList.remove('on');$('pos').textContent=`Kalan ${q.length} kart`;
-  $('front').innerHTML=`<small>KELİME ${n} · ${esc(decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
-  $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(sn?`<div class="sn"><small>${orn?'ÖRNEK CÜMLE':'BÖLÜMDE'}</small>"${hl(sn,sf||w)}"</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'');
+  $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
+  $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
 }
 // Bilinmeyen kart kısa süre sonra geri gelir ama araya hep yeni kartlar girer: her yanlışta aralık büyür (3, 6, 12…), iki tekrar kartı yan yana gelmez.
 const MISS=new Map();
@@ -322,7 +326,7 @@ function renderList(){
 let tm;$('q').addEventListener('input',()=>{clearTimeout(tm);tm=setTimeout(()=>{shown=50;renderList()},150)});
 $('grp').addEventListener('change',()=>{shown=50;renderList()});
 $('more').onclick=()=>{shown+=100;renderList()};
-flip.addEventListener('click',()=>flip.classList.toggle('on'));
+flip.addEventListener('click',e=>{if(e.target.closest('[data-say]'))return;flip.classList.toggle('on')});
 $('know').onclick=()=>next(true);$('again').onclick=()=>next(false);
 document.addEventListener('click',e=>{
   const sy=e.target.closest('[data-say]');if(sy){speak(sy.dataset.say);return}
@@ -333,6 +337,7 @@ document.addEventListener('click',e=>{
   const d=e.target.closest('button[data-d]');if(d)start(+d.dataset.d)});
 document.addEventListener('keydown',e=>{if(deck.classList.contains('fin')||$('player').open||e.target.closest('input,select,textarea,video'))return;const r=deck.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();flip.classList.toggle('on')}else if(e.key==='ArrowRight')next(true);else if(e.key==='ArrowLeft')next(false)});
 function route(){const z=location.hash.match(/^#quiz-([1-5])-([a-z0-9-]+)$/);if(z){const k=+z[1];if(k!=kur){PQ={k,s:z[2]};store.set('pc_kur',k);setKur(k)}else if(W.length)openQuiz(z[2]);else PQ={k,s:z[2]};return}
+  if(location.hash=='#kur-4-zor'){PZ=true;if(kur==4&&W.length){build()}else{store.set('pc_kur',4);setKur(4)}return}
   const m=location.hash.match(/^#kur-([1-5])$/);const k=m?+m[1]:(kur||KUR0||store.get('pc_kur',5));if(k!=kur){store.set('pc_kur',k);setKur(k)}if(m)window.scrollTo({top:0})}
 addEventListener('hashchange',route);
 if('serviceWorker' in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});

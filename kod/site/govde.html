@@ -1,5 +1,5 @@
 <header class="top"><div class="wrap">
-  <a class="logo" href="#kur-5">Prep Çocuğu</a><span class="seri" id="seri" hidden></span>
+  <a class="logo" href="#kur-5">Prep Çocuğu</a><button class="seri" id="seri" type="button" hidden></button>
   <div class="kurs" id="kurs" aria-label="Kur seç"></div>
   <nav><a href="#kart">Kartlar</a><a href="#quiz">Quiz</a><a href="#gramer">Grammar</a><a href="#film">Filmler</a><a href="#dizi" id="navdizi">Dizi</a><a href="#liste">Liste</a></nav>
 </div></header>
@@ -169,6 +169,9 @@ function seriKutla(baslik,alt,cls){const o=document.createElement('div');o.class
   o.innerHTML=`<div class="kk"><div class="kf">🔥</div><b>${baslik}</b><span>${alt}</span></div>`+Array.from({length:n},(_,i)=>`<i style="left:${(i*97)%100}%;animation-delay:${(i%8)*.15}s">🔥</i>`).join('');
   document.body.appendChild(o);const kapat=()=>{o.classList.add('bit');setTimeout(()=>o.remove(),400)};o.onclick=kapat;setTimeout(kapat,cls=='s1'?2600:3600)}
 {const D=seriDurum();seriCiz(D.n,D.bugun)}
+$('seri').onclick=()=>{const D=seriDurum();document.querySelector('.srb')?.remove();const m=document.createElement('div');m.className='srb';m.setAttribute('role','status');
+  m.textContent=D.bugun?`🔥 ${D.n} gün seri! Bugün tamam, yarın yine 1 kart çalış.`:D.n?`Serin ${D.n} gün. Bugün 1 kart çalış ya da 1 quiz sorusu çöz, alev yansın!`:'Bir kart çalış ya da 1 quiz sorusu çöz, serin başlasın!';
+  document.body.appendChild(m);setTimeout(()=>m.remove(),3500);if(!D.bugun)$('kart').scrollIntoView({behavior:'smooth'})};
 let GR=null;
 function renderGram(){
   const L=GR&&GR[kur];if(!L){$('glist').innerHTML=GR?'':'<p class="hint">Yükleniyor…</p>';return}
@@ -296,7 +299,7 @@ function qShow(){
   $('qbox').innerHTML=`<div class="qh"><span>Soru ${Z.i+1} / ${Z.qs.length}</span><span>${Z.right} doğru</span></div><div class="qw2"><b>${esc(w[1])} <button class="sp" data-say="${esc(w[1])}" aria-label="Okunuşu">🔊</button></b><em>${esc(w[2])}</em><p>ne demek?</p></div><div class="opts">${opts.map((o,i)=>`<button data-o="${i}">${esc(o.t)}</button>`).join('')}</div>`;
   document.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
     const o=opts[+b.dataset.o];document.querySelectorAll('.opts button').forEach((x,i)=>{x.disabled=true;if(opts[i].ok)x.classList.add('ok')});
-    if(o.ok){Z.right++;mark(w[0],true)}else{b.classList.add('no');Z.wrong.push(w);mark(w[0],false)}
+    seriArttir();if(o.ok){Z.right++;mark(w[0],true)}else{b.classList.add('no');Z.wrong.push(w);mark(w[0],false)}
     refreshChips();setTimeout(()=>{Z.i++;qShow()},o.ok?700:1600)});
 }
 

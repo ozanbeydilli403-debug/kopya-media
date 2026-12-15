@@ -221,7 +221,7 @@ function build(keep){
 }
 function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
 function start(i){
-  di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();total=q.length;known=0;deck.classList.remove('fin');
+  di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();MISS.clear();total=q.length;known=0;deck.classList.remove('fin');
   document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1?i:'';
   show();
 }
@@ -235,7 +235,13 @@ function show(){
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(sn?`<div class="sn"><small>${orn?'ÖRNEK CÜMLE':'BÖLÜMDE'}</small>"${hl(sn,sf||w)}"</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'');
 }
-function next(ok){if(!q.length)return;seriArttir();const c=q.shift();mark(c[0],ok);if(ok)known++;else q.splice(Math.min(3,q.length),0,c);show();refreshChips()}
+// Bilinmeyen kart kısa süre sonra geri gelir ama araya hep yeni kartlar girer: her yanlışta aralık büyür (3, 6, 12…), iki tekrar kartı yan yana gelmez.
+const MISS=new Map();
+function next(ok){if(!q.length)return;seriArttir();const c=q.shift();mark(c[0],ok);
+  if(ok){known++;MISS.delete(c[0])}
+  else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);let p=Math.min(3*2**(m-1),20,q.length);
+    while(p<q.length&&(MISS.has(q[p-1]?.[0])||MISS.has(q[p]?.[0])))p++;q.splice(p,0,c)}
+  show();refreshChips()}
 function refreshChips(){const B=bad(),G=good();const s=document.querySelector('#chipsets small');if(s)s.textContent=B.size;
   document.querySelectorAll('#dsel option').forEach(o=>{const d=decks[o.value];if(d&&!d.ep)o.textContent=`${d.n} (${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length})`})}
 $('reset').onclick=()=>{store.set('pc_bilmedik_'+kur,[]);store.set('pc_bildi_'+kur,[]);build(true);start(di)};

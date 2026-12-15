@@ -2,7 +2,7 @@
 import os
 R=os.path.dirname(os.path.abspath(__file__));D=os.path.join(os.path.dirname(os.path.dirname(R)),'docs')
 r=lambda f:open(os.path.join(R,f),encoding='utf-8').read()
-U='https://ozanbeydilli403-debug.github.io/kopya-media/'
+U='https://prepcocugu.pages.dev/'
 ANA=dict(slug='',kur=0,title='Prep Çocuğu | Bilkent Hazırlık Wordlist, CAT Kelimeleri ve Quiz',
   desc="Prep Çocuğu: Bilkent hazırlık (prep) öğrencileri için 5 kurun ELPP wordlist'i. Türkçe anlamlar, tekrar kartları, CAT vocabulary quizleri, grammar ve kısa filmler. Ücretsiz.",
   h1="Wordlist'i <span>dizi izleyerek</span> tekrar et.")

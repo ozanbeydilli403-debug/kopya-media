@@ -250,8 +250,8 @@ function show(){
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b${w.length>12?` class="uz" style="font-size:${Math.max(26,Math.round(58*12/w.length))}px"`:''}>${esc(w).replace(/\//g,'/<wbr>')}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
 }
-// Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si kadar sonra geri gelir; 4. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
-const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50]];
+// Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si, 4.de %60–100'ü kadar sonra geri gelir; 5. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
+const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50],[.60,1]];
 // Deste animasyonu: kartın sağında destenin kenarları görünür. Biliyorum = kart sola uçar; Tekrar et = kart destedeki gerçek yerine girer.
 const AZ=matchMedia('(prefers-reduced-motion: reduce)');let stV=0,stT=0,stHi=-1,stRaf=0;
 // Görünen kart kenarı: 10'un altında tam sayı, sonra Ozan'ın aralıklarının ortalarından geçen yumuşak eğri (15→15, 30→30, 120→70, 300+→150).
@@ -272,13 +272,13 @@ function next(ok){if(!q.length)return;seriArttir();
   if(anim){gh=flip.cloneNode(true);gh.removeAttribute('id');gh.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));gh.classList.add('ghost');gh.style.left=G.x+'px';gh.style.top=G.y+'px';gh.style.width=G.w+'px';gh.style.height=G.h+'px';$('cw').appendChild(gh)}
   const c=q.shift();mark(c[0],ok);let p=-1;
   if(ok){known++;MISS.delete(c[0])}
-  else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);const [lo,hi]=BANT[(m-1)%3];
+  else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);const [lo,hi]=BANT[(m-1)%4];
     p=Math.min(q.length,Math.max(1,Math.round(q.length*(lo+Math.random()*(hi-lo)))));q.splice(p,0,c)}
   show();refreshChips();if(!q.length){if(gh)gh.remove();return}
   if(!anim){stSet(q.length-1,false);return}
   flip.animate([{transform:`translateX(${G.sp*.6}px) scale(.9)`,opacity:0},{transform:'none',opacity:1}],{duration:380,delay:ok?120:380,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
   if(ok){gh.animate([{transform:'none',opacity:1},{transform:'translateX(-135%) rotate(-12deg)',opacity:0}],{duration:480,easing:'cubic-bezier(.5,0,.8,.4)'}).onfinish=()=>gh.remove();stSet(q.length-1,true)}
-  else{const v=Math.max(1,vOnce),k=Math.max(1,Math.min(v,Math.round(v*[.2,.5,.75][((MISS.get(c[0])||1)-1)%3]))),L=stLayer(G,k,v),s=L.h/G.h,tx=L.x+L.w-(G.x+G.w)+G.w*(1-s)/2;
+  else{const v=Math.max(1,vOnce),k=Math.max(1,Math.min(v,Math.round(v*[.2,.5,.75,1][((MISS.get(c[0])||1)-1)%4]))),L=stLayer(G,k,v),s=L.h/G.h,tx=L.x+L.w-(G.x+G.w)+G.w*(1-s)/2;
     const out=`translate(${G.w*.55}px,-3%) scale(.86) rotate(5deg)`;
     gh.animate([{transform:'none'},{transform:out}],{duration:300,easing:'cubic-bezier(.3,0,.3,1)',fill:'forwards'}).onfinish=()=>{gh.style.zIndex=0;
       gh.animate([{transform:out,opacity:1},{transform:`translateX(${tx}px) scale(${s})`,opacity:1,offset:.75},{transform:`translateX(${tx}px) scale(${s})`,opacity:0}],{duration:520,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'}).onfinish=()=>{gh.remove();stHi=k;stDraw();setTimeout(()=>{stHi=-1;stDraw()},700)}}}

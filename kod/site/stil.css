@@ -59,7 +59,7 @@ section{padding:64px 0}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:22px;box-shadow:0 18px 40px rgba(23,26,61,.25);overflow:auto}
 .f1{background:#171a3d;color:#fff;border:3px solid var(--yellow)}
 .f1 small{color:#9fb0ff;font-weight:800;letter-spacing:.04em}
-.f1 b{font:800 clamp(38px,9vw,58px)/1.05 "Baloo 2";color:var(--yellow);margin:10px 0 4px;overflow-wrap:anywhere}
+.f1 b{font:800 clamp(38px,9vw,58px)/1.05 "Baloo 2";color:var(--yellow);margin:10px 0 4px;overflow-wrap:anywhere}.f1 b.uz{line-height:1.1;font-size:min(var(--fs),9vw)}
 .f1 em{font-style:normal;color:#b9bde8;font-weight:700}
 .f1 span{margin-top:18px;font-size:14px;color:#9fb0ff}
 .f2{background:var(--yellow);color:#171a3d;transform:rotateY(180deg);justify-content:flex-start;text-align:left;align-items:stretch;gap:10px}
@@ -282,7 +282,8 @@ button.seri{border:0;cursor:pointer;font-family:inherit}
 .iab .btn.y{background:#171a3d;color:var(--yellow)}
 
 .cw{padding-right:clamp(26px,12%,64px)}
-.stk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.stk{position:absolute;left:0;top:0;height:100%;pointer-events:none;z-index:0}
 .cw .flip{position:relative;z-index:1}.cw .say{z-index:2}
 .flip.ghost{position:absolute;margin:0;z-index:3;pointer-events:none}
 .deck.fin .stk{display:none}
+.cw .say{right:calc(clamp(26px,12%,64px) + 12px)}

@@ -84,7 +84,7 @@ section{padding:64px 0}
 .face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:22px;box-shadow:0 18px 40px rgba(23,26,61,.25);overflow:auto}
 .f1{background:#171a3d;color:#fff;border:3px solid var(--yellow)}
 .f1 small{color:#9fb0ff;font-weight:800;letter-spacing:.04em}
-.f1 b{font:800 clamp(38px,9vw,58px)/1.05 "Baloo 2";color:var(--yellow);margin:10px 0 4px;overflow-wrap:anywhere}
+.f1 b{font:800 clamp(38px,9vw,58px)/1.05 "Baloo 2";color:var(--yellow);margin:10px 0 4px;overflow-wrap:anywhere}.f1 b.uz{line-height:1.1;font-size:min(var(--fs),9vw)}
 .f1 em{font-style:normal;color:#b9bde8;font-weight:700}
 .f1 span{margin-top:18px;font-size:14px;color:#9fb0ff}
 .f2{background:var(--yellow);color:#171a3d;transform:rotateY(180deg);justify-content:flex-start;text-align:left;align-items:stretch;gap:10px}
@@ -307,10 +307,11 @@ button.seri{border:0;cursor:pointer;font-family:inherit}
 .iab .btn.y{background:#171a3d;color:var(--yellow)}
 
 .cw{padding-right:clamp(26px,12%,64px)}
-.stk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.stk{position:absolute;left:0;top:0;height:100%;pointer-events:none;z-index:0}
 .cw .flip{position:relative;z-index:1}.cw .say{z-index:2}
 .flip.ghost{position:absolute;margin:0;z-index:3;pointer-events:none}
 .deck.fin .stk{display:none}
+.cw .say{right:calc(clamp(26px,12%,64px) + 12px)}
 </style>
 </head>
 <body>
@@ -563,7 +564,7 @@ function show(){
     if(nx)$('next').onclick=()=>start(di+1);if($('re'))$('re').onclick=()=>start(di);return}
   const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn,lv,en,st,ip]=q[0],zd=decks[di].zor;
   flip.classList.remove('on');$('pos').textContent=`Kalan ${q.length} kart`;
-  $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
+  $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b${w.length>12?` class="uz" style="font-size:${Math.max(26,Math.round(58*12/w.length))}px"`:''}>${esc(w).replace(/\//g,'/<wbr>')}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
 }
 // Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si kadar sonra geri gelir; 4. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
@@ -573,9 +574,9 @@ const AZ=matchMedia('(prefers-reduced-motion: reduce)');let stV=0,stT=0,stHi=-1,
 // Görünen kart kenarı: 10'un altında tam sayı, sonra Ozan'ın aralıklarının ortalarından geçen yumuşak eğri (15→15, 30→30, 120→70, 300+→150).
 const GN=[[0,0],[10,10],[15,15],[30,30],[120,70],[300,150]];
 const gorunen=r=>{if(r>=300)return 150;for(let i=1;i<GN.length;i++){const[a,b]=GN[i-1],[c,d]=GN[i];if(r<=c)return Math.round(b+(d-b)*(r-a)/(c-a))}return 150};
-function stGeo(){const cw=$('cw'),f=flip.getBoundingClientRect(),c=cw.getBoundingClientRect();return{W:c.width,H:c.height,x:f.left-c.left,y:f.top-c.top,w:f.width,h:f.height,sp:c.right-f.right-4}}
+function stGeo(){const cw=$('cw'),f=flip.getBoundingClientRect(),c=cw.getBoundingClientRect(),oda=document.documentElement.clientWidth-f.right+10,sp=Math.max(c.right-f.right-4,Math.min(f.width*.2,oda));return{W:f.right-c.left+sp+8,H:c.height,x:f.left-c.left,y:f.top-c.top,w:f.width,h:f.height,sp}}
 function stLayer(G,i,v){const t=v?i/v:0,e=1-(1-t)*(1-t),s=1-.16*e,h=G.h*s;return{x:G.x+G.w-G.w*.5+G.sp*e,y:G.y+(G.h-h)/2,w:G.w*.5,h,e}}
-function stDraw(){const cv=$('stk'),G=stGeo(),d=devicePixelRatio||1;if(cv.width!=Math.round(G.W*d)||cv.height!=Math.round(G.H*d)){cv.width=Math.round(G.W*d);cv.height=Math.round(G.H*d)}
+function stDraw(){const cv=$('stk'),G=stGeo(),d=devicePixelRatio||1;if(cv.width!=Math.round(G.W*d)||cv.height!=Math.round(G.H*d)){cv.width=Math.round(G.W*d);cv.height=Math.round(G.H*d);cv.style.width=G.W+'px'}
   const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,G.W,G.H);const v=Math.round(stV);
   for(let i=v;i>=1;i--){const L=stLayer(G,i,v),r=Math.min(22,L.h*.05);x.beginPath();x.roundRect?x.roundRect(L.x,L.y,L.w,L.h,r):x.rect(L.x,L.y,L.w,L.h);
     const k=Math.round(40-L.e*14);x.fillStyle=`rgb(${k-14},${k-10},${k+24})`;x.fill();

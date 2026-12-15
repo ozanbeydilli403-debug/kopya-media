@@ -560,12 +560,12 @@ function show(){
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b>${esc(w)}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
 }
-// Bilinmeyen kart kısa süre sonra geri gelir ama araya hep yeni kartlar girer: her yanlışta aralık büyür (3, 6, 12…), iki tekrar kartı yan yana gelmez.
-const MISS=new Map();
+// Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si kadar sonra geri gelir; 4. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
+const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50]];
 function next(ok){if(!q.length)return;seriArttir();const c=q.shift();mark(c[0],ok);
   if(ok){known++;MISS.delete(c[0])}
-  else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);let p=Math.min(3*2**(m-1),20,q.length);
-    while(p<q.length&&(MISS.has(q[p-1]?.[0])||MISS.has(q[p]?.[0])))p++;q.splice(p,0,c)}
+  else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);const [lo,hi]=BANT[(m-1)%3];
+    const p=Math.min(q.length,Math.max(1,Math.round(q.length*(lo+Math.random()*(hi-lo)))));q.splice(p,0,c)}
   show();refreshChips()}
 function refreshChips(){const B=bad(),G=good();const s=document.querySelector('#chipsets small');if(s)s.textContent=B.size;
   document.querySelectorAll('#dsel option').forEach(o=>{const d=decks[o.value];if(d&&!d.ep)o.textContent=`${d.n} (${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length})`})}

@@ -29,7 +29,7 @@
     <div class="cardcol">
       <div class="bar"><i id="bar"></i></div>
       <div class="meta"><span id="pos"></span><span id="score"></span></div>
-      <div class="cw"><button class="flip" id="flip" aria-label="Kartı çevir">
+      <div class="cw" id="cw"><canvas class="stk" id="stk" aria-hidden="true"></canvas><button class="flip" id="flip" aria-label="Kartı çevir">
         <div class="in"><div class="face f1" id="front"></div><div class="face f2" id="back"></div></div>
       </button><button class="say" id="say" aria-label="Okunuşunu dinle">🔊</button></div>
       <div class="ctl">
@@ -236,7 +236,7 @@ function build(keep){
 }
 function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
 function start(i){
-  di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();MISS.clear();total=q.length;known=0;deck.classList.remove('fin');
+  di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();MISS.clear();total=q.length;requestAnimationFrame(()=>stSet(q.length-1,false));known=0;deck.classList.remove('fin');
   document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1&&!decks[i].zor?i:'';flip.classList.toggle('tall',!!decks[i].zor);$('done').classList.toggle('tall',!!decks[i].zor);
   show();
 }
@@ -252,11 +252,37 @@ function show(){
 }
 // Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si kadar sonra geri gelir; 4. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
 const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50]];
-function next(ok){if(!q.length)return;seriArttir();const c=q.shift();mark(c[0],ok);
+// Deste animasyonu: kartın sağında destenin kenarları görünür. Biliyorum = kart sola uçar; Tekrar et = kart destedeki gerçek yerine girer.
+const AZ=matchMedia('(prefers-reduced-motion: reduce)');let stV=0,stT=0,stHi=-1,stRaf=0;
+// Görünen kart kenarı: 10'un altında tam sayı, sonra Ozan'ın aralıklarının ortalarından geçen yumuşak eğri (15→15, 30→30, 120→70, 300+→150).
+const GN=[[0,0],[10,10],[15,15],[30,30],[120,70],[300,150]];
+const gorunen=r=>{if(r>=300)return 150;for(let i=1;i<GN.length;i++){const[a,b]=GN[i-1],[c,d]=GN[i];if(r<=c)return Math.round(b+(d-b)*(r-a)/(c-a))}return 150};
+function stGeo(){const cw=$('cw'),f=flip.getBoundingClientRect(),c=cw.getBoundingClientRect();return{W:c.width,H:c.height,x:f.left-c.left,y:f.top-c.top,w:f.width,h:f.height,sp:c.right-f.right-4}}
+function stLayer(G,i,v){const t=v?i/v:0,e=1-(1-t)*(1-t),s=1-.16*e,h=G.h*s;return{x:G.x+G.w-G.w*.5+G.sp*e,y:G.y+(G.h-h)/2,w:G.w*.5,h,e}}
+function stDraw(){const cv=$('stk'),G=stGeo(),d=devicePixelRatio||1;if(cv.width!=Math.round(G.W*d)||cv.height!=Math.round(G.H*d)){cv.width=Math.round(G.W*d);cv.height=Math.round(G.H*d)}
+  const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,G.W,G.H);const v=Math.round(stV);
+  for(let i=v;i>=1;i--){const L=stLayer(G,i,v),r=Math.min(22,L.h*.05);x.beginPath();x.roundRect?x.roundRect(L.x,L.y,L.w,L.h,r):x.rect(L.x,L.y,L.w,L.h);
+    const k=Math.round(40-L.e*14);x.fillStyle=`rgb(${k-14},${k-10},${k+24})`;x.fill();
+    x.lineWidth=i==stHi?3:1;x.strokeStyle=i==stHi?'#f7d23e':`rgba(185,189,232,${v>40?.3:.5})`;x.stroke()}}
+function stSet(r,anim){stT=gorunen(Math.max(0,r));if(!anim||AZ.matches){stV=stT;stDraw();return}cancelAnimationFrame(stRaf);
+  const a=stV,t0=performance.now();const step=n=>{const u=Math.min(1,(n-t0)/400);stV=a+(stT-a)*u*(2-u);stDraw();if(u<1)stRaf=requestAnimationFrame(step)};stRaf=requestAnimationFrame(step)}
+addEventListener('resize',()=>stDraw());
+function next(ok){if(!q.length)return;seriArttir();
+  const anim=!AZ.matches&&flip.offsetParent,G=anim?stGeo():null,vOnce=Math.round(stV);let gh=null;
+  if(anim){gh=flip.cloneNode(true);gh.removeAttribute('id');gh.querySelectorAll('[id]').forEach(e=>e.removeAttribute('id'));gh.classList.add('ghost');gh.style.left=G.x+'px';gh.style.top=G.y+'px';gh.style.width=G.w+'px';gh.style.height=G.h+'px';$('cw').appendChild(gh)}
+  const c=q.shift();mark(c[0],ok);let p=-1;
   if(ok){known++;MISS.delete(c[0])}
   else{const m=(MISS.get(c[0])||0)+1;MISS.set(c[0],m);const [lo,hi]=BANT[(m-1)%3];
-    const p=Math.min(q.length,Math.max(1,Math.round(q.length*(lo+Math.random()*(hi-lo)))));q.splice(p,0,c)}
-  show();refreshChips()}
+    p=Math.min(q.length,Math.max(1,Math.round(q.length*(lo+Math.random()*(hi-lo)))));q.splice(p,0,c)}
+  show();refreshChips();if(!q.length){if(gh)gh.remove();return}
+  if(!anim){stSet(q.length-1,false);return}
+  flip.animate([{transform:`translateX(${G.sp*.6}px) scale(.9)`,opacity:0},{transform:'none',opacity:1}],{duration:380,delay:ok?120:380,easing:'cubic-bezier(.2,.8,.2,1)',fill:'backwards'});
+  if(ok){gh.animate([{transform:'none',opacity:1},{transform:'translateX(-135%) rotate(-12deg)',opacity:0}],{duration:480,easing:'cubic-bezier(.5,0,.8,.4)'}).onfinish=()=>gh.remove();stSet(q.length-1,true)}
+  else{const v=Math.max(1,vOnce),k=Math.max(1,Math.min(v,Math.round(v*p/Math.max(1,q.length-1)))),L=stLayer(G,k,v),s=L.h/G.h,tx=L.x+L.w-(G.x+G.w)+G.w*(1-s)/2;
+    const out=`translate(${G.w*.55}px,-3%) scale(.86) rotate(5deg)`;
+    gh.animate([{transform:'none'},{transform:out}],{duration:300,easing:'cubic-bezier(.3,0,.3,1)',fill:'forwards'}).onfinish=()=>{gh.style.zIndex=0;
+      gh.animate([{transform:out,opacity:1},{transform:`translateX(${tx}px) scale(${s})`,opacity:1,offset:.75},{transform:`translateX(${tx}px) scale(${s})`,opacity:0}],{duration:520,easing:'cubic-bezier(.5,0,.3,1)',fill:'forwards'}).onfinish=()=>{gh.remove();stHi=k;stDraw();setTimeout(()=>{stHi=-1;stDraw()},700)}}}
+}
 function refreshChips(){const B=bad(),G=good();const s=document.querySelector('#chipsets small');if(s)s.textContent=B.size;
   document.querySelectorAll('#dsel option').forEach(o=>{const d=decks[o.value];if(d&&!d.ep)o.textContent=`${d.n} (${d.ws.filter(w=>G.has(w[0])).length}/${d.ws.length})`})}
 $('reset').onclick=()=>{store.set('pc_bilmedik_'+kur,[]);store.set('pc_bildi_'+kur,[]);build(true);start(di)};

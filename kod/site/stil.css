@@ -271,3 +271,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
 
 button.seri{border:0;cursor:pointer;font-family:inherit}
 .srb{position:fixed;left:50%;top:72px;transform:translateX(-50%);z-index:40;background:var(--yellow);color:#171a3d;font-weight:800;padding:10px 16px;border-radius:14px;box-shadow:0 6px 20px rgba(0,0,0,.35);max-width:min(92vw,420px);text-align:center;animation:kIn .25s}
+
+.iab{background:var(--yellow);color:#171a3d;padding:12px 16px;display:grid;gap:6px;text-align:center;font-size:15px}
+.iab b{font-size:16px}.iab div{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.iab .btn{min-height:40px;padding:0 16px;font-size:15px}
+.iab .btn.y{background:#171a3d;color:var(--yellow)}

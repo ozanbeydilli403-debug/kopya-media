@@ -169,6 +169,14 @@ function seriKutla(baslik,alt,cls){const o=document.createElement('div');o.class
   o.innerHTML=`<div class="kk"><div class="kf">🔥</div><b>${baslik}</b><span>${alt}</span></div>`+Array.from({length:n},(_,i)=>`<i style="left:${(i*97)%100}%;animation-delay:${(i%8)*.15}s">🔥</i>`).join('');
   document.body.appendChild(o);const kapat=()=>{o.classList.add('bit');setTimeout(()=>o.remove(),400)};o.onclick=kapat;setTimeout(kapat,cls=='s1'?2600:3600)}
 {const D=seriDurum();seriCiz(D.n,D.bugun)}
+// Instagram/TikTok içi tarayıcı her kapanışta hafızayı siler: seri ve Bilmediklerim kaybolur. Gerçek tarayıcıda açmaya yönlendir.
+(()=>{const ua=navigator.userAgent;if(!/Instagram|FBAN|FBAV|FB_IAB|musical_ly|Bytedance|TikTok|Snapchat|Twitter|Line\//i.test(ua))return;
+  const ios=/iPhone|iPad|iPod/.test(ua),yol=location.host+location.pathname+location.search+location.hash;
+  const href=ios?'x-safari-https://'+yol:/Android/.test(ua)?'intent://'+yol+'#Intent;scheme=https;package=com.android.chrome;end':'';
+  const d=document.createElement('div');d.className='iab';
+  d.innerHTML=`<b>⚠️ Instagram içinde serin ve kelimelerin kaydolmuyor.</b><span>${ios?'Safari':'Chrome'}'de aç, ilerlemen kalsın. Olmazsa sağ üstteki ⋯ → "Tarayıcıda aç".</span><div>${href?`<a class="btn y" href="${href}">${ios?'Safari':'Chrome'}'de aç</a>`:''}<button class="btn o" id="iabk">Linki kopyala</button></div>`;
+  document.body.prepend(d);$('iabk').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('iabk').textContent='Kopyalandı ✓'}catch(e){}}})();
+
 $('seri').onclick=()=>{const D=seriDurum();document.querySelector('.srb')?.remove();const m=document.createElement('div');m.className='srb';m.setAttribute('role','status');
   m.textContent=D.bugun?`🔥 ${D.n} gün seri! Bugün tamam, yarın yine 1 kart çalış.`:D.n?`Serin ${D.n} gün. Bugün 1 kart çalış ya da 1 quiz sorusu çöz, alev yansın!`:'Bir kart çalış ya da 1 quiz sorusu çöz, serin başlasın!';
   document.body.appendChild(m);setTimeout(()=>m.remove(),3500);if(!D.bugun)$('kart').scrollIntoView({behavior:'smooth'})};

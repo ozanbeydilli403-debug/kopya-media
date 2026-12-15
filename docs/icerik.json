@@ -188,6 +188,86 @@
    "kapak": "img/bolum/s2b5.jpg",
    "instagram": "https://www.instagram.com/reel/Dg5JwV5B13D/",
    "yayin": "2026-12-13T15:00:00Z"
+  },
+  {
+   "id": "s3b1",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 3,
+   "bolum": 1,
+   "ad": "Ozan",
+   "kelime": [
+    189,
+    206
+   ],
+   "video": "video/s3b1.mp4",
+   "kapak": "img/bolum/s3b1.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-15T09:00:00Z"
+  },
+  {
+   "id": "s3b2",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 3,
+   "bolum": 2,
+   "ad": "Roommate",
+   "kelime": [
+    207,
+    225
+   ],
+   "video": "video/s3b2.mp4",
+   "kapak": "img/bolum/s3b2.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-15T18:00:00Z"
+  },
+  {
+   "id": "s3b3",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 3,
+   "bolum": 3,
+   "ad": "Blame",
+   "kelime": [
+    226,
+    244
+   ],
+   "video": "video/s3b3.mp4",
+   "kapak": "img/bolum/s3b3.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-16T09:00:00Z"
+  },
+  {
+   "id": "s3b4",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 3,
+   "bolum": 4,
+   "ad": "Chamber",
+   "kelime": [
+    245,
+    263
+   ],
+   "video": "video/s3b4.mp4",
+   "kapak": "img/bolum/s3b4.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-16T18:00:00Z"
+  },
+  {
+   "id": "s3b5",
+   "dizi": "KOPYA",
+   "kur": 5,
+   "sezon": 3,
+   "bolum": 5,
+   "ad": "Two Elifs",
+   "kelime": [
+    264,
+    281
+   ],
+   "video": "video/s3b5.mp4",
+   "kapak": "img/bolum/s3b5.jpg",
+   "instagram": "https://www.instagram.com/bilkoprep_cocugu/",
+   "yayin": "2026-12-17T09:00:00Z"
   }
  ],
  "filmler": [

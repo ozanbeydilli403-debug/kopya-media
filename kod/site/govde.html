@@ -262,8 +262,8 @@ function stLayer(G,i,v){const t=v?i/v:0,e=1-(1-t)*(1-t),s=1-.16*e,h=G.h*s;return
 function stDraw(){const cv=$('stk'),G=stGeo(),d=devicePixelRatio||1;if(cv.width!=Math.round(G.W*d)||cv.height!=Math.round(G.H*d)){cv.width=Math.round(G.W*d);cv.height=Math.round(G.H*d);cv.style.width=G.W+'px'}
   const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,G.W,G.H);const v=Math.round(stV);
   for(let i=v;i>=1;i--){const L=stLayer(G,i,v),r=Math.min(22,L.h*.05);x.beginPath();x.roundRect?x.roundRect(L.x,L.y,L.w,L.h,r):x.rect(L.x,L.y,L.w,L.h);
-    const k=Math.round(40-L.e*14);x.fillStyle=`rgb(${k-14},${k-10},${k+24})`;x.fill();
-    x.lineWidth=i==stHi?3:1;x.strokeStyle=i==stHi?'#f7d23e':`rgba(185,189,232,${v>40?.3:.5})`;x.stroke()}}
+    const k=Math.round(40-L.e*14);x.fillStyle=`rgb(${k-12},${k-12},${k-9})`;x.fill();
+    x.lineWidth=i==stHi?3:1;x.strokeStyle=i==stHi?'#f7d23e':`rgba(212,212,216,${v>40?.3:.5})`;x.stroke()}}
 function stSet(r,anim){stT=gorunen(Math.max(0,r));if(!anim||AZ.matches){stV=stT;stDraw();return}cancelAnimationFrame(stRaf);
   const a=stV,t0=performance.now();const step=n=>{const u=Math.min(1,(n-t0)/400);stV=a+(stT-a)*u*(2-u);stDraw();if(u<1)stRaf=requestAnimationFrame(step)};stRaf=requestAnimationFrame(step)}
 addEventListener('resize',()=>stDraw());

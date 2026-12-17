@@ -313,3 +313,14 @@ button.seri{border:0;cursor:pointer;font-family:inherit}
 body{background:var(--bg)}
 .cd{background:#1f2350}
 .f2{background:#fafafa}
+
+/* Uzun kart (17 Ara, Ozan: kart dikey küçük kalıyor): taban oran dikey, arka yüz sığmazsa JS (fitCard) kartı uzatır */
+.flip,.done{aspect-ratio:3/4.4}
+.flip.tall,.done.tall{aspect-ratio:3/4.6}
+@media(max-width:860px){.flip,.done{aspect-ratio:9/15}.flip.tall,.done.tall{aspect-ratio:9/15.5}}
+.f2{gap:12px;padding:22px 20px 24px}
+.f2 .sn{font-size:16px}.sn .st{font-size:14px}
+.f2 ul{font-size:15.5px}.f2 li{margin:5px 0}.f2 li b{display:inline}.f2 li b::after{content:" · ";font-weight:400;opacity:.5}
+.f2 .tr{padding-right:46px}
+.f2{overscroll-behavior:contain}
+@media(max-width:520px){.cw{padding-right:22px}.cw .say{right:34px}.f2{padding:18px 16px 20px;gap:10px}.f2 .sn{font-size:15.5px;padding:10px 12px}}

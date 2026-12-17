@@ -430,7 +430,7 @@ body{background:var(--bg)}
   <div>
     <h2>Yeni bölümler Instagram'da.</h2>
     <p>Her kur için wordlist dizileri. Takip et, yeni bölüm çıkınca kaçırma. Çıkan her bölüm ve film buraya da kendiliğinden eklenir.</p>
-    <a class="btn" href="https://www.instagram.com/bilkoprep_cocugu/">@bilkoprep_cocugu</a>
+    <a class="btn" href="https://www.instagram.com/prep_cocugu/">@prep_cocugu</a>
   </div>
 </div></section>
 
@@ -449,7 +449,7 @@ body{background:var(--bg)}
 
 <script>
 {
-const IG='https://www.instagram.com/bilkoprep_cocugu/';
+const IG='https://www.instagram.com/prep_cocugu/';
 const KUR0=5;
 const KURS={5:['Pre-Faculty','PREFAC','B2'],4:['Upper-Intermediate','UPP','B1+'],3:['Intermediate','INT','B1'],2:['Pre-Intermediate','PIN','A2'],1:['Elementary','ELM','A1–A2']};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -486,7 +486,7 @@ function renderSeasons(){
   const LK=(IC.diziler||[]).filter(d=>d.kur==kur);
   $('dizi').hidden=$('navdizi').hidden=!B.length&&!LK.length;
   const nm=B.length?B[0].dizi:LK.length?LK[0].ad:'';$('dtitle').textContent=`${nm} dizisi`;
-  $('dlead').textContent=B.length?`${KURS[kur][0]} wordlist'i sırayla ilerliyor. Bölümleri sırayla izlersen listeyi baştan sona tekrar etmiş olursun.`:(LK[0]?.aciklama||'');
+  $('dlead').textContent=B.length?B[0].lead||`${KURS[kur][0]} wordlist'i sırayla ilerliyor. Bölümleri sırayla izlersen listeyi baştan sona tekrar etmiş olursun.`:(LK[0]?.aciklama||'');
   const ss=[...new Set(B.map(b=>b.sezon))].sort((a,b)=>b-a);
   $('seasons').innerHTML=LK.map(d=>`<div class="row"><div class="ec">${d.kapak?`<img src="${esc(d.kapak)}" alt="${esc(d.ad)} kapağı" width="300" height="400">`:`<div class="blank">${esc(d.ad)}</div>`}<div><b>${esc(d.ad)}</b><span class="nm">${esc(d.alt||'')}</span></div><div class="eb"><a class="go" href="${esc(d.link||IG)}">Instagram'da izle</a></div></div></div>`).join('')+ss.map(s=>{const L=B.filter(b=>b.sezon==s);const lo=Math.min(...L.map(b=>b.kelime[0])),hi=Math.max(...L.map(b=>b.kelime[1]));
     return `<div class="season"><h3>Sezon ${s}</h3><span>Kelime ${lo}–${hi}</span></div><div class="row">${L.map(b=>{const code=b.bolum?`S${s} · B${b.bolum}`:'Fragman';
@@ -564,7 +564,7 @@ function build(keep){
   const hard=W.map((w,i)=>[w,i]).sort((a,b)=>b[0][12]-a[0][12]||a[1]-b[1]).slice(0,50).map(x=>x[0]).sort((a,b)=>a[0]-b[0]);
   const eps=IC.bolumler.filter(b=>b.kur==kur&&b.bolum&&live(b)).sort((a,b)=>a.kelime[0]-b.kelime[0]);
   decks=[{n:'Bilmediklerim',sub:B.size,bad:1,ws:[...B].map(n=>by.get(n)).filter(Boolean)},{n:'En zor 50',sub:'',hard:1,ws:hard}]
-    .concat(eps.map(b=>({n:`S${b.sezon} B${b.bolum}`,sub:`${b.kelime[0]}–${b.kelime[1]}`,ep:b.id,ws:W.filter(w=>w[0]>=b.kelime[0]&&w[0]<=b.kelime[1])})))
+    .concat(eps.map(b=>({n:`S${b.sezon} B${b.bolum}`,sub:`${b.kelime[0]}–${b.kelime[1]}`,ep:b.id,ws:b.no?b.no.map(n=>by.get(n)).filter(Boolean):W.filter(w=>w[0]>=b.kelime[0]&&w[0]<=b.kelime[1])})))
     .concat(groups.map(g=>{const ws=W.filter(w=>w[7]==g);return {n:g,sub:`${ws.filter(w=>G.has(w[0])).length}/${ws.length}`,ws}}));
   if(W.zor){ZG=new Map(W.zor.sira);decks.push({n:W.zor.ad,sub:'',zor:1,ws:W.zor.sira.map(([n])=>by.get(n)).filter(Boolean)})}
   const zi=decks.findIndex(d=>d.zor);
@@ -645,7 +645,7 @@ async function shareResult(Z){
   x.fillStyle='#fff';x.font='800 50px Nunito,sans-serif';x.fillText(Z.right==Z.qs.length?'Hepsi doğru! 🔥':Z.right>=7?'Gayet iyi! 💪':'Tekrar zamanı 📚',540,960);
   x.fillStyle='#9fb0ff';x.font='700 38px Nunito,sans-serif';x.fillText(Z.src||'',540,1040);
   x.fillStyle='#fff';x.font='800 56px Nunito,sans-serif';x.fillText('Sen kaç yaparsın?',540,1300);
-  x.fillStyle=Y;x.beginPath();x.roundRect(190,1380,700,120,60);x.fill();x.fillStyle='#171a3d';x.font='800 48px Nunito,sans-serif';x.fillText('@bilkoprep_cocugu',540,1458);
+  x.fillStyle=Y;x.beginPath();x.roundRect(190,1380,700,120,60);x.fill();x.fillStyle='#171a3d';x.font='800 48px Nunito,sans-serif';x.fillText('@prep_cocugu',540,1458);
   x.fillStyle='#dfe2ff';x.font='700 34px Nunito,sans-serif';x.fillText('Bu quizi çöz: hikâyedeki linke dokun 👆',540,1580);
   x.fillStyle='#b9bde8';x.font='700 28px Nunito,sans-serif';x.fillText('Bilkent Prep · wordlist dizileri',540,1800);
   const blob=await new Promise(r=>c.toBlob(r,'image/png'));try{await navigator.clipboard.writeText(qlink())}catch(e){}const file=new File([blob],'prep-cocugu-quiz.png',{type:'image/png'});

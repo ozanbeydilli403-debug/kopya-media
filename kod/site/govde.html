@@ -249,7 +249,11 @@ function show(){
   flip.classList.remove('on');$('pos').textContent=`Kalan ${q.length} kart`;
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b${w.length>12?` class="uz" style="font-size:${Math.max(26,Math.round(58*12/w.length))}px"`:''}>${esc(w).replace(/\//g,'/<wbr>')}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
   $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+/*IKINCI_CUMLE*/(s2?`<div class="sn"><small>AKILDA KALSIN <span class="sp" role="button" tabindex="0" data-say="${esc(s2[0])}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(s2[0],s2[1]||w)}"<span class="st">${esc(s2[2])}</span></div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
+  fitCard();
 }
+// Kart boyu (17 Ara): arka yüzdeki her şey sığsın diye kart gerektiği kadar uzar (taban oran CSS'te)
+function fitCard(){flip.style.height='';const b=$('back'),h=flip.offsetHeight,need=b.scrollHeight+2;if(need>h)flip.style.height=Math.min(need,Math.max(h,innerHeight-70))+'px';stDraw()}
+addEventListener('resize',()=>fitCard());if(document.fonts)document.fonts.ready.then(()=>fitCard());
 // Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si, 4.de %60–100'ü kadar sonra geri gelir; 5. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
 const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50],[.60,1]];
 // Deste animasyonu: kartın sağında destenin kenarları görünür. Biliyorum = kart sola uçar; Tekrar et = kart destedeki gerçek yerine girer.

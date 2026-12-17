@@ -577,7 +577,7 @@ function build(keep){
   if(PQ&&PQ.k==kur){const s=PQ.s;PQ=null;setTimeout(()=>openQuiz(s),0)}
   if(!keep){$('q').value='';shown=50;renderList();if(PZ&&zi>=0){PZ=false;start(zi);setTimeout(()=>deck.scrollIntoView({block:'start'}),50)}else start(eps.length?decks.findIndex(d=>d.ep==eps[eps.length-1].id):2+eps.length)}
 }
-function hl(s,f){const i=f?s.toLowerCase().indexOf(f.toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
+function hl(s,f){const i=f?s.replace(/İ/g,'I').toLowerCase().indexOf(f.replace(/İ/g,'I').toLowerCase()):-1;return i<0?esc(s):esc(s.slice(0,i))+'<mark>'+esc(s.slice(i,i+f.length))+'</mark>'+esc(s.slice(i+f.length))}
 function start(i){
   di=i;if(decks[i].bad){const by=new Map(W.map(w=>[w[0],w]));decks[i].ws=[...bad()].map(n=>by.get(n)).filter(Boolean)}q=decks[i].ws.slice();MISS.clear();total=q.length;requestAnimationFrame(()=>stSet(q.length-1,false));known=0;deck.classList.remove('fin');
   document.querySelectorAll('#chipsets button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d==i));const ds=$('dsel');if(ds)ds.value=i>1&&!decks[i].zor?i:'';flip.classList.toggle('tall',!!decks[i].zor);$('done').classList.toggle('tall',!!decks[i].zor);
@@ -588,10 +588,10 @@ function show(){
   if(!q.length){deck.classList.add('fin');const nx=decks[di+1]&&!decks[di].bad&&!decks[di].hard&&!decks[di].zor?decks[di+1]:null;
     $('done').innerHTML=total?`<b>Bitti!</b><p>${esc(decks[di].n)} destesini geçtin.</p>${nx?`<button class="btn y" id="next">Sıradaki: ${esc(nx.n)} →</button>`:''}<button class="btn o" id="re" style="color:#fff">Baştan başla</button>`:`<b>Boş!</b><p>Bu destede kart yok. Tekrar et dediğin kelimeler buraya gelir.</p>`;
     if(nx)$('next').onclick=()=>start(di+1);if($('re'))$('re').onclick=()=>start(di);return}
-  const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn,lv,en,st,ip]=q[0],zd=decks[di].zor;
+  const [n,w,pos,tr,col,forms,ot,g,h,sn,sf,orn,lv,en,st,ip,s2]=q[0],zd=decks[di].zor;
   flip.classList.remove('on');$('pos').textContent=`Kalan ${q.length} kart`;
   $('front').innerHTML=`<small>KELİME ${n} · ${esc(zd?ZG.get(n)||decks[di].n:decks[di].n)}</small><b${w.length>12?` class="uz" style="font-size:${Math.max(26,Math.round(58*12/w.length))}px"`:''}>${esc(w).replace(/\//g,'/<wbr>')}</b><em>${esc(pos)}</em><span>Dokun, çevir</span>`;
-  $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
+  $('back').innerHTML=`<div class="tr">${esc(tr)}</div>`+(en?`<p class="en">${esc(en)}</p>`:'')+(sn?`<div class="sn"><small>${orn==2?'AKILDA KALSIN':orn?'ÖRNEK CÜMLE':'BÖLÜMDE'} <span class="sp" role="button" tabindex="0" data-say="${esc(sn)}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(sn,sf||w)}"${st?`<span class="st">${esc(st)}</span>`:''}</div>`:'')+/*IKINCI_CUMLE*/(s2?`<div class="sn"><small>AKILDA KALSIN <span class="sp" role="button" tabindex="0" data-say="${esc(s2[0])}" aria-label="Cümlenin okunuşu">🔊</span></small>"${hl(s2[0],s2[1]||w)}"<span class="st">${esc(s2[2])}</span></div>`:'')+(col.length?`<ul>${col.map(([e,t])=>`<li><b>${esc(e)}</b>${esc(t)}</li>`).join('')}</ul>`:'')+(forms.length>1?`<p class="ot"><b>Hâlleri:</b> ${forms.map(esc).join(', ')}</p>`:'')+(ot?`<p class="ot">${esc(ot)}</p>`:'')+(ip?`<p class="ip">💡 ${esc(ip)}</p>`:'');
 }
 // Bilinmeyen kart (Ozan'ın kuralı): kalan kart sayısının 1. yanlışta %15–30'u, 2.de %30–40'ı, 3.de %40–50'si, 4.de %60–100'ü kadar sonra geri gelir; 5. yanlış yine 1. kural, böyle döner. Bilinen kart desteden çıkar.
 const MISS=new Map(),BANT=[[.15,.30],[.30,.40],[.40,.50],[.60,1]];
